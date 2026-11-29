@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "asOf": "Fri, Nov 27, 2026",
+  "asOf": "Sat, Nov 28, 2026",
   "events": [
     {
       "date": "2026-12-03",
@@ -103,6 +103,17 @@
     },
     {
       "date": "2026-12-03",
+      "time_gmt": "05:00",
+      "country": "Russia",
+      "event": "GDP Monthly",
+      "actual": "",
+      "consensus": "",
+      "previous": "0.5%",
+      "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the RUB, while a lower than expected reading should be taken as negative/bearish for the RUB.",
+      "high_impact": true
+    },
+    {
+      "date": "2026-12-03",
       "time_gmt": "07:00",
       "country": "United States",
       "event": "MBA 30-Year Mortgage Rate",
@@ -163,8 +174,8 @@
       "event": "GDP",
       "actual": "",
       "consensus": "",
-      "previous": "0.5%",
-      "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy''s health. A stronger than expected number should be taken as positive for the BRL and a lower than expected number as negative to the BRL.",
+      "previous": "2.0%",
+      "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the BRL, while a lower than expected reading should be taken as negative/bearish for the BRL.",
       "high_impact": true
     },
     {
@@ -174,8 +185,8 @@
       "event": "GDP",
       "actual": "",
       "consensus": "",
-      "previous": "2.0%",
-      "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the BRL, while a lower than expected reading should be taken as negative/bearish for the BRL.",
+      "previous": "0.5%",
+      "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy''s health. A stronger than expected number should be taken as positive for the BRL and a lower than expected number as negative to the BRL.",
       "high_impact": true
     },
     {
@@ -309,17 +320,6 @@
       "previous": "1.733M",
       "description": "Gasoline Inventories measures the change in the number of barrels of commercial gasoline held in inventory by commercial firms during the reported week. The data influences the price of gasoline products which affects inflation.<BR/><BR/>The data has no consistent effect, there are both inflationary and growth implications.",
       "high_impact": false
-    },
-    {
-      "date": "2026-12-03",
-      "time_gmt": "10:40",
-      "country": "Russia",
-      "event": "GDP Monthly",
-      "actual": "",
-      "consensus": "",
-      "previous": "0.5%",
-      "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the RUB, while a lower than expected reading should be taken as negative/bearish for the RUB.",
-      "high_impact": true
     },
     {
       "date": "2026-12-03",
