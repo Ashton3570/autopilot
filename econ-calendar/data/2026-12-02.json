@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "asOf": "Sat, Nov 28, 2026",
+  "asOf": "Sun, Nov 29, 2026",
   "events": [
     {
       "date": "2026-12-02",
@@ -41,7 +41,7 @@
       "country": "United Kingdom",
       "event": "Nationwide HPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.2%",
       "previous": "0.0%",
       "description": "The Nationwide Housing Price Index (HPI) measures the change in the selling price of homes with mortgages backed by Nationwide. It is the U.K.'s second earliest report on housing inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": false
@@ -63,7 +63,7 @@
       "country": "Switzerland",
       "event": "Retail Sales",
       "actual": "",
-      "consensus": "",
+      "consensus": "1.3%",
       "previous": "1.6%",
       "description": "Retail Sales measure the change in the total value of inflation-adjusted sales at the retail level. It is the foremost indicator of consumer spending, which accounts for the majority of overall economic activity.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CHF, while a lower than expected reading should be taken as negative/bearish for the CHF.",
       "high_impact": true
@@ -85,7 +85,7 @@
       "country": "Spain",
       "event": "HCOB Spain Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "52.5",
       "previous": "52.2",
       "description": "The Spanish Manufacturing PMI is a composite indicator designed to provide an overall view of activity in the manufacturing sector and acts as an leading indicator for the whole economy.When PMI is below 50.0 this indicates that the manufacturing economy is declining and a value above 50.0 indicates an expansion of the manufacturing economy. The individual survey indexes have been seasonally adjusted using the US Bureau of Census X-11 program. The seasonally adjusted series are then used to calculate the seasonally adjusted PMI.</BR>A higher than expected reading should be taken as positive/bullish for the EUR , while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -96,7 +96,7 @@
       "country": "Switzerland",
       "event": "procure.ch Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "56.4",
       "previous": "56.7",
       "description": "procure.ch Purchasing Manager's Index (PMI) measures the activity level of purchasing managers in the manufacturing sector. A reading above 50 indicates expansion in the sector; a reading below 50 indicates contraction. Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.\r\n\r\nA higher than expected reading should be taken as positive/bullish for the CHF, while a lower than expected reading should be taken as negative/bearish for the CHF.",
       "high_impact": true
@@ -118,7 +118,7 @@
       "country": "Italy",
       "event": "HCOB Italy Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "49.9",
       "previous": "49.4",
       "description": "The Italian Manufacturing Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the manufacturing sector. A reading above 50 indicates expansion in the sector; below indicates contraction. Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.\r\n\r\nA higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -193,10 +193,10 @@
       "date": "2026-12-02",
       "time_gmt": "04:00",
       "country": "South Africa",
-      "event": "GDP",
+      "event": "GDP Annualized",
       "actual": "",
       "consensus": "",
-      "previous": "0.9%",
+      "previous": "-0.2%",
       "description": "Gross National Product and Gross Domestic Product is the total value of the finished goods and services produced in the economy. It is not a precise measure of national economic well-being but expressed in volume (adjusted for inflation) it is the closest single number we have got to such a measure. It is the sum of final expenditures; Export of goods and services, Imports of goods and services, Private Consumption, Government Consumption, Gross Fixed Capital Formation and Increases/Decreases(-) in stocks</BR>A higher than expected reading should be taken as positive/bullish for the ZAR , while a lower than expected reading should be taken as negative/bearish for the ZAR.",
       "high_impact": true
     },
@@ -204,10 +204,10 @@
       "date": "2026-12-02",
       "time_gmt": "04:00",
       "country": "South Africa",
-      "event": "GDP Annualized",
+      "event": "GDP",
       "actual": "",
       "consensus": "",
-      "previous": "-0.2%",
+      "previous": "0.9%",
       "description": "Gross National Product and Gross Domestic Product is the total value of the finished goods and services produced in the economy. It is not a precise measure of national economic well-being but expressed in volume (adjusted for inflation) it is the closest single number we have got to such a measure. It is the sum of final expenditures; Export of goods and services, Imports of goods and services, Private Consumption, Government Consumption, Gross Fixed Capital Formation and Increases/Decreases(-) in stocks</BR>A higher than expected reading should be taken as positive/bullish for the ZAR , while a lower than expected reading should be taken as negative/bearish for the ZAR.",
       "high_impact": true
     },
@@ -250,7 +250,7 @@
       "country": "Euro Zone",
       "event": "Core CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.6%",
       "previous": "2.6%",
       "description": "The Core Consumer Price Index (CPI) measures the change in the price of goods and services purchased by consumers, excluding food, energy, alcohol, and tobacco. The data has a relatively mild impact because overall CPI is the European Central Bank's mandated <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a> target.\n<BR/>\nA higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -272,7 +272,7 @@
       "country": "Euro Zone",
       "event": "CPI",
       "actual": "",
-      "consensus": "3.9%",
+      "consensus": "3.8%",
       "previous": "4.0%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. <BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -283,7 +283,7 @@
       "country": "Euro Zone",
       "event": "CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.4%",
       "previous": "0.5%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": true
@@ -371,7 +371,7 @@
       "country": "India",
       "event": "Current Account (USD)",
       "actual": "",
-      "consensus": "-19.60B",
+      "consensus": "-19.80B",
       "previous": "-4.20B",
       "description": "Current account is the international flow of money for purposes other than investments. It offers a broad picture of how an economy is managing its finances with the rest of the world. If a country has a deficit in its current account it means that it has a saving deficit. The country is living above its means and is gradually becoming indebted to the world. The current account consists of the net total of:\n- (BOP) TRADE BALANCE: Export f.o.b. less Imports c.i.f.\n- (BOP) GENERAL GOVERNMENT: This covers all government current expenditure and receipts not appropriated to trade balance or to other transactions.\n- (BOP) TRANSPORT: Sea Transport and Civil Aviation: Receipts and payments for passenger fares, freight, charter hire, passage money, oil bunkers, airport charges and other disbursements.\n- (BOP) TRAVEL: The net value of Personal expenditure from tourism.\n- (BOP) FINANCIALS AND OTHER SERVICES\n- (BOP) INTEREST, PROFITS, AND DIVIDENDS\n- (BOP) TRANSFERS\nA higher than expected reading should be taken as positive/bullish for the INR, while a lower than expected reading should be taken as negative/bearish for the INR.",
       "high_impact": false
@@ -433,6 +433,17 @@
     },
     {
       "date": "2026-12-02",
+      "time_gmt": "08:30",
+      "country": "Germany",
+      "event": "German Buba Vice President Buch Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-02",
       "time_gmt": "08:55",
       "country": "United States",
       "event": "Redbook",
@@ -470,7 +481,7 @@
       "country": "United States",
       "event": "Construction Spending",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.8%",
       "previous": "-1.9%",
       "description": "The Construction Spending index measures the change in the total amount spent on construction. The data is subject to large revisions and as such, this report rarely has any market impact.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -492,7 +503,7 @@
       "country": "United States",
       "event": "IBD/TIPP Economic Optimism",
       "actual": "",
-      "consensus": "",
+      "consensus": "49.3",
       "previous": "48.5",
       "description": "The Investor's Business Daily (IBD), TechnoMetrica Institute of Policy and Politics (TIPP) Economic Optimism Index rates the relative level of economic conditions, including six-month economic outlook, personal financial outlook and confidence in federal economic policies. A level above 50.0 indicates optimism; below indicates pessimism.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -536,7 +547,7 @@
       "country": "United States",
       "event": "ISM Manufacturing Prices",
       "actual": "",
-      "consensus": "",
+      "consensus": "71.1",
       "previous": "75.2",
       "description": "The Institute of Supply Management (ISM) Manufacturing Purchasing Managers Index (PMI) Report on Business is based on data compiled from monthly replies to questions asked of purchasing and supply executives in over 400 industrial companies. For each of the indicators measured (New Orders, Backlog of Orders, New Export Orders, Imports, Production, Supplier Deliveries, Inventories, Customers Inventories, Employment, and Prices), this report shows the percentage reporting each response, the net difference between the number of responses in the positive economic direction and the negative economic direction and the diffusion index. Responses are raw data and are never changed. <br/><br/>The diffusion index includes the percent of positive responses plus one-half of those responding the same (considered positive). The resulting single index number is then seasonally adjusted to allow for the effects of repetitive intra-year variations resulting primarily from normal differences in weather conditions, various institutional arrangements, and differences attributable to non-moveable holidays. All seasonal adjustment factors are supplied by the U.S. Department of Commerce and are subject annually to relatively minor changes when conditions warrant them. <BR/><BR/>The PMI is a composite index based on the seasonally adjusted diffusion indices for five of the indicators with varying weights: New Orders --30% Production --25% Employment --20% Supplier Deliveries --15% and Inventories -- 10%. <br/><br/>The Prices Paid subcategory is a diffusion index calculated by adding the percent of responses indicating they paid more for inputs plus one-half of those responding that they paid the same for inputs. The resulting single index number is then seasonally adjusted.<BR/><BR/>The Prices Paid diffusion index is one of a number of indicators pointing to the degree of inflationary pressures in the economy. <br/><br/>\r\nA higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
@@ -547,7 +558,7 @@
       "country": "United States",
       "event": "JOLTS Job Openings",
       "actual": "",
-      "consensus": "",
+      "consensus": "7.490M",
       "previous": "7.523M",
       "description": "A survey done by the US Bureau of Labor Statistics to help measure job vacancies. It collects data from employers about their businesses' employment, job openings, recruitment, hires and separations. <BR/>\nJOLTS defines Job Openings as all positions that are open (not filled) on the last business day of the month. A job is \"open\" only if it meets all three of the following conditions: <BR/>\n1. A specific position exists and there is work available for that position. <BR/>\n2. The job could start within 30 days, whether or not the establishment finds a suitable candidate during that time. <BR/>\n3. There is active recruiting for workers from outside the establishment location that has the opening. <BR/>\nA reading that is stronger than forecast is generally supportive (bullish) for the USD,  while a weaker than forecast reading is generally negative (bearish) for the USD.",
       "high_impact": false
@@ -576,6 +587,17 @@
     },
     {
       "date": "2026-12-02",
+      "time_gmt": "10:45",
+      "country": "Euro Zone",
+      "event": "ECB's Lane Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Philip R. Lane, member of the Executive Board of the European Central Bank, is set to speak. His speeches often contain indications on the future possible direction of monetary policy.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-02",
       "time_gmt": "11:30",
       "country": "United States",
       "event": "Atlanta Fed GDPNow",
@@ -583,6 +605,28 @@
       "consensus": "2.9%",
       "previous": "2.9%",
       "description": "GDPNow is not an official forecast of the Atlanta Fed. Rather, it is best viewed as a running estimate of real GDP growth based on available economic data for the current measured quarter. There are no subjective adjustments made to GDPNow‚Äîthe estimate is based solely on the mathematical results of the model. In particular, it does not capture the impact of COVID-19 and social mobility beyond their impact on GDP source data and relevant economic reports that have already been released. It does not anticipate their impact on forthcoming economic reports beyond the standard internal dynamics of the model.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-02",
+      "time_gmt": "13:00",
+      "country": "Euro Zone",
+      "event": "ECB's Lane Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Philip R. Lane, member of the Executive Board of the European Central Bank, is set to speak. His speeches often contain indications on the future possible direction of monetary policy.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-02",
+      "time_gmt": "14:15",
+      "country": "Australia",
+      "event": "RBA Gov Bullock Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Ms Bullock commenced as Governor on 18 September 2023. She is Chair of the Reserve Bank Board, Payments System Board and Council of Financial Regulators. Prior to her current role, Ms Bullock was the Deputy Governor of the Reserve Bank of Australia.",
       "high_impact": false
     },
     {
@@ -646,7 +690,7 @@
       "country": "New Zealand",
       "event": "Terms of Trade Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "3.5%",
       "previous": "-9.0%",
       "description": "The Terms of Trade Index measures the ratio of an export to the price of an import, per commodity. Because New Zealand's economy relies so highly on exports, this number gives an important indication of the nation's growth.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the NZD, while a lower than expected reading should be taken as negative/bearish for the NZD.",
       "high_impact": false
@@ -679,7 +723,7 @@
       "country": "South Korea",
       "event": "CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.9%",
       "previous": "2.8%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the KRW, while a lower than expected reading should be taken as negative/bearish for the KRW.",
       "high_impact": true
@@ -690,7 +734,7 @@
       "country": "South Korea",
       "event": "CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.2%",
       "previous": "0.2%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the KRW, while a lower than expected reading should be taken as negative/bearish for the KRW.",
       "high_impact": true
@@ -701,7 +745,7 @@
       "country": "Japan",
       "event": "Monetary Base",
       "actual": "",
-      "consensus": "",
+      "consensus": "-11.2%",
       "previous": "-13.7%",
       "description": "Monetary Base measures the change in the total amount of domestic currency in circulation and current account deposits held at the Bank of Japan. An increasing supply of money leads to additional spending, which in turn leads to inflation.",
       "high_impact": false
@@ -712,7 +756,7 @@
       "country": "Australia",
       "event": "GDP",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.5%",
       "previous": "0.4%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the AUD, while a lower than expected reading should be taken as negative/bearish for the AUD.",
       "high_impact": true
@@ -723,7 +767,7 @@
       "country": "Australia",
       "event": "GDP",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.1%",
       "previous": "2.1%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy''s health. A stronger than expected number should be taken as positive for the AUD and a lower than expected number as negative to the AUD.",
       "high_impact": true

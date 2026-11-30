@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "asOf": "Sat, Nov 28, 2026",
+  "asOf": "Sun, Nov 29, 2026",
   "events": [
     {
       "date": "2026-12-03",
@@ -8,7 +8,7 @@
       "country": "Japan",
       "event": "Household Confidence",
       "actual": "",
-      "consensus": "",
+      "consensus": "34.7",
       "previous": "35.0",
       "description": "The Japanese Household Confidence indicator is a measure of the mood of consumers. <br/>The index is based on data collected from a survey of around 5000 households.<br/>\r\nThe consumer confidence indicator is closely linked to consumer spending and correlated with personal income, purchasing power, employment and business conditions.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
       "high_impact": false
@@ -19,7 +19,7 @@
       "country": "Switzerland",
       "event": "CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.3%",
       "previous": "0.2%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CHF, while a lower than expected reading should be taken as negative/bearish for the CHF.",
       "high_impact": true
@@ -52,7 +52,7 @@
       "country": "Spain",
       "event": "Spanish Unemployment Change",
       "actual": "",
-      "consensus": "",
+      "consensus": "-4.8K",
       "previous": "43.1K",
       "description": "Spanish Unemployment Change measures the change in the number of unemployed people during the previous month.\r\n\r\nA higher than expected reading should be taken as negative/bearish for the EUR, while lower than expected reading should be taken as positive/bullish for the EUR.",
       "high_impact": false
@@ -85,7 +85,7 @@
       "country": "Italy",
       "event": "Italian Monthly Unemployment Rate",
       "actual": "",
-      "consensus": "",
+      "consensus": "6.3%",
       "previous": "6.3%",
       "description": "The Italian unemployment rate measures the percentage of the total work force that is unemployed and actively seeking employment during the previous month.This data tends to have a muted impact since there are several earlier indicators related to the euro zone labor market.",
       "high_impact": true
@@ -96,7 +96,7 @@
       "country": "Euro Zone",
       "event": "Unemployment Rate",
       "actual": "",
-      "consensus": "",
+      "consensus": "6.5%",
       "previous": "6.5%",
       "description": "The Unemployment Rate measures the percentage of the total work force that is unemployed and actively seeking employment during the previous month. The data tends to have a muted impact as there are several earlier indicators related to  labor conditions in the euro zone.<BR/><BR/>A higher than expected reading should be taken as negative/bearish for the EUR, while a lower than expected reading should be taken as positive/bullish for the EUR.",
       "high_impact": true
@@ -111,6 +111,28 @@
       "previous": "0.5%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the RUB, while a lower than expected reading should be taken as negative/bearish for the RUB.",
       "high_impact": true
+    },
+    {
+      "date": "2026-12-03",
+      "time_gmt": "05:05",
+      "country": "United Kingdom",
+      "event": "BoE MPC Member Mann Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Dr Catherine L Mann serves as a member of the Monetary Policy Committee (MPC) of the Bank of England. Her public engagements are often used to drop subtle clues regarding future monetary policy.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-03",
+      "time_gmt": "05:20",
+      "country": "Euro Zone",
+      "event": "ECB Supervisory Board Member Tuominen Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "",
+      "high_impact": false
     },
     {
       "date": "2026-12-03",
@@ -206,10 +228,21 @@
       "country": "United States",
       "event": "ADP Nonfarm Employment Change",
       "actual": "",
-      "consensus": "",
+      "consensus": "80K",
       "previous": "86K",
       "description": "The ADP National Employment Report is a measure of the monthly change in non-farm, private employment, based on the payroll data of approximately 400,000 U.S. business clients. The release, two days ahead of government data, is a good predictor of the government's non-farm payroll report. The change in this indicator can be very volatile.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
+    },
+    {
+      "date": "2026-12-03",
+      "time_gmt": "10:00",
+      "country": "Euro Zone",
+      "event": "ECB's Lane Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Philip R. Lane, member of the Executive Board of the European Central Bank, is set to speak. His speeches often contain indications on the future possible direction of monetary policy.",
+      "high_impact": false
     },
     {
       "date": "2026-12-03",
@@ -389,6 +422,17 @@
     },
     {
       "date": "2026-12-03",
+      "time_gmt": "11:30",
+      "country": "Euro Zone",
+      "event": "ECB's Schnabel Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Isabel Schnabel, member of the Executive Board of the European Central Bank, is set to speak. Her speeches often contain indications on the future possible direction of monetary policy.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-03",
       "time_gmt": "12:00",
       "country": "Italy",
       "event": "Italian Car Registration",
@@ -426,7 +470,7 @@
       "country": "United States",
       "event": "Total Vehicle Sales",
       "actual": "",
-      "consensus": "",
+      "consensus": "15.70M",
       "previous": "15.50M",
       "description": "Total Vehicle Sales measures the annualized number of new vehicles sold domestically in the reported month. It is an important indicator of consumer spending and is also correlated to consumer confidence.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -514,7 +558,7 @@
       "country": "Australia",
       "event": "Trade Balance",
       "actual": "",
-      "consensus": "",
+      "consensus": "1.520B",
       "previous": "2.826B",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the AUD, while a lower than expected reading should be taken as negative/bearish for the AUD.",
       "high_impact": false
@@ -558,7 +602,7 @@
       "country": "China",
       "event": "RatingDog Services PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "50.6",
       "previous": "50.8",
       "description": "The Chinese RatingDog Services PMI is compiled by questionnaires sent to purchasing executives in over 400 private service sector companies. The panel has been carefully selected to accurately replicate the true structure of the services economy. The RatingDog Services PMI Index is developed for providing the most up-to-date possible indication of what is really happening in the private sector economy by tracking variables such as sales, employment, inventories and prices.</BR>A higher than expected reading should be taken as positive/bullish for the CNY , while a lower than expected reading should be taken as negative/bearish for the CNY.",
       "high_impact": true
