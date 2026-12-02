@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "asOf": "Tue, Dec 1, 2026",
+  "asOf": "Wed, Dec 2, 2026",
   "events": [
     {
       "date": "2026-12-07",
@@ -11,6 +11,17 @@
       "consensus": "",
       "previous": "1,179.1B",
       "description": "Official reserve assets comprises foreign currency reserves, IMF reserve position, SDRs and gold. A higher than expected number should be taken as positive to the JPY, while a lower than expected number as negative.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-07",
+      "time_gmt": "19:30",
+      "country": "Australia",
+      "event": "ANZ Job Advertisements",
+      "actual": "",
+      "consensus": "",
+      "previous": "2.2%",
+      "description": "The Australia and New Zealand Banking Group (ANZ) Job Advertisements report measures the change in the number of jobs advertised in the major daily newspapers and websites covering the capital cities. This report tends to have a greater impact when it is released ahead of government employment data.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the AUD, while a lower than expected reading should be taken as negative/bearish for the AUD.",
       "high_impact": false
     },
     {
