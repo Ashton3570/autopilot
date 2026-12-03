@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "asOf": "Wed, Dec 2, 2026",
+  "asOf": "Thu, Dec 3, 2026",
   "events": [
     {
       "date": "2026-12-08",
@@ -187,6 +187,17 @@
       "consensus": "",
       "previous": "431.5B",
       "description": "FX Reserves measures the foreign assets held or controlled by the country's central bank. The reserves are made of gold or a specific currency. They can also be special drawing rights and marketable securities denominated in foreign currencies like treasury bills, government bonds, corporate bonds and equities and foreign currency loans.\r\n<BR/>\r\nA higher than expected number should be taken as positive to the SGD, while a lower than expected number as negative.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-08",
+      "time_gmt": "04:15",
+      "country": "United Kingdom",
+      "event": "BoE Gov Bailey Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Bank of England (BOE) Governor Andrew Bailey (Mar 2020 - Mar 2028) is to speak. As head of the BOE's Monetary Policy Committee (MPC) which controls short term interest rates, Bailey has more influence over sterling's value than any other person. Traders scrutinize his public engagements for clues regarding future monetary policy.\n\nHis comments may spark a short-term positive or negative trend.",
       "high_impact": false
     },
     {
@@ -449,7 +460,7 @@
       "event": "Household Spending",
       "actual": "",
       "consensus": "",
-      "previous": "-2.8%",
+      "previous": "-6.8%",
       "description": "Household Spending measures the change in the inflation-adjusted value of all expenditures by consumers.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
       "high_impact": false
     },
@@ -460,7 +471,7 @@
       "event": "Household Spending",
       "actual": "",
       "consensus": "",
-      "previous": "-6.8%",
+      "previous": "-2.8%",
       "description": "Household Spending measures the change in the inflation-adjusted value of all expenditures by consumers.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
       "high_impact": false
     },
