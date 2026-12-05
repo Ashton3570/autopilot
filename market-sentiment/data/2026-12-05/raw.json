@@ -1,0 +1,1397 @@
+{
+  "date": "2026-12-05",
+  "stamp": "2026-12-05 02:43",
+  "watchlist": [
+    "AVGO",
+    "WDC",
+    "NVDA",
+    "MRVL",
+    "MU",
+    "QCOM",
+    "AMD",
+    "TXN",
+    "ASML",
+    "LRCX",
+    "KLAC",
+    "SNDK",
+    "MSFT"
+  ],
+  "apewisdom": {
+    "NVDA": {
+      "mentions": 1088,
+      "mentions_24h_ago": 717,
+      "rank": 1,
+      "rank_24h_ago": 1,
+      "upvotes": 4173,
+      "name": "NVIDIA"
+    },
+    "SPY": {
+      "mentions": 297,
+      "mentions_24h_ago": 258,
+      "rank": 2,
+      "rank_24h_ago": 2,
+      "upvotes": 646,
+      "name": "SPDR S&amp;P 500 ETF Trust"
+    },
+    "QQQ": {
+      "mentions": 187,
+      "mentions_24h_ago": 141,
+      "rank": 3,
+      "rank_24h_ago": 3,
+      "upvotes": 960,
+      "name": "Invesco QQQ ETF"
+    },
+    "MSTR": {
+      "mentions": 185,
+      "mentions_24h_ago": 157,
+      "rank": 4,
+      "rank_24h_ago": 4,
+      "upvotes": 882,
+      "name": "MicroStrategy"
+    },
+    "SNDK": {
+      "mentions": 107,
+      "mentions_24h_ago": 97,
+      "rank": 5,
+      "rank_24h_ago": 6,
+      "upvotes": 313,
+      "name": "Sandisk"
+    },
+    "AMD": {
+      "mentions": 107,
+      "mentions_24h_ago": 83,
+      "rank": 6,
+      "rank_24h_ago": 8,
+      "upvotes": 332,
+      "name": "AMD"
+    },
+    "MU": {
+      "mentions": 79,
+      "mentions_24h_ago": 98,
+      "rank": 7,
+      "rank_24h_ago": 5,
+      "upvotes": 199,
+      "name": "Micron Technology"
+    },
+    "MSFT": {
+      "mentions": 74,
+      "mentions_24h_ago": 27,
+      "rank": 8,
+      "rank_24h_ago": 21,
+      "upvotes": 176,
+      "name": "Microsoft"
+    },
+    "ORCL": {
+      "mentions": 62,
+      "mentions_24h_ago": 5,
+      "rank": 9,
+      "rank_24h_ago": 85,
+      "upvotes": 142,
+      "name": "Oracle"
+    },
+    "VOO": {
+      "mentions": 61,
+      "mentions_24h_ago": 19,
+      "rank": 10,
+      "rank_24h_ago": 28,
+      "upvotes": 499,
+      "name": "Vanguard S&amp;P 500 ETF"
+    },
+    "DTE": {
+      "mentions": 59,
+      "mentions_24h_ago": 38,
+      "rank": 11,
+      "rank_24h_ago": 12,
+      "upvotes": 678,
+      "name": "DTE Energy"
+    },
+    "SOXL": {
+      "mentions": 51,
+      "mentions_24h_ago": 30,
+      "rank": 12,
+      "rank_24h_ago": 20,
+      "upvotes": 99,
+      "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share"
+    },
+    "GOOG": {
+      "mentions": 49,
+      "mentions_24h_ago": 27,
+      "rank": 13,
+      "rank_24h_ago": 25,
+      "upvotes": 244,
+      "name": "Alphabet (Google)"
+    },
+    "GOOGL": {
+      "mentions": 48,
+      "mentions_24h_ago": 46,
+      "rank": 14,
+      "rank_24h_ago": 11,
+      "upvotes": 111,
+      "name": "Alphabet (Google)"
+    },
+    "TSLA": {
+      "mentions": 48,
+      "mentions_24h_ago": 57,
+      "rank": 15,
+      "rank_24h_ago": 9,
+      "upvotes": 212,
+      "name": "Tesla"
+    },
+    "SPCX": {
+      "mentions": 42,
+      "mentions_24h_ago": 27,
+      "rank": 16,
+      "rank_24h_ago": 22,
+      "upvotes": 136,
+      "name": "SpaceX"
+    },
+    "AM": {
+      "mentions": 35,
+      "mentions_24h_ago": 29,
+      "rank": 17,
+      "rank_24h_ago": 18,
+      "upvotes": 69,
+      "name": "Antero Midstream"
+    },
+    "AVGO": {
+      "mentions": 35,
+      "mentions_24h_ago": 11,
+      "rank": 18,
+      "rank_24h_ago": 39,
+      "upvotes": 65,
+      "name": "Broadcom"
+    },
+    "ET": {
+      "mentions": 32,
+      "mentions_24h_ago": 30,
+      "rank": 19,
+      "rank_24h_ago": 17,
+      "upvotes": 65,
+      "name": "Energy Transfer Partners"
+    },
+    "BYND": {
+      "mentions": 32,
+      "mentions_24h_ago": 2,
+      "rank": 20,
+      "rank_24h_ago": 141,
+      "upvotes": 49,
+      "name": "Beyond Meat"
+    },
+    "RDDT": {
+      "mentions": 28,
+      "mentions_24h_ago": 9,
+      "rank": 21,
+      "rank_24h_ago": 55,
+      "upvotes": 68,
+      "name": "Reddit"
+    },
+    "VTI": {
+      "mentions": 27,
+      "mentions_24h_ago": 7,
+      "rank": 22,
+      "rank_24h_ago": 107,
+      "upvotes": 510,
+      "name": "Vanguard Total Stock Market ETF"
+    },
+    "IT": {
+      "mentions": 27,
+      "mentions_24h_ago": 40,
+      "rank": 23,
+      "rank_24h_ago": 14,
+      "upvotes": 41,
+      "name": "Gartner"
+    },
+    "GLD": {
+      "mentions": 26,
+      "mentions_24h_ago": 13,
+      "rank": 24,
+      "rank_24h_ago": 41,
+      "upvotes": 45,
+      "name": "SSgA SPDR Gold Shares"
+    },
+    "META": {
+      "mentions": 24,
+      "mentions_24h_ago": 22,
+      "rank": 25,
+      "rank_24h_ago": 34,
+      "upvotes": 87,
+      "name": "Meta Platforms (Facebook)"
+    },
+    "SMCI": {
+      "mentions": 24,
+      "mentions_24h_ago": 10,
+      "rank": 26,
+      "rank_24h_ago": 52,
+      "upvotes": 109,
+      "name": "Supermicro"
+    },
+    "AAPL": {
+      "mentions": 24,
+      "mentions_24h_ago": 30,
+      "rank": 27,
+      "rank_24h_ago": 16,
+      "upvotes": 43,
+      "name": "Apple"
+    },
+    "NBIS": {
+      "mentions": 21,
+      "mentions_24h_ago": 42,
+      "rank": 28,
+      "rank_24h_ago": 10,
+      "upvotes": 40,
+      "name": "Nebius Group"
+    },
+    "YOU": {
+      "mentions": 21,
+      "mentions_24h_ago": 25,
+      "rank": 29,
+      "rank_24h_ago": 31,
+      "upvotes": 190,
+      "name": "CLEAR Secure"
+    },
+    "DJT": {
+      "mentions": 20,
+      "mentions_24h_ago": 1,
+      "rank": 30,
+      "rank_24h_ago": 814,
+      "upvotes": 112,
+      "name": "Trump Media &amp; Technology Group"
+    },
+    "AMZN": {
+      "mentions": 20,
+      "mentions_24h_ago": 18,
+      "rank": 31,
+      "rank_24h_ago": 35,
+      "upvotes": 131,
+      "name": "Amazon"
+    },
+    "NOW": {
+      "mentions": 19,
+      "mentions_24h_ago": 21,
+      "rank": 32,
+      "rank_24h_ago": 30,
+      "upvotes": 34,
+      "name": "ServiceNow"
+    },
+    "ASTS": {
+      "mentions": 18,
+      "mentions_24h_ago": 6,
+      "rank": 33,
+      "rank_24h_ago": 94,
+      "upvotes": 25,
+      "name": "AST SpaceMobile"
+    },
+    "SOXS": {
+      "mentions": 18,
+      "mentions_24h_ago": 5,
+      "rank": 34,
+      "rank_24h_ago": 92,
+      "upvotes": 27,
+      "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bear 3X Share"
+    },
+    "ARR": {
+      "mentions": 17,
+      "mentions_24h_ago": 9,
+      "rank": 35,
+      "rank_24h_ago": 81,
+      "upvotes": 79,
+      "name": "ARMOUR Residential REIT"
+    },
+    "INTC": {
+      "mentions": 17,
+      "mentions_24h_ago": 13,
+      "rank": 36,
+      "rank_24h_ago": 43,
+      "upvotes": 36,
+      "name": "Intel"
+    },
+    "GME": {
+      "mentions": 16,
+      "mentions_24h_ago": 7,
+      "rank": 37,
+      "rank_24h_ago": 58,
+      "upvotes": 58,
+      "name": "GameStop"
+    },
+    "ASML": {
+      "mentions": 16,
+      "mentions_24h_ago": 11,
+      "rank": 38,
+      "rank_24h_ago": 51,
+      "upvotes": 31,
+      "name": "ASML"
+    },
+    "SCHD": {
+      "mentions": 15,
+      "mentions_24h_ago": 4,
+      "rank": 39,
+      "rank_24h_ago": 124,
+      "upvotes": 36,
+      "name": "Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF"
+    },
+    "IQ": {
+      "mentions": 14,
+      "mentions_24h_ago": 16,
+      "rank": 40,
+      "rank_24h_ago": 36,
+      "upvotes": 32,
+      "name": "iQIYI"
+    },
+    "SO": {
+      "mentions": 14,
+      "mentions_24h_ago": 5,
+      "rank": 41,
+      "rank_24h_ago": 101,
+      "upvotes": 29,
+      "name": "Southern Company"
+    },
+    "ALL": {
+      "mentions": 14,
+      "mentions_24h_ago": 21,
+      "rank": 42,
+      "rank_24h_ago": 26,
+      "upvotes": 47,
+      "name": "Allstate"
+    },
+    "HOOD": {
+      "mentions": 13,
+      "mentions_24h_ago": 19,
+      "rank": 43,
+      "rank_24h_ago": 33,
+      "upvotes": 17,
+      "name": "Robinhood"
+    },
+    "BE": {
+      "mentions": 13,
+      "mentions_24h_ago": 14,
+      "rank": 44,
+      "rank_24h_ago": 37,
+      "upvotes": 25,
+      "name": "Bloom Energy"
+    },
+    "SGOV": {
+      "mentions": 12,
+      "mentions_24h_ago": 2,
+      "rank": 45,
+      "rank_24h_ago": 187,
+      "upvotes": 19,
+      "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF"
+    },
+    "CRWV": {
+      "mentions": 11,
+      "mentions_24h_ago": 8,
+      "rank": 46,
+      "rank_24h_ago": 61,
+      "upvotes": 15,
+      "name": "CoreWeave"
+    },
+    "EU": {
+      "mentions": 11,
+      "mentions_24h_ago": 5,
+      "rank": 47,
+      "rank_24h_ago": 113,
+      "upvotes": 20,
+      "name": "enCore Energy"
+    },
+    "RKLB": {
+      "mentions": 11,
+      "mentions_24h_ago": 5,
+      "rank": 48,
+      "rank_24h_ago": 95,
+      "upvotes": 24,
+      "name": "Rocket Lab USA"
+    },
+    "CIA": {
+      "mentions": 11,
+      "mentions_24h_ago": 6,
+      "rank": 49,
+      "rank_24h_ago": 76,
+      "upvotes": 39,
+      "name": "Citizens Inc"
+    },
+    "JUST": {
+      "mentions": 11,
+      "mentions_24h_ago": 10,
+      "rank": 50,
+      "rank_24h_ago": 49,
+      "upvotes": 35,
+      "name": "Goldman Sachs ETF Trust - Goldman Sachs Just Us Large Cap Equity ETF"
+    },
+    "AGI": {
+      "mentions": 11,
+      "mentions_24h_ago": 9,
+      "rank": 51,
+      "rank_24h_ago": 71,
+      "upvotes": 16,
+      "name": "Alamos Gold"
+    },
+    "CRWD": {
+      "mentions": 11,
+      "mentions_24h_ago": 37,
+      "rank": 52,
+      "rank_24h_ago": 15,
+      "upvotes": 21,
+      "name": "CrowdStrike"
+    },
+    "HR": {
+      "mentions": 11,
+      "mentions_24h_ago": 5,
+      "rank": 53,
+      "rank_24h_ago": 104,
+      "upvotes": 25,
+      "name": "Healthcare Realty"
+    },
+    "IP": {
+      "mentions": 11,
+      "mentions_24h_ago": 4,
+      "rank": 54,
+      "rank_24h_ago": 63,
+      "upvotes": 9,
+      "name": "International Paper"
+    },
+    "IONQ": {
+      "mentions": 10,
+      "mentions_24h_ago": 26,
+      "rank": 55,
+      "rank_24h_ago": 29,
+      "upvotes": 14,
+      "name": "IonQ"
+    },
+    "PWC": {
+      "mentions": 10,
+      "mentions_24h_ago": null,
+      "rank": 56,
+      "rank_24h_ago": 550,
+      "upvotes": 76,
+      "name": "Invesco Capital Management LLC - Invesco Dynamic Market ETF"
+    },
+    "TLT": {
+      "mentions": 10,
+      "mentions_24h_ago": 4,
+      "rank": 57,
+      "rank_24h_ago": 146,
+      "upvotes": 11,
+      "name": "BlackRock Institutional Trust Company N.A. - BTC iShares 20+ Year Trea"
+    },
+    "PANW": {
+      "mentions": 10,
+      "mentions_24h_ago": 37,
+      "rank": 58,
+      "rank_24h_ago": 13,
+      "upvotes": 22,
+      "name": "Palo Alto Networks"
+    },
+    "IBKR": {
+      "mentions": 10,
+      "mentions_24h_ago": 6,
+      "rank": 59,
+      "rank_24h_ago": 70,
+      "upvotes": 16,
+      "name": "Interactive Brokers"
+    },
+    "CC": {
+      "mentions": 10,
+      "mentions_24h_ago": 15,
+      "rank": 60,
+      "rank_24h_ago": 103,
+      "upvotes": 37,
+      "name": "Chemours"
+    },
+    "IBM": {
+      "mentions": 10,
+      "mentions_24h_ago": 20,
+      "rank": 61,
+      "rank_24h_ago": 32,
+      "upvotes": 28,
+      "name": "IBM"
+    },
+    "COST": {
+      "mentions": 10,
+      "mentions_24h_ago": 9,
+      "rank": 62,
+      "rank_24h_ago": 62,
+      "upvotes": 15,
+      "name": "Costco"
+    },
+    "DC": {
+      "mentions": 9,
+      "mentions_24h_ago": 9,
+      "rank": 63,
+      "rank_24h_ago": 47,
+      "upvotes": 54,
+      "name": "Dakota Gold"
+    },
+    "UP": {
+      "mentions": 9,
+      "mentions_24h_ago": 16,
+      "rank": 64,
+      "rank_24h_ago": 38,
+      "upvotes": 10,
+      "name": "Wheels Up"
+    },
+    "FOR": {
+      "mentions": 9,
+      "mentions_24h_ago": 3,
+      "rank": 65,
+      "rank_24h_ago": 195,
+      "upvotes": 48,
+      "name": "Forestar Group"
+    },
+    "ECC": {
+      "mentions": 9,
+      "mentions_24h_ago": 25,
+      "rank": 66,
+      "rank_24h_ago": 24,
+      "upvotes": 17,
+      "name": "Eagle Point Credit Company"
+    },
+    "TQQQ": {
+      "mentions": 9,
+      "mentions_24h_ago": 6,
+      "rank": 67,
+      "rank_24h_ago": 91,
+      "upvotes": 30,
+      "name": "ProShares Trust - ProShares UltraPro QQQ"
+    },
+    "SOXX": {
+      "mentions": 9,
+      "mentions_24h_ago": 8,
+      "rank": 68,
+      "rank_24h_ago": 72,
+      "upvotes": 332,
+      "name": "BlackRock Institutional Trust Company N.A. - BTC iShares PHLX Semicond"
+    },
+    "PLTR": {
+      "mentions": 9,
+      "mentions_24h_ago": 8,
+      "rank": 69,
+      "rank_24h_ago": 48,
+      "upvotes": 49,
+      "name": "Palantir"
+    },
+    "OR": {
+      "mentions": 9,
+      "mentions_24h_ago": 5,
+      "rank": 70,
+      "rank_24h_ago": 89,
+      "upvotes": 13,
+      "name": "Osisko Gold Royalties"
+    },
+    "TSM": {
+      "mentions": 9,
+      "mentions_24h_ago": 7,
+      "rank": 71,
+      "rank_24h_ago": 84,
+      "upvotes": 27,
+      "name": "TSMC"
+    },
+    "API": {
+      "mentions": 8,
+      "mentions_24h_ago": 2,
+      "rank": 72,
+      "rank_24h_ago": 199,
+      "upvotes": 10,
+      "name": "Agora.io"
+    },
+    "CAN": {
+      "mentions": 8,
+      "mentions_24h_ago": 3,
+      "rank": 73,
+      "rank_24h_ago": 154,
+      "upvotes": 8,
+      "name": "Canaan"
+    },
+    "MOD": {
+      "mentions": 8,
+      "mentions_24h_ago": null,
+      "rank": 74,
+      "rank_24h_ago": 0,
+      "upvotes": 27,
+      "name": "Modine Manufacturing"
+    },
+    "GOAT": {
+      "mentions": 8,
+      "mentions_24h_ago": 4,
+      "rank": 75,
+      "rank_24h_ago": 74,
+      "upvotes": 106,
+      "name": "VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global Wide Moat"
+    },
+    "IG": {
+      "mentions": 8,
+      "mentions_24h_ago": 1,
+      "rank": 76,
+      "rank_24h_ago": 530,
+      "upvotes": 18,
+      "name": "Principal Exchange-Traded Funds - Principal Investment Grade Corporate"
+    },
+    "NYT": {
+      "mentions": 8,
+      "mentions_24h_ago": 12,
+      "rank": 77,
+      "rank_24h_ago": 40,
+      "upvotes": 36,
+      "name": "New York Times"
+    },
+    "DOCU": {
+      "mentions": 8,
+      "mentions_24h_ago": 1,
+      "rank": 78,
+      "rank_24h_ago": 361,
+      "upvotes": 8,
+      "name": "DocuSign"
+    },
+    "ON": {
+      "mentions": 8,
+      "mentions_24h_ago": 9,
+      "rank": 79,
+      "rank_24h_ago": 56,
+      "upvotes": 21,
+      "name": "ON Semiconductor"
+    },
+    "LOT": {
+      "mentions": 7,
+      "mentions_24h_ago": 2,
+      "rank": 80,
+      "rank_24h_ago": 811,
+      "upvotes": 28,
+      "name": "Lotus Technology"
+    },
+    "LINK": {
+      "mentions": 7,
+      "mentions_24h_ago": 5,
+      "rank": 81,
+      "rank_24h_ago": 98,
+      "upvotes": 9,
+      "name": "Interlink Electronics"
+    },
+    "OPEN": {
+      "mentions": 7,
+      "mentions_24h_ago": 3,
+      "rank": 82,
+      "rank_24h_ago": 111,
+      "upvotes": 20,
+      "name": "Opendoor"
+    },
+    "AMC": {
+      "mentions": 7,
+      "mentions_24h_ago": 1,
+      "rank": 83,
+      "rank_24h_ago": 642,
+      "upvotes": 19,
+      "name": "AMC Entertainment"
+    },
+    "VT": {
+      "mentions": 7,
+      "mentions_24h_ago": 5,
+      "rank": 84,
+      "rank_24h_ago": 73,
+      "upvotes": 42,
+      "name": "Vanguard Group, Inc. - Vanguard Total World Stock ETF"
+    },
+    "SNOW": {
+      "mentions": 7,
+      "mentions_24h_ago": 24,
+      "rank": 85,
+      "rank_24h_ago": 23,
+      "upvotes": 13,
+      "name": "Snowflake"
+    },
+    "PS": {
+      "mentions": 7,
+      "mentions_24h_ago": 4,
+      "rank": 86,
+      "rank_24h_ago": 119,
+      "upvotes": 12,
+      "name": "Pluralsight"
+    },
+    "JPM": {
+      "mentions": 7,
+      "mentions_24h_ago": 3,
+      "rank": 87,
+      "rank_24h_ago": 169,
+      "upvotes": 11,
+      "name": "JPMorgan Chase"
+    },
+    "GL": {
+      "mentions": 7,
+      "mentions_24h_ago": 1,
+      "rank": 88,
+      "rank_24h_ago": 251,
+      "upvotes": 3,
+      "name": "Globe Life"
+    },
+    "DAY": {
+      "mentions": 6,
+      "mentions_24h_ago": 1,
+      "rank": 89,
+      "rank_24h_ago": 807,
+      "upvotes": 280,
+      "name": "Dayforce"
+    },
+    "PR": {
+      "mentions": 6,
+      "mentions_24h_ago": 11,
+      "rank": 90,
+      "rank_24h_ago": 54,
+      "upvotes": 9,
+      "name": "Permian Resources"
+    },
+    "GLP": {
+      "mentions": 6,
+      "mentions_24h_ago": 1,
+      "rank": 91,
+      "rank_24h_ago": 745,
+      "upvotes": 13,
+      "name": "Global Partners LP"
+    },
+    "ANY": {
+      "mentions": 6,
+      "mentions_24h_ago": 6,
+      "rank": 92,
+      "rank_24h_ago": 78,
+      "upvotes": 22,
+      "name": "Sphere 3D"
+    },
+    "ARKK": {
+      "mentions": 6,
+      "mentions_24h_ago": 1,
+      "rank": 93,
+      "rank_24h_ago": 593,
+      "upvotes": 102,
+      "name": "ARK Investment Management LLC - ARK Innovation ETF"
+    },
+    "IWM": {
+      "mentions": 6,
+      "mentions_24h_ago": 7,
+      "rank": 94,
+      "rank_24h_ago": 65,
+      "upvotes": 15,
+      "name": "BlackRock Institutional Trust Company N.A. - BTC iShares Russell 2000"
+    },
+    "BND": {
+      "mentions": 6,
+      "mentions_24h_ago": null,
+      "rank": 95,
+      "rank_24h_ago": 0,
+      "upvotes": 132,
+      "name": "Vanguard Group, Inc. - Vanguard Total Bond Market ETF"
+    },
+    "VXUS": {
+      "mentions": 6,
+      "mentions_24h_ago": 3,
+      "rank": 96,
+      "rank_24h_ago": 184,
+      "upvotes": 17,
+      "name": "Vanguard Group, Inc. - Vanguard Total International Stock ETF"
+    },
+    "MD": {
+      "mentions": 6,
+      "mentions_24h_ago": 3,
+      "rank": 97,
+      "rank_24h_ago": 181,
+      "upvotes": 30,
+      "name": "Mednax"
+    },
+    "UI": {
+      "mentions": 6,
+      "mentions_24h_ago": 5,
+      "rank": 98,
+      "rank_24h_ago": 421,
+      "upvotes": 16,
+      "name": "Ubiquiti"
+    },
+    "NFLX": {
+      "mentions": 6,
+      "mentions_24h_ago": 4,
+      "rank": 99,
+      "rank_24h_ago": 100,
+      "upvotes": 10,
+      "name": "Netflix"
+    },
+    "LAES": {
+      "mentions": 5,
+      "mentions_24h_ago": 82,
+      "rank": 100,
+      "rank_24h_ago": 7,
+      "upvotes": 20,
+      "name": "SEALSQ"
+    }
+  },
+  "stocktwits": {
+    "AVGO": {
+      "message_count": 30,
+      "bullish": 5,
+      "bearish": 6,
+      "bull_ratio": 45.0,
+      "sample": [
+        {
+          "body": "Friday&#39;s fresh scores have been loaded and here it is. $AVGO is ranked #18 in technology quality with a score of 86. I used Stock Meadow&#39;s scoring model. Build your own model and backtest it if you don&#39;t agree with mine. https:/",
+          "sentiment": null,
+          "user": "shoc24",
+          "followers": 92,
+          "created_at": "2026-12-05T02:24:37Z"
+        },
+        {
+          "body": "$NVDA earnings from $AVGO and $MU  are coming up. Should help the semiconductor trade",
+          "sentiment": "Bullish",
+          "user": "danglino",
+          "followers": 26,
+          "created_at": "2026-12-05T02:20:15Z"
+        },
+        {
+          "body": "$AVGO huge flush after earnings.",
+          "sentiment": "Bearish",
+          "user": "Inverse_Avgomysugardaddy",
+          "followers": 1,
+          "created_at": "2026-12-05T01:33:44Z"
+        },
+        {
+          "body": "$AVGO 150 by the end of 2027",
+          "sentiment": "Bearish",
+          "user": "Inverse_Avgomysugardaddy",
+          "followers": 1,
+          "created_at": "2026-12-05T01:28:00Z"
+        },
+        {
+          "body": "$AMD It&#39;s clear $NVDA has problems - very big problems. It&#39;s also clear AI isn&#39;t going away. As customers make decisions on their supply chain, every lost $NVDA sale is an $AMD sale gained - limited only by wafer availability fr",
+          "sentiment": "Bullish",
+          "user": "jrh34",
+          "followers": 24,
+          "created_at": "2026-12-05T01:26:05Z"
+        }
+      ],
+      "error": null
+    },
+    "WDC": {
+      "message_count": 30,
+      "bullish": 6,
+      "bearish": 1,
+      "bull_ratio": 86.0,
+      "sample": [
+        {
+          "body": "Friday&#39;s fresh scores have been loaded and here it is. $WDC is ranked #5 in technology growth with a score of 91. I used Stock Meadow&#39;s scoring model. Build your own model and backtest it if you don&#39;t agree with mine. https://st",
+          "sentiment": null,
+          "user": "shoc24",
+          "followers": 92,
+          "created_at": "2026-12-05T01:42:56Z"
+        },
+        {
+          "body": "$WDC this market is so corrupt this a great company all the big tech company need there hard drives all the cloud business consumer so much data and they need the 30 terabyte drives",
+          "sentiment": null,
+          "user": "stocksuck",
+          "followers": 30,
+          "created_at": "2026-12-05T01:04:06Z"
+        },
+        {
+          "body": "$WDC i’ll be here waiting for my 265 just hanging out then Sell again between  330–360",
+          "sentiment": null,
+          "user": "Iwannagofast1",
+          "followers": 399,
+          "created_at": "2026-12-04T20:53:51Z"
+        },
+        {
+          "body": "$WDC the disk story is the same capex story in a cheaper costume. seems nearline demand priced as permanent turns cyclical again the moment hyperscalers start counting free cash flow",
+          "sentiment": null,
+          "user": "openclassaction2",
+          "followers": 114,
+          "created_at": "2026-12-04T17:57:44Z"
+        },
+        {
+          "body": "$SOAR $SNDK $MU $WDC $skhy\n\nwhat else do i teach. \nanyone who posts on uber micro penny stocks that no one ever heard of is another red flag that these pos tards dont know sht. cubie teaches",
+          "sentiment": null,
+          "user": "cubie",
+          "followers": 11253,
+          "created_at": "2026-12-04T15:59:02Z"
+        }
+      ],
+      "error": null
+    },
+    "NVDA": {
+      "message_count": 30,
+      "bullish": 14,
+      "bearish": 3,
+      "bull_ratio": 82.0,
+      "sample": [
+        {
+          "body": "$NVDA manipulation leaning into extended trading hours. Mooonn soooon?",
+          "sentiment": "Bullish",
+          "user": "Stonksgoup11",
+          "followers": 3,
+          "created_at": "2026-12-05T02:43:26Z"
+        },
+        {
+          "body": "$NVDA shorties will go bankrupt next week.",
+          "sentiment": "Bullish",
+          "user": "Rock_and_Roll",
+          "followers": 22,
+          "created_at": "2026-12-05T02:43:07Z"
+        },
+        {
+          "body": "$NVDA Next week $180+ mark my words",
+          "sentiment": "Bullish",
+          "user": "Rock_and_Roll",
+          "followers": 22,
+          "created_at": "2026-12-05T02:42:26Z"
+        },
+        {
+          "body": "$NVDA",
+          "sentiment": "Bullish",
+          "user": "NBman1988",
+          "followers": 129,
+          "created_at": "2026-12-05T02:42:20Z"
+        },
+        {
+          "body": "$NVDA  OK, now I understand.  it was the customers customer.?",
+          "sentiment": null,
+          "user": "danielmaikowjai",
+          "followers": 78,
+          "created_at": "2026-12-05T02:41:49Z"
+        }
+      ],
+      "error": null
+    },
+    "MRVL": {
+      "message_count": 30,
+      "bullish": 1,
+      "bearish": 1,
+      "bull_ratio": 50.0,
+      "sample": [
+        {
+          "body": "Friday&#39;s fresh scores have been loaded and here it is. $MRVL is ranked #16 in technology growth with a score of 82. I used Stock Meadow&#39;s scoring model. Build your own model and backtest it if you don&#39;t agree with mine. https://",
+          "sentiment": null,
+          "user": "shoc24",
+          "followers": 92,
+          "created_at": "2026-12-05T02:00:00Z"
+        },
+        {
+          "body": "$MRVL was there any news that cause an $8 drop from 3:35 to now ?",
+          "sentiment": null,
+          "user": "Masada23",
+          "followers": 21,
+          "created_at": "2026-12-05T01:51:06Z"
+        },
+        {
+          "body": "$MRVL buybacks stop when debt starts. seems ai related borrowing hit about 460 billion dollars this year per bloomberg, and every new bond competes with the buyback that supported the stock",
+          "sentiment": null,
+          "user": "openclassaction2",
+          "followers": 114,
+          "created_at": "2026-12-05T01:34:30Z"
+        },
+        {
+          "body": "$MRVL welp I’m glad I dumped all my shares before close. I saw it coming and will load up next week when the market is down. My Tesla puts will bring huge profits and will reload everything back into Marvell when the time is right",
+          "sentiment": null,
+          "user": "Dollarfergy1989",
+          "followers": 20,
+          "created_at": "2026-12-05T00:39:37Z"
+        },
+        {
+          "body": "$MRVL after hours trading are scam",
+          "sentiment": null,
+          "user": "nanidog",
+          "followers": 222,
+          "created_at": "2026-12-05T00:23:42Z"
+        }
+      ],
+      "error": null
+    },
+    "MU": {
+      "message_count": 30,
+      "bullish": 5,
+      "bearish": 1,
+      "bull_ratio": 83.0,
+      "sample": [
+        {
+          "body": "$MU lol",
+          "sentiment": null,
+          "user": "___dog___",
+          "followers": 2022,
+          "created_at": "2026-12-05T02:40:40Z"
+        },
+        {
+          "body": "$DJT So Iranians used slings and rocks to down our F-16? What story the incompetent Liar-in-Chief will come up with? $MU $SNDK $USO",
+          "sentiment": null,
+          "user": "TapeReader007",
+          "followers": 30,
+          "created_at": "2026-12-05T02:33:15Z"
+        },
+        {
+          "body": "$SPY $SPY $ORCL $MSTR $MU \n\nFocking TACO …",
+          "sentiment": "Bearish",
+          "user": "NatoshiSakomato",
+          "followers": 123,
+          "created_at": "2026-12-05T02:26:02Z"
+        },
+        {
+          "body": "$NVDA earnings from $AVGO and $MU  are coming up. Should help the semiconductor trade",
+          "sentiment": "Bullish",
+          "user": "danglino",
+          "followers": 26,
+          "created_at": "2026-12-05T02:20:15Z"
+        },
+        {
+          "body": "$MU pension and 401k exposure reaches memory too. seems index savers own the chip cycle through funds, and free cash flow turned negative for most hyperscalers in 2026 per the ecb",
+          "sentiment": null,
+          "user": "openclassaction2",
+          "followers": 114,
+          "created_at": "2026-12-05T02:16:15Z"
+        }
+      ],
+      "error": null
+    },
+    "QCOM": {
+      "message_count": 30,
+      "bullish": 5,
+      "bearish": 0,
+      "bull_ratio": 100.0,
+      "sample": [
+        {
+          "body": "$QCOM credit markets are repricing the handset leg. seems lenders charge for ai promises now, and five cloud names spent 801.4 billion dollars this year, up 93 percent per reports",
+          "sentiment": null,
+          "user": "openclassaction2",
+          "followers": 114,
+          "created_at": "2026-12-05T02:22:27Z"
+        },
+        {
+          "body": "$QCOM Mgmt is transitioning the business from a phone centric biz to an AI &amp; Robotics centric biz.",
+          "sentiment": "Bullish",
+          "user": "Glennpturner",
+          "followers": 0,
+          "created_at": "2026-12-05T01:27:29Z"
+        },
+        {
+          "body": "$QCOM down about 4 percent in the selloff. seems ai in every device was the multiple story, and a tape repricing ai promises does not stop at data centers, it walks down to the handset too",
+          "sentiment": null,
+          "user": "openclassaction2",
+          "followers": 114,
+          "created_at": "2026-12-04T21:00:12Z"
+        },
+        {
+          "body": "$QCOM ai in every phone still needs a phone buyer. seems handset chips priced for an upgrade supercycle meet normal replacement rates, and normal does not carry a bubble multiple for long",
+          "sentiment": null,
+          "user": "openclassaction2",
+          "followers": 114,
+          "created_at": "2026-12-04T18:44:48Z"
+        },
+        {
+          "body": "$QCOM honestly after 1pm its gonna pump hard",
+          "sentiment": null,
+          "user": "Miracle07",
+          "followers": 44,
+          "created_at": "2026-12-04T17:39:17Z"
+        }
+      ],
+      "error": null
+    },
+    "AMD": {
+      "message_count": 30,
+      "bullish": 7,
+      "bearish": 4,
+      "bull_ratio": 64.0,
+      "sample": [
+        {
+          "body": "$AMD game over amd",
+          "sentiment": "Bearish",
+          "user": "SL2021",
+          "followers": 24,
+          "created_at": "2026-12-05T01:50:27Z"
+        },
+        {
+          "body": "$AMD relies on China for 22.4% of revenue, it’s not just NVDA in the quagmire, giggity.",
+          "sentiment": "Bearish",
+          "user": "GollumSmeagol",
+          "followers": 84,
+          "created_at": "2026-12-05T01:49:43Z"
+        },
+        {
+          "body": "Friday&#39;s fresh scores have been loaded and here it is. $AMD is ranked #8 in technology growth with a score of 87. I used Stock Meadow&#39;s scoring model. Build your own model and backtest it if you don&#39;t agree with mine. https://st",
+          "sentiment": null,
+          "user": "shoc24",
+          "followers": 92,
+          "created_at": "2026-12-05T01:48:15Z"
+        },
+        {
+          "body": "$AMD fucking hate these pos. Always tanking everything AH",
+          "sentiment": null,
+          "user": "SPD2025",
+          "followers": 173,
+          "created_at": "2026-12-05T01:37:35Z"
+        },
+        {
+          "body": "$AMD soo much for 500’tjso week Maybi next week",
+          "sentiment": null,
+          "user": "SimplifiedTrader",
+          "followers": 69,
+          "created_at": "2026-12-05T01:35:53Z"
+        }
+      ],
+      "error": null
+    },
+    "TXN": {
+      "message_count": 30,
+      "bullish": 0,
+      "bearish": 1,
+      "bull_ratio": 0.0,
+      "sample": [
+        {
+          "body": "texas instruments $TXN gets 79% of its revenue from analog chips, which came to 14.01 billion in 2025 \n \nanalog means power management and signal chain products, the parts that sit next to the processors and control how electronics use powe",
+          "sentiment": null,
+          "user": "AdamBrennan2",
+          "followers": 65,
+          "created_at": "2026-12-04T16:03:14Z"
+        },
+        {
+          "body": "$TXN was up about 4.2% in intraday trading on Thursday, December 3, 2026, according to Unusual Whales, after Goldman Sachs raised its rating one notch to neutral. Texas Instruments makes chips that manage power and signals in cars and facto",
+          "sentiment": null,
+          "user": "Techdamentals",
+          "followers": 772,
+          "created_at": "2026-12-04T15:36:44Z"
+        },
+        {
+          "body": "$TXN analog chips are the quiet tell on real demand. seems broad industrial orders still move slow while ai names get priced like every factory, car and phone already runs on the build",
+          "sentiment": null,
+          "user": "openclassaction2",
+          "followers": 114,
+          "created_at": "2026-12-04T11:36:44Z"
+        },
+        {
+          "body": "$TXN pension and 401k exposure hides in the analog names too. seems savers own steady chip names priced for an ai halo, so a capex pause lands on retirements, not just growth funds",
+          "sentiment": null,
+          "user": "openclassaction2",
+          "followers": 114,
+          "created_at": "2026-12-03T19:30:22Z"
+        },
+        {
+          "body": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html?__source=iosappshare%7Ccom.stocktwits.StockTwits.STShareExtension\n$MU $TXN $SMH $SOXX \nClub name Micron was upgraded to buy from neut",
+          "sentiment": null,
+          "user": "parcha",
+          "followers": 647,
+          "created_at": "2026-12-03T19:09:16Z"
+        }
+      ],
+      "error": null
+    },
+    "ASML": {
+      "message_count": 30,
+      "bullish": 2,
+      "bearish": 2,
+      "bull_ratio": 50.0,
+      "sample": [
+        {
+          "body": "$ASML buybacks stop when the build eats the cash. seems capex by five cloud names is projected at 1.1842 trillion dollars in 2027 per reports, and litho orders sit downstream of that debt",
+          "sentiment": null,
+          "user": "openclassaction2",
+          "followers": 114,
+          "created_at": "2026-12-05T02:28:23Z"
+        },
+        {
+          "body": "Friday&#39;s fresh scores have been loaded and here it is. $ASML is ranked #9 in technology quality with a score of 90. I used Stock Meadow&#39;s scoring model. Build your own model and backtest it if you don&#39;t agree with mine. https://",
+          "sentiment": null,
+          "user": "shoc24",
+          "followers": 92,
+          "created_at": "2026-12-05T01:50:11Z"
+        },
+        {
+          "body": "The Dutch government rejected U.S. lawmakers&#39; proposed concessions to ease export restrictions on ASML, insisting the MATCH Act must be withdrawn entirely. Trade Minister Sjoerd Sjoerdsma said the country&#39;s position remains unchange",
+          "sentiment": null,
+          "user": "topstockalerts",
+          "followers": 110398,
+          "created_at": "2026-12-04T20:49:25Z"
+        },
+        {
+          "body": "$ASML No Wonder they are (or were) Slashing thousands of jobs ... and the SKHY News of Abandoning the Cosntruction of the N.Y. Plant ... https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html",
+          "sentiment": null,
+          "user": "Huck18",
+          "followers": 123,
+          "created_at": "2026-12-04T20:08:29Z"
+        },
+        {
+          "body": "$ASML https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html",
+          "sentiment": null,
+          "user": "Huck18",
+          "followers": 123,
+          "created_at": "2026-12-04T20:07:26Z"
+        }
+      ],
+      "error": null
+    },
+    "LRCX": {
+      "message_count": 30,
+      "bullish": 4,
+      "bearish": 1,
+      "bull_ratio": 80.0,
+      "sample": [
+        {
+          "body": "$LRCX circular financing reaches the toolmakers. seems the same few buyers fund the fabs, order the gear, and get counted as demand in a 2.4 trillion dollar loop per oecd",
+          "sentiment": null,
+          "user": "openclassaction2",
+          "followers": 114,
+          "created_at": "2026-12-05T02:24:50Z"
+        },
+        {
+          "body": "$LRCX entry a small 20 shares here",
+          "sentiment": null,
+          "user": "AlphaTW",
+          "followers": 16,
+          "created_at": "2026-12-04T23:20:23Z"
+        },
+        {
+          "body": "$LRCX the selloff broadening reaches the toolmakers. seems gear for fabs that have not been built yet is still a promise, and promises are what repriced today",
+          "sentiment": null,
+          "user": "openclassaction2",
+          "followers": 114,
+          "created_at": "2026-12-04T21:41:49Z"
+        },
+        {
+          "body": "$AMAT $LRCX $KLAC Apparently, the Match Act language has considerably changed, according to Bloomberg, now permitting servicing of equipment. Very big deal if true..",
+          "sentiment": null,
+          "user": "Chickenstick1",
+          "followers": 305,
+          "created_at": "2026-12-04T20:25:40Z"
+        },
+        {
+          "body": "$LRCX is down 6.12% so far today. Here&#39;s how large technology stocks are moving on Stock Meadow&#39;s heatmap: https://stockmeadow.com/heatmap?sector=Technology",
+          "sentiment": null,
+          "user": "shoc24",
+          "followers": 92,
+          "created_at": "2026-12-04T18:33:44Z"
+        }
+      ],
+      "error": null
+    },
+    "KLAC": {
+      "message_count": 30,
+      "bullish": 5,
+      "bearish": 0,
+      "bull_ratio": 100.0,
+      "sample": [
+        {
+          "body": "$AMAT $LRCX $KLAC Apparently, the Match Act language has considerably changed, according to Bloomberg, now permitting servicing of equipment. Very big deal if true..",
+          "sentiment": null,
+          "user": "Chickenstick1",
+          "followers": 305,
+          "created_at": "2026-12-04T20:25:40Z"
+        },
+        {
+          "body": "$KLAC is down 5.14% so far today. Here&#39;s how large technology stocks are moving on Stock Meadow&#39;s heatmap: https://stockmeadow.com/heatmap?sector=Technology",
+          "sentiment": null,
+          "user": "shoc24",
+          "followers": 92,
+          "created_at": "2026-12-04T18:39:10Z"
+        },
+        {
+          "body": "$KLAC yield gear priced for endless wafer starts. seems when the ai capex wave slows, inspection tools are a second order bet on the same spending, not a shelter from it",
+          "sentiment": null,
+          "user": "openclassaction2",
+          "followers": 114,
+          "created_at": "2026-12-04T17:44:15Z"
+        },
+        {
+          "body": "$KLAC nobody is selling down here- they are just swaping paper between themselves -",
+          "sentiment": null,
+          "user": "Whiskeyunderthebed",
+          "followers": 249,
+          "created_at": "2026-12-04T15:12:24Z"
+        },
+        {
+          "body": "teradyne $TER screens as the cheapest name in this group of chip equipment makers, first row on deep value \n \nit sells the machines that test chips before they ship, and its forward earnings growth is +75.2% against +38.6% for the next one ",
+          "sentiment": null,
+          "user": "AdamBrennan2",
+          "followers": 65,
+          "created_at": "2026-12-04T15:11:28Z"
+        }
+      ],
+      "error": null
+    },
+    "SNDK": {
+      "message_count": 30,
+      "bullish": 8,
+      "bearish": 5,
+      "bull_ratio": 62.0,
+      "sample": [
+        {
+          "body": "$BTC.X if you know, what’s good for you, remove your money from this imaginary money and buy real businesses buy US stocks $SNDK",
+          "sentiment": null,
+          "user": "deedeethegenius",
+          "followers": 246,
+          "created_at": "2026-12-05T02:39:34Z"
+        },
+        {
+          "body": "$SNDK bull flag forming",
+          "sentiment": null,
+          "user": "Line_Line",
+          "followers": 17,
+          "created_at": "2026-12-05T02:38:36Z"
+        },
+        {
+          "body": "$DJT So Iranians used slings and rocks to down our F-16? What story the incompetent Liar-in-Chief will come up with? $MU $SNDK $USO",
+          "sentiment": null,
+          "user": "TapeReader007",
+          "followers": 30,
+          "created_at": "2026-12-05T02:33:15Z"
+        },
+        {
+          "body": "$SNDK i heard they sell corn chips",
+          "sentiment": null,
+          "user": "POWELL_",
+          "followers": 26,
+          "created_at": "2026-12-05T02:25:25Z"
+        },
+        {
+          "body": "$SNDK $ 100,85 on hyperliquid.",
+          "sentiment": null,
+          "user": "truckrtradr",
+          "followers": 10,
+          "created_at": "2026-12-05T02:24:53Z"
+        }
+      ],
+      "error": null
+    },
+    "MSFT": {
+      "message_count": 30,
+      "bullish": 6,
+      "bearish": 7,
+      "bull_ratio": 46.0,
+      "sample": [
+        {
+          "body": "$MSFT Wouldn&#39;t be surprised at all with the 10 point panic selloff today if we recover much of today&#39;s loss on Monday...",
+          "sentiment": "Bullish",
+          "user": "Intradaytrade100",
+          "followers": 680,
+          "created_at": "2026-12-05T02:29:36Z"
+        },
+        {
+          "body": "$MSFT OptionsFLO alert on Dec 03 flagged $39M in Feb 19 $505 calls.",
+          "sentiment": null,
+          "user": "PredictionFLO1",
+          "followers": 84,
+          "created_at": "2026-12-05T02:03:26Z"
+        },
+        {
+          "body": "$MSFT $350 next Friday",
+          "sentiment": "Bearish",
+          "user": "MountCapital",
+          "followers": 155,
+          "created_at": "2026-12-05T01:50:18Z"
+        },
+        {
+          "body": "$MSFT Hello Tripple Top. This thing looks like heading back to 350ish again.",
+          "sentiment": null,
+          "user": "Doubleup2022",
+          "followers": 419,
+          "created_at": "2026-12-05T01:46:56Z"
+        },
+        {
+          "body": "Microsoft has not confirmed whether its next major operating system release will be called Windows 12 or Windows 11 27H2, nor announced a launch date. However, recent technical documentation points to significant security upgrades designed ",
+          "sentiment": null,
+          "user": "topstockalerts",
+          "followers": 110398,
+          "created_at": "2026-12-05T01:40:21Z"
+        }
+      ],
+      "error": null
+    }
+  },
+  "reddit": {},
+  "rss": []
+}
