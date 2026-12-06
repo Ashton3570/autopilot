@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "asOf": "Fri, Dec 4, 2026",
+  "asOf": "Sat, Dec 5, 2026",
   "events": [
     {
       "date": "2026-12-11",
@@ -52,7 +52,7 @@
       "country": "Switzerland",
       "event": "SNB Interest Rate Decision",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.00%",
       "previous": "0.00%",
       "description": "Swiss National Bank (SNB) governing board members come to a consensus on where to set the target range for the rate. Traders watch interest rate changes closely as short term interest rates are the primary factor in currency valuation.<BR/><BR/>A higher than expected rate is positive/bullish for the CHF, while a lower than expected rate is negative/bearish for the CHF.",
       "high_impact": true
@@ -272,7 +272,7 @@
       "country": "United States",
       "event": "Core CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.9%",
       "previous": "2.6%",
       "description": "The Core Consumer Price Index (CPI) measures the changes in the price of goods\nand services, excluding food and energy. The CPI measures price change from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
@@ -294,7 +294,7 @@
       "country": "United States",
       "event": "CPI",
       "actual": "",
-      "consensus": "0.0%",
+      "consensus": "-0.1%",
       "previous": "0.4%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. <BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
@@ -305,7 +305,7 @@
       "country": "United States",
       "event": "CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "3.7%",
       "previous": "3.7%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a title=\"\" href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
@@ -349,7 +349,7 @@
       "country": "United States",
       "event": "Initial Jobless Claims",
       "actual": "",
-      "consensus": "",
+      "consensus": "193K",
       "previous": "181K",
       "description": "Initial Jobless Claims measures the number of individuals who filed for unemployment insurance for the first time during the past week. This is the earliest U.S. economic data, but the market impact varies from week to week.<BR/><BR/>A higher than expected reading should be taken as negative/bearish for the USD, while a lower than expected reading should be taken as positive/bullish for the USD.",
       "high_impact": true
@@ -374,6 +374,17 @@
       "consensus": "",
       "previous": "0.0%",
       "description": "Real Earnings measures Wages, salaries, and other earnings, corrected for inflation over time so as to produce a measure of actual changes in purchasing power. A higher than expected number should be taken as positive to the USD, while a lower than expected number as negative",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-11",
+      "time_gmt": "09:00",
+      "country": "Euro Zone",
+      "event": "ECB's Elderson Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Frank Elderson, member of the Executive Board and Vice-Chair of the Supervisory Board of the European Central Bank, is set to speak. His speeches often contain indications related to the future possible direction of monetary policy.",
       "high_impact": false
     },
     {

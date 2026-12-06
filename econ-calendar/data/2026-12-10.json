@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "asOf": "Fri, Dec 4, 2026",
+  "asOf": "Sat, Dec 5, 2026",
   "events": [
     {
       "date": "2026-12-10",
@@ -41,7 +41,7 @@
       "country": "Germany",
       "event": "German Trade Balance",
       "actual": "",
-      "consensus": "",
+      "consensus": "16.7B",
       "previous": "15.6B",
       "description": "The Trade Balance measures the difference in worth between exported and imported goods over the month. A positive number indicates that more goods were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": false
@@ -147,6 +147,17 @@
     },
     {
       "date": "2026-12-10",
+      "time_gmt": "07:55",
+      "country": "Euro Zone",
+      "event": "ECB's Lane Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Philip R. Lane, member of the Executive Board of the European Central Bank, is set to speak. His speeches often contain indications on the future possible direction of monetary policy.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-10",
       "time_gmt": "09:45",
       "country": "Canada",
       "event": "BoC Rate Statement",
@@ -162,7 +173,7 @@
       "country": "Canada",
       "event": "BoC Interest Rate Decision",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.75%",
       "previous": "2.50%",
       "description": "Bank of Canada (BOC) governing council members come to a consensus on where to set the rate.Traders watch interest rate changes closely as short term interest rates are the primary factor in currency valuation.\r\n<BR/><BR/>A higher than expected rate is positive/bullish for the CAD, while a lower than expected rate is negative/bearish for the CAD.",
       "high_impact": true
@@ -173,9 +184,9 @@
       "country": "United States",
       "event": "Existing Home Sales",
       "actual": "",
-      "consensus": "",
-      "previous": "-5.5%",
-      "description": "Existing Home Sales measures the change in the number of existing (not new) residential buildings that were sold during the previous month. This report helps to gauge the strength of the U.S. housing market and is a key indicator of overall economic strength.<br/>A higher than expected number should be taken as positive to the USD, while a lower than expected number as negative",
+      "consensus": "3.65M",
+      "previous": "3.75M",
+      "description": "Existing Home Sales measures the change in the annualized number of existing residential buildings that were sold during the previous month. This report helps to gauge the strength of the U.S. housing market and is a key indicator of overall economic strength.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
     },
     {
@@ -185,8 +196,8 @@
       "event": "Existing Home Sales",
       "actual": "",
       "consensus": "",
-      "previous": "3.75M",
-      "description": "Existing Home Sales measures the change in the annualized number of existing residential buildings that were sold during the previous month. This report helps to gauge the strength of the U.S. housing market and is a key indicator of overall economic strength.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
+      "previous": "-5.5%",
+      "description": "Existing Home Sales measures the change in the number of existing (not new) residential buildings that were sold during the previous month. This report helps to gauge the strength of the U.S. housing market and is a key indicator of overall economic strength.<br/>A higher than expected number should be taken as positive to the USD, while a lower than expected number as negative",
       "high_impact": false
     },
     {
@@ -433,6 +444,17 @@
     },
     {
       "date": "2026-12-10",
+      "time_gmt": "13:00",
+      "country": "Euro Zone",
+      "event": "ECB's Elderson Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Frank Elderson, member of the Executive Board and Vice-Chair of the Supervisory Board of the European Central Bank, is set to speak. His speeches often contain indications related to the future possible direction of monetary policy.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-10",
       "time_gmt": "14:00",
       "country": "United States",
       "event": "Interest Rate Projection - 1st Yr",
@@ -580,7 +602,7 @@
       "country": "Japan",
       "event": "BSI Large Manufacturing Conditions",
       "actual": "",
-      "consensus": "",
+      "consensus": "8.2",
       "previous": "7.6",
       "description": "The Business Sentiment Index (BSI) Large Manufacturing Conditions Index measures business sentiment in manufacturing. The data is derived from a survey of large Japanese manufacturers. It is a key indicator of the strength of the Japanese economy, which relies heavily on the manufacturing industry. A level above zero indicates improving conditions; a level below indicates worsening conditions. This survey may help to predict the Bank of Japan's Tankan Large Manufacturing Index which is generally released about a week later.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
       "high_impact": false
@@ -613,7 +635,7 @@
       "country": "Japan",
       "event": "PPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "7.2%",
       "previous": "7.1%",
       "description": "The Corporate Goods Price Index (CGPI) measures the change in the selling prices of goods purchased by Japanese corporations. The CGPI measures the change in the rate of inflation in Japan from the perspective of the manufacturer and is correlated with consumer price inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
       "high_impact": true
@@ -624,7 +646,7 @@
       "country": "Japan",
       "event": "PPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.4%",
       "previous": "0.7%",
       "description": "The Corporate Goods Price Index measures the price movement of domestically-produced and domestically-used goods with sample prices, collected either from the producer or wholesaler of these goods. (was WPI before).",
       "high_impact": true

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "asOf": "Fri, Dec 4, 2026",
+  "asOf": "Sat, Dec 5, 2026",
   "events": [
     {
       "date": "2026-12-09",
@@ -8,7 +8,7 @@
       "country": "Japan",
       "event": "Economy Watchers Current Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "45.8",
       "previous": "46.1",
       "description": "The Economy Watchers Current Index measures the current mood of businesses that directly service consumers, such as barbers, taxi drivers, and waiters. The data is compiled from a survey of about 2,000 workers. A reading above 50.0 indicates optimism; below indicates pessimism.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
       "high_impact": false
@@ -19,7 +19,7 @@
       "country": "Germany",
       "event": "German Industrial Production",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.1%",
       "previous": "0.7%",
       "description": "German Industrial Production measures the change in the total inflation-adjusted value of output produced by manufacturers, mines, and utilities.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": false
@@ -74,7 +74,7 @@
       "country": "France",
       "event": "French Trade Balance",
       "actual": "",
-      "consensus": "",
+      "consensus": "-6.9B",
       "previous": "-7.3B",
       "description": "The Trade Balance index measures the difference in worth between exported and imported goods over the reported month.\r\nExport demand is directly linked to currency demand, while export demand also has an impact on production levels.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR,\r\nwhile a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": false
@@ -96,7 +96,7 @@
       "country": "United States",
       "event": "NFIB Small Business Optimism",
       "actual": "",
-      "consensus": "",
+      "consensus": "98.3",
       "previous": "97.8",
       "description": "The National Federation of Independent Business (NFIB) Small Business Optimism Index is a composite of ten seasonally adjusted components. It provides a indication of the health of small businesses in the U.S., which account of roughly 50% of the nation's private workforce.",
       "high_impact": false
@@ -162,7 +162,7 @@
       "country": "United States",
       "event": "Nonfarm Productivity",
       "actual": "",
-      "consensus": "3.6%",
+      "consensus": "4.3%",
       "previous": "3.6%",
       "description": "Nonfarm Productivity measures the annualized change in labor efficiency when producing goods and services, excluding the farming industry. Productivity and labor-related inflation are directly linked-a drop in a worker's productivity is equivalent to a rise in their wage.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
@@ -173,7 +173,7 @@
       "country": "United States",
       "event": "Trade Balance",
       "actual": "",
-      "consensus": "",
+      "consensus": "-119.40B",
       "previous": "-105.00B",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -184,7 +184,7 @@
       "country": "United States",
       "event": "Unit Labor Costs",
       "actual": "",
-      "consensus": "-0.7%",
+      "consensus": "-1.4%",
       "previous": "-0.7%",
       "description": "Unit Labor Costs measure the annualized change in the price businesses pay for labor, excluding the farming industry. It is a leading indicator of consumer inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -217,7 +217,7 @@
       "country": "Canada",
       "event": "Trade Balance",
       "actual": "",
-      "consensus": "",
+      "consensus": "4.90B",
       "previous": "5.35B",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CAD, while a lower than expected reading should be taken as negative/bearish for the CAD.",
       "high_impact": false
@@ -305,7 +305,7 @@
       "country": "China",
       "event": "Trade Balance",
       "actual": "",
-      "consensus": "",
+      "consensus": "745.00B",
       "previous": "712.78B",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CNY, while a lower than expected reading should be taken as negative/bearish for the CNY.",
       "high_impact": false
@@ -316,7 +316,7 @@
       "country": "China",
       "event": "Trade Balance (USD)",
       "actual": "",
-      "consensus": "",
+      "consensus": "118.50B",
       "previous": "105.28B",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CNY, while a lower than expected reading should be taken as negative/bearish for the CNY.",
       "high_impact": false
@@ -382,7 +382,7 @@
       "country": "Japan",
       "event": "M2 Money Stock",
       "actual": "",
-      "consensus": "",
+      "consensus": "1.7%",
       "previous": "1.7%",
       "description": "Monetary aggregates, known also as \"money supply\", is the quantity of currency available within the economy to purchase goods and services. Depending on the degree of liquidity chosen to define an asset as money, various monetary aggregates are distinguished: M0, M1, M2, M3, M4, etc. Not all of them are used by every country. Note that methodology of calculating money supply varies between countries. M2 is a monetary aggregate that includes all physical currency circulating in the economy (banknotes and coins), operational deposits in central bank, money in current accounts, saving accounts, money market deposits and small certificates of deposit. Excess money supply growth potentially can cause inflation and generate fears that the government may tighten money growth by allowing the interest rates to rise which in turn, lowers future prices. M2 = Currency in circulation + demand deposits (private sector) + time and savings deposits (private sector).<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
       "high_impact": false
@@ -448,7 +448,7 @@
       "country": "China",
       "event": "CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.6%",
       "previous": "0.7%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CNY, while a lower than expected reading should be taken as negative/bearish for the CNY.",
       "high_impact": true
@@ -459,7 +459,7 @@
       "country": "China",
       "event": "CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.2%",
       "previous": "0.0%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CNY, while a lower than expected reading should be taken as negative/bearish for the CNY.",
       "high_impact": true
@@ -470,7 +470,7 @@
       "country": "China",
       "event": "PPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "5.2%",
       "previous": "5.7%",
       "description": "The Producer Price Index (PPI) measures the change in the price of goods sold by manufacturers. It is a leading indicator of consumer price inflation, which accounts for the majority of overall inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CNY, while a lower than expected reading should be taken as negative/bearish for the CNY.",
       "high_impact": true
