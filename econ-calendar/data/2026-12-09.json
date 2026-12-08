@@ -1,14 +1,14 @@
 {
   "date": "2026-12-09",
-  "asOf": "Sun, Dec 6, 2026",
+  "asOf": "Tue, Dec 8, 2026",
   "events": [
     {
       "date": "2026-12-09",
       "time_gmt": "24H",
       "country": "Japan",
       "event": "Economy Watchers Current Index",
-      "actual": "",
-      "consensus": "45.8",
+      "actual": "45.7",
+      "consensus": "45.7",
       "previous": "46.1",
       "description": "The Economy Watchers Current Index measures the current mood of businesses that directly service consumers, such as barbers, taxi drivers, and waiters. The data is compiled from a survey of about 2,000 workers. A reading above 50.0 indicates optimism; below indicates pessimism.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
       "high_impact": false
@@ -74,7 +74,7 @@
       "country": "France",
       "event": "French Trade Balance",
       "actual": "",
-      "consensus": "-6.9B",
+      "consensus": "-6.4B",
       "previous": "-7.3B",
       "description": "The Trade Balance index measures the difference in worth between exported and imported goods over the reported month.\r\nExport demand is directly linked to currency demand, while export demand also has an impact on production levels.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR,\r\nwhile a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": false
@@ -96,7 +96,7 @@
       "country": "United States",
       "event": "NFIB Small Business Optimism",
       "actual": "",
-      "consensus": "98.3",
+      "consensus": "98.0",
       "previous": "97.8",
       "description": "The National Federation of Independent Business (NFIB) Small Business Optimism Index is a composite of ten seasonally adjusted components. It provides a indication of the health of small businesses in the U.S., which account of roughly 50% of the nation's private workforce.",
       "high_impact": false
@@ -107,7 +107,7 @@
       "country": "Brazil",
       "event": "Retail Sales",
       "actual": "",
-      "consensus": "",
+      "consensus": "1.8%",
       "previous": "1.7%",
       "description": "Retail Sales measure the change in the total value of inflation-adjusted sales at the retail level. It is the foremost indicator of consumer spending, which accounts for the majority of overall economic activity. <BR/><BR/>A higher than expected reading should be taken as positive/bullish for the BRL, while a lower than expected reading should be taken as negative/bearish for the BRL.",
       "high_impact": true
@@ -118,7 +118,7 @@
       "country": "Brazil",
       "event": "Retail Sales",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.1%",
       "previous": "0.2%",
       "description": "Retail Sales measure the change in the total value of inflation-adjusted sales at the retail level. It is the foremost indicator of consumer spending, which accounts for the majority of overall economic activity.<br/>A higher than expected reading should be taken as positive/bullish for the BRL while a lower than expected reading should be taken as negative/bearish for the BRL.",
       "high_impact": true
@@ -162,8 +162,8 @@
       "country": "United States",
       "event": "Nonfarm Productivity",
       "actual": "",
-      "consensus": "4.3%",
-      "previous": "3.6%",
+      "consensus": "3.6%",
+      "previous": "1.4%",
       "description": "Nonfarm Productivity measures the annualized change in labor efficiency when producing goods and services, excluding the farming industry. Productivity and labor-related inflation are directly linked-a drop in a worker's productivity is equivalent to a rise in their wage.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
     },
@@ -173,7 +173,7 @@
       "country": "United States",
       "event": "Trade Balance",
       "actual": "",
-      "consensus": "-119.40B",
+      "consensus": "-119.30B",
       "previous": "-105.00B",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -184,8 +184,8 @@
       "country": "United States",
       "event": "Unit Labor Costs",
       "actual": "",
-      "consensus": "-1.4%",
-      "previous": "-0.7%",
+      "consensus": "-0.7%",
+      "previous": "1.2%",
       "description": "Unit Labor Costs measure the annualized change in the price businesses pay for labor, excluding the farming industry. It is a leading indicator of consumer inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
     },
@@ -279,78 +279,12 @@
     },
     {
       "date": "2026-12-09",
-      "time_gmt": "17:01",
-      "country": "China",
-      "event": "Exports",
-      "actual": "",
-      "consensus": "",
-      "previous": "28.70M",
-      "description": "Exports of goods and services consist of transactions in goods and services (sales, barter, gifts or grants) from residents to non-residents. Exports free on board (f.o.b.) and imports cost insurance freight (c.i.f.) are, in general, customs statistics reported under the general trade statistics according to the recommendations of the UN International Trade Statistics.\r\nA higher than expected number should be taken as positive to the CNY, while a lower than expected number as negative.",
-      "high_impact": false
-    },
-    {
-      "date": "2026-12-09",
-      "time_gmt": "17:01",
-      "country": "China",
-      "event": "Imports",
-      "actual": "",
-      "consensus": "",
-      "previous": "34.70M",
-      "description": "Exports free on board (f.o.b.) and Imports cost insurance freight (c.i.f.) are, in general, customs statistics reported under the general trade statistics according to the recommendations of the UN International Trade Statistics. For some countries Imports are reported as f.o.b. instead of c.i.f. which is generally accepted. When reporting Imports as f.o.b. you will have the effect of reducing the value of Imports by the amount of the cost of insurance and freight.\r\nA higher than expected number should be taken as positive to the CNY, while a lower than expected number as negative.",
-      "high_impact": false
-    },
-    {
-      "date": "2026-12-09",
-      "time_gmt": "17:01",
-      "country": "China",
-      "event": "Trade Balance",
-      "actual": "",
-      "consensus": "745.00B",
-      "previous": "712.78B",
-      "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CNY, while a lower than expected reading should be taken as negative/bearish for the CNY.",
-      "high_impact": false
-    },
-    {
-      "date": "2026-12-09",
-      "time_gmt": "17:02",
-      "country": "China",
-      "event": "Trade Balance (USD)",
-      "actual": "",
-      "consensus": "118.50B",
-      "previous": "105.28B",
-      "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CNY, while a lower than expected reading should be taken as negative/bearish for the CNY.",
-      "high_impact": false
-    },
-    {
-      "date": "2026-12-09",
-      "time_gmt": "17:02",
-      "country": "China",
-      "event": "Exports",
-      "actual": "",
-      "consensus": "",
-      "previous": "35.2%",
-      "description": "Exports of goods and services consist of transactions in goods and services (sales, barter, gifts or grants) from residents to non-residents. </BR>A higher than expected reading should be taken as positive/bullish for the CNY , while a lower than expected reading should be taken as negative/bearish for the CNY.",
-      "high_impact": false
-    },
-    {
-      "date": "2026-12-09",
-      "time_gmt": "17:02",
-      "country": "China",
-      "event": "Imports",
-      "actual": "",
-      "consensus": "",
-      "previous": "41.6%",
-      "description": "Chinese Imports measures all goods and services brought into the country from another country in a legitimate fashion, typically for use in trade. Import goods or services are provided to domestic consumers by foreign producers. A lower than expected number should be taken as positive to the CNY while a higher than expected number as negative",
-      "high_impact": false
-    },
-    {
-      "date": "2026-12-09",
       "time_gmt": "18:00",
       "country": "South Korea",
       "event": "GDP",
       "actual": "",
-      "consensus": "1.0%",
-      "previous": "1.0%",
+      "consensus": "3.4%",
+      "previous": "3.7%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the KRW, while a lower than expected reading should be taken as negative/bearish for the KRW.",
       "high_impact": true
     },
@@ -360,8 +294,8 @@
       "country": "South Korea",
       "event": "GDP",
       "actual": "",
-      "consensus": "3.4%",
-      "previous": "3.4%",
+      "consensus": "1.0%",
+      "previous": "0.6%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the KRW, while a lower than expected reading should be taken as negative/bearish for the KRW.",
       "high_impact": true
     },

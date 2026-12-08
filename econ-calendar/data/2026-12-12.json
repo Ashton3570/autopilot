@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "asOf": "Sun, Dec 6, 2026",
+  "asOf": "Tue, Dec 8, 2026",
   "events": [
     {
       "date": "2026-12-12",
@@ -290,6 +290,39 @@
     },
     {
       "date": "2026-12-12",
+      "time_gmt": "04:00",
+      "country": "New Zealand",
+      "event": "Budget Balance",
+      "actual": "",
+      "consensus": "",
+      "previous": "-9.310B",
+      "description": "The Economic and Fiscal Updates provide a detailed statement of the Government's financial position including updated economic and fiscal forecasts, analysis of the fiscal position and a summary of specific fiscal risks. These forecasts are published twice each year: The Budget Economic and Fiscal Update (BEFU) is published with other Budget documents in May of each year, and the Half-Yearly Economic and Fiscal Update (HYEFU) is produced in December.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-12",
+      "time_gmt": "04:00",
+      "country": "New Zealand",
+      "event": "Net Debt Forecast",
+      "actual": "",
+      "consensus": "",
+      "previous": "42.40%",
+      "description": "The Treasury produces forecasts of the New Zealand economy and of the financial position of the Government of New Zealand at various times during the year for publication in Economic and Fiscal Updates: Budget Economic and Fiscal Update (BEFU) and Half Year Economic and Fiscal Update (HYEFU).",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-12",
+      "time_gmt": "04:00",
+      "country": "New Zealand",
+      "event": "Economic Forecast",
+      "actual": "",
+      "consensus": "",
+      "previous": "-15.060B",
+      "description": "The Treasury produces forecasts of the New Zealand economy and of the financial position of the Government of New Zealand at various times during the year for publication in Economic and Fiscal Updates: Budget Economic and Fiscal Update (BEFU) and Half Year Economic and Fiscal Update (HYEFU).",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-12",
       "time_gmt": "04:30",
       "country": "United Kingdom",
       "event": "Inflation Expectations",
@@ -345,6 +378,17 @@
     },
     {
       "date": "2026-12-12",
+      "time_gmt": "06:30",
+      "country": "India",
+      "event": "FX Reserves, USD",
+      "actual": "",
+      "consensus": "",
+      "previous": "699.39B",
+      "description": "International reserves are used to settle balance of payments deficits between countries. International reserves are made up of foreign currency assets, gold, holdings of SDRs and reserve position in the IMF.Usually includes foreign currencies themselves, other assets denominated in foreign currencies, and particular amount of special drawing rights (SDRs). A foreign exchange reserve is a useful precaution for countries exposed to financial crises. It can be used for the purpose of intervening in the exchange market to influence or peg the exchange rate.</BR>A higher than expected reading should be taken as positive/bullish for the INR , while a lower than expected reading should be taken as negative/bearish for the INR.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-12",
       "time_gmt": "07:00",
       "country": "United Kingdom",
       "event": "NIESR Monthly GDP Tracker",
@@ -372,7 +416,7 @@
       "event": "CPI",
       "actual": "",
       "consensus": "",
-      "previous": "0.14%",
+      "previous": "4.63%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the BRL, while a lower than expected reading should be taken as negative/bearish for the BRL.",
       "high_impact": true
     },
@@ -383,7 +427,7 @@
       "event": "CPI",
       "actual": "",
       "consensus": "",
-      "previous": "4.63%",
+      "previous": "0.14%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the BRL, while a lower than expected reading should be taken as negative/bearish for the BRL.",
       "high_impact": true
     },
