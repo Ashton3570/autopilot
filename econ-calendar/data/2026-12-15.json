@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "asOf": "Wed, Dec 9, 2026",
+  "asOf": "Thu, Dec 10, 2026",
   "events": [
     {
       "date": "2026-12-15",
@@ -184,7 +184,7 @@
       "country": "Canada",
       "event": "Manufacturing Sales",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.3%",
       "previous": "0.0%",
       "description": "Manufacturing Sales measures the change in the overall value of sales made at the manufacturing level.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CAD, while a lower than expected reading should be taken as negative/bearish for the CAD.",
       "high_impact": false
@@ -295,17 +295,6 @@
       "event": "Current Account",
       "actual": "",
       "consensus": "",
-      "previous": "-1.67B",
-      "description": "The Current Account index measures the difference in value between exported and imported goods, services and interest payments during the reported month. The goods portion is the same as the monthly Trade Balance figure. Because foreigners must buy the domestic currency to pay for the nation's exports the data can have a sizable affect on the NZD.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the NZD,\r\nwhile a lower than expected reading should be taken as negative/bearish for the NZD.",
-      "high_impact": false
-    },
-    {
-      "date": "2026-12-15",
-      "time_gmt": "16:45",
-      "country": "New Zealand",
-      "event": "Current Account",
-      "actual": "",
-      "consensus": "",
       "previous": "-14.58B",
       "description": "The Current Account index measures the difference in value between exported and imported goods, services and interest payments during the reported month. The goods portion is the same as the monthly Trade Balance figure. Because foreigners must buy the domestic currency to pay for the nation's exports the data can have a sizable affect on the NZD.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the NZD,\r\nwhile a lower than expected reading should be taken as negative/bearish for the NZD.",
       "high_impact": false
@@ -349,8 +338,8 @@
       "country": "South Korea",
       "event": "Exports",
       "actual": "",
-      "consensus": "",
-      "previous": "100.2%",
+      "consensus": "100.2%",
+      "previous": "93.9%",
       "description": "Exports of goods and services consist of transactions in goods and services (sales, barter, gifts or grants) from residents to non-residents. Exports free on board (f.o.b.) and imports cost insurance freight (c.i.f.) are, in general, customs statistics reported under the general trade statistics according to the recommendations of the UN International Trade Statistics. \r\n<BR/>\r\nA higher than expected number should be taken as positive to the KRW, while a lower than expected number as negative.",
       "high_impact": false
     },
@@ -360,8 +349,8 @@
       "country": "South Korea",
       "event": "Imports",
       "actual": "",
-      "consensus": "",
-      "previous": "42.4%",
+      "consensus": "42.4%",
+      "previous": "36.0%",
       "description": "Exports free on board (f.o.b.) and Imports cost insurance freight (c.i.f.) are, in general, customs statistics reported under the general trade statistics according to the recommendations of the UN International Trade Statistics. For some countries Imports are reported as f.o.b. instead of c.i.f. which is generally accepted. When reporting Imports as f.o.b. you will have the effect of reducing the value of Imports by the amount of the cost of insurance and freight.\r\n<BR/>\r\nA higher than expected number should be taken as positive to the KRW, while a lower than expected number as negative.",
       "high_impact": false
     },
@@ -371,8 +360,8 @@
       "country": "South Korea",
       "event": "Trade Balance",
       "actual": "",
-      "consensus": "",
-      "previous": "48.61B",
+      "consensus": "48.61B",
+      "previous": "42.65B",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the KRW, while a lower than expected reading should be taken as negative/bearish for the KRW.",
       "high_impact": false
     },
@@ -452,6 +441,17 @@
       "previous": "5.1%",
       "description": "The Chinese unemployment rate measures the percentage of the total urban work force that is unemployed and actively seeking employment during the reported month. \r\nA higher than expected reading should be taken as negative/bearish for the CNY,\r\nwhile a lower than expected reading should be taken as positive/bullish for the CNY.",
       "high_impact": true
+    },
+    {
+      "date": "2026-12-15",
+      "time_gmt": "21:00",
+      "country": "China",
+      "event": "NBS Press Conference",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "The National Bureau of Statistics of China (NBS) press conference publishes statistics related to the economy, population and society of the People's Republic of China at the national and local levels.",
+      "high_impact": false
     },
     {
       "date": "2026-12-15",
