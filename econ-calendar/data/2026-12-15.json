@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "asOf": "Thu, Dec 10, 2026",
+  "asOf": "Fri, Dec 11, 2026",
   "events": [
     {
       "date": "2026-12-15",
@@ -45,6 +45,17 @@
       "previous": "9.54%",
       "description": "The WPI index that measures and tracks the changes in price of all manufacturing related goods in the stages before the retail level.",
       "high_impact": false
+    },
+    {
+      "date": "2026-12-15",
+      "time_gmt": "02:00",
+      "country": "Singapore",
+      "event": "Unemployment Rate",
+      "actual": "",
+      "consensus": "2.0%",
+      "previous": "1.9%",
+      "description": "The Unemployment Rate measures the percentage of the total work force that is unemployed and actively seeking employment.<BR/><BR/>A higher than expected reading should be taken as negative/bearish for the SGD, while a lower than expected reading should be taken as positive/bullish for the SGD.",
+      "high_impact": true
     },
     {
       "date": "2026-12-15",
@@ -250,7 +261,7 @@
       "country": "United States",
       "event": "3-Month Bill Auction",
       "actual": "",
-      "consensus": "",
+      "consensus": "4.211%",
       "previous": "4.255%",
       "description": "The figures displayed in the calendar represent the rate on the Treasury Bill auctioned.<BR/><BR/>U.S. Treasury Bills have maturities of a few days to one year.  Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital. The rate on a Treasury Bill represents the return an investor will receive by holding the bill for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
       "high_impact": false
@@ -295,6 +306,17 @@
       "event": "Current Account",
       "actual": "",
       "consensus": "",
+      "previous": "-1.67B",
+      "description": "The Current Account index measures the difference in value between exported and imported goods, services and interest payments during the reported month. The goods portion is the same as the monthly Trade Balance figure. Because foreigners must buy the domestic currency to pay for the nation's exports the data can have a sizable affect on the NZD.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the NZD,\r\nwhile a lower than expected reading should be taken as negative/bearish for the NZD.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-15",
+      "time_gmt": "16:45",
+      "country": "New Zealand",
+      "event": "Current Account",
+      "actual": "",
+      "consensus": "",
       "previous": "-14.58B",
       "description": "The Current Account index measures the difference in value between exported and imported goods, services and interest payments during the reported month. The goods portion is the same as the monthly Trade Balance figure. Because foreigners must buy the domestic currency to pay for the nation's exports the data can have a sizable affect on the NZD.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the NZD,\r\nwhile a lower than expected reading should be taken as negative/bearish for the NZD.",
       "high_impact": false
@@ -323,6 +345,17 @@
     },
     {
       "date": "2026-12-15",
+      "time_gmt": "17:30",
+      "country": "Australia",
+      "event": "RBA Assist Gov Kent Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Reserve Bank of Australia (RBA) Assistant Governor Christopher Kent (since February 2012) is to speak. As a key adviser to RBA board members, who decide short term interest rates, Kent has considerable influence over the value of the Australian dollar. Traders scrutinize his public engagements for clues regarding future monetary policy.<BR/><BR/>His comments may determine a short-term positive or negative trend.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-15",
       "time_gmt": "18:30",
       "country": "Australia",
       "event": "Westpac Consumer Sentiment",
@@ -339,7 +372,7 @@
       "event": "Exports",
       "actual": "",
       "consensus": "100.2%",
-      "previous": "93.9%",
+      "previous": "100.2%",
       "description": "Exports of goods and services consist of transactions in goods and services (sales, barter, gifts or grants) from residents to non-residents. Exports free on board (f.o.b.) and imports cost insurance freight (c.i.f.) are, in general, customs statistics reported under the general trade statistics according to the recommendations of the UN International Trade Statistics. \r\n<BR/>\r\nA higher than expected number should be taken as positive to the KRW, while a lower than expected number as negative.",
       "high_impact": false
     },
@@ -350,7 +383,7 @@
       "event": "Imports",
       "actual": "",
       "consensus": "42.4%",
-      "previous": "36.0%",
+      "previous": "42.4%",
       "description": "Exports free on board (f.o.b.) and Imports cost insurance freight (c.i.f.) are, in general, customs statistics reported under the general trade statistics according to the recommendations of the UN International Trade Statistics. For some countries Imports are reported as f.o.b. instead of c.i.f. which is generally accepted. When reporting Imports as f.o.b. you will have the effect of reducing the value of Imports by the amount of the cost of insurance and freight.\r\n<BR/>\r\nA higher than expected number should be taken as positive to the KRW, while a lower than expected number as negative.",
       "high_impact": false
     },
@@ -361,7 +394,7 @@
       "event": "Trade Balance",
       "actual": "",
       "consensus": "48.61B",
-      "previous": "42.65B",
+      "previous": "48.61B",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the KRW, while a lower than expected reading should be taken as negative/bearish for the KRW.",
       "high_impact": false
     },

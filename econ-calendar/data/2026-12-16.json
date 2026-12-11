@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "asOf": "Thu, Dec 10, 2026",
+  "asOf": "Fri, Dec 11, 2026",
   "events": [
     {
       "date": "2026-12-16",
@@ -118,9 +118,9 @@
       "country": "Spain",
       "event": "Spanish CPI",
       "actual": "",
-      "consensus": "-0.6%",
-      "previous": "0.6%",
-      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. <BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
+      "consensus": "4.1%",
+      "previous": "4.1%",
+      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": true
     },
     {
@@ -129,9 +129,9 @@
       "country": "Spain",
       "event": "Spanish CPI",
       "actual": "",
-      "consensus": "4.1%",
-      "previous": "4.9%",
-      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
+      "consensus": "-0.6%",
+      "previous": "-0.6%",
+      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. <BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
     },
     {
@@ -141,7 +141,7 @@
       "event": "Spanish HICP",
       "actual": "",
       "consensus": "-0.7%",
-      "previous": "0.5%",
+      "previous": "-0.7%",
       "description": "Harmonised Index of Consumer Prices, is the same as CPI, but with a joint basket of products for all Eurozone member countries. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": false
     },
@@ -152,8 +152,19 @@
       "event": "Spanish HICP",
       "actual": "",
       "consensus": "4.1%",
-      "previous": "4.9%",
+      "previous": "4.1%",
       "description": "Harmonised Index of Consumer Prices, is the same as CPI, but with a joint basket of products for all Eurozone member countries. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-16",
+      "time_gmt": "03:00",
+      "country": "South Africa",
+      "event": "SARB Quarterly Bulletin",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "The South African Reserve Bank's (SARB) Bulletin contains articles, speeches and statistical tables and gives a detailed insight into current and future economic conditions from the bank's point of view.",
       "high_impact": false
     },
     {
@@ -324,6 +335,17 @@
     {
       "date": "2026-12-16",
       "time_gmt": "07:00",
+      "country": "United States",
+      "event": "FOMC Member Bowman Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Michelle W. Bowman took office as a member of the Board of Governors of the Federal Reserve System on November 26, 2018, to fill an unexpired term ending January 31, 2020. Her public engagements are often used to drop subtle clues regarding future monetary policy.",
+      "high_impact": true
+    },
+    {
+      "date": "2026-12-16",
+      "time_gmt": "07:00",
       "country": "New Zealand",
       "event": "GlobalDairyTrade Price Index",
       "actual": "",
@@ -368,6 +390,17 @@
     {
       "date": "2026-12-16",
       "time_gmt": "08:15",
+      "country": "United States",
+      "event": "ADP Employment Change Weekly",
+      "actual": "",
+      "consensus": "",
+      "previous": "9.00K",
+      "description": "The ADP weekly report provides the change in private sector employment, offering the most current view of the labor market based on ADP's fine-grained, high-frequency data. Traders often consider employment figures from ADP, America's largest payrolls provider, as the harbringer of the Bureau of Labor Statistics release of Nonfarm Payrolls.\r\nThis data is released by Automatic Data Processing Inc, provides a four-week moving average of the latest total private-employment change in the US. Generally, a rise in the indicator has positive implications for consumer spending and is simulative of economic growth. Therefore, a high reading is traditionally seen as bullish for the US Dollar (USD), while a low reading is seen as bearish.",
+      "high_impact": true
+    },
+    {
+      "date": "2026-12-16",
+      "time_gmt": "08:15",
       "country": "Canada",
       "event": "Housing Starts",
       "actual": "",
@@ -383,7 +416,7 @@
       "event": "Core PPI",
       "actual": "",
       "consensus": "",
-      "previous": "5.0%",
+      "previous": "0.3%",
       "description": "The Core Producer Price Index (PPI) measures the change in the selling price of goods and services sold by producers, excluding food and energy. The PPI measures price change from the perspective of the seller. When producers pay more for goods and services, they are more likely to pass the higher costs to the consumer, so PPI is thought to be a leading indicator of consumer inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
     },
@@ -394,7 +427,7 @@
       "event": "Core PPI",
       "actual": "",
       "consensus": "",
-      "previous": "0.3%",
+      "previous": "5.0%",
       "description": "The Core Producer Price Index (PPI) measures the change in the selling price of goods and services sold by producers, excluding food and energy. The PPI measures price change from the perspective of the seller. When producers pay more for goods and services, they are more likely to pass the higher costs to the consumer, so PPI is thought to be a leading indicator of consumer inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
     },
@@ -416,7 +449,7 @@
       "event": "PPI",
       "actual": "",
       "consensus": "",
-      "previous": "0.3%",
+      "previous": "6.5%",
       "description": "The Producer Price Index (PPI) measures the change in the price of goods sold by manufacturers. It is a leading indicator of consumer price inflation, which accounts for the majority of overall inflation.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
     },
@@ -427,7 +460,7 @@
       "event": "PPI",
       "actual": "",
       "consensus": "",
-      "previous": "6.5%",
+      "previous": "0.3%",
       "description": "The Producer Price Index (PPI) measures the change in the price of goods sold by manufacturers. It is a leading indicator of consumer price inflation, which accounts for the majority of overall inflation.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
     },
@@ -477,6 +510,17 @@
     },
     {
       "date": "2026-12-16",
+      "time_gmt": "10:00",
+      "country": "United States",
+      "event": "FOMC Member Bowman Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Michelle W. Bowman took office as a member of the Board of Governors of the Federal Reserve System on November 26, 2018, to fill an unexpired term ending January 31, 2020. Her public engagements are often used to drop subtle clues regarding future monetary policy.",
+      "high_impact": true
+    },
+    {
+      "date": "2026-12-16",
       "time_gmt": "11:00",
       "country": "Russia",
       "event": "GDP Monthly",
@@ -484,6 +528,28 @@
       "consensus": "",
       "previous": "0.5%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the RUB, while a lower than expected reading should be taken as negative/bearish for the RUB.",
+      "high_impact": true
+    },
+    {
+      "date": "2026-12-16",
+      "time_gmt": "13:15",
+      "country": "United States",
+      "event": "FOMC Member Williams Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "",
+      "high_impact": true
+    },
+    {
+      "date": "2026-12-16",
+      "time_gmt": "15:00",
+      "country": "New Zealand",
+      "event": "Westpac Consumer Sentiment",
+      "actual": "",
+      "consensus": "",
+      "previous": "89.5",
+      "description": "The Westpac Consumer Sentiment Index measures the change in the level of consumer confidence in economic activity.\r\nOn the index, a level above 100.0 indicates optimism, below indicates pessimism.\r\nThe data is compiled from a survey of about 1,200 consumers which asks respondents to rate the relative level of past and future economic conditions.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the NZD, while a lower than expected reading should be taken as negative/bearish for the NZD.",
       "high_impact": true
     },
     {
@@ -609,6 +675,28 @@
     },
     {
       "date": "2026-12-16",
+      "time_gmt": "18:30",
+      "country": "Australia",
+      "event": "MI Leading Index",
+      "actual": "",
+      "consensus": "",
+      "previous": "0.0%",
+      "description": "The Westpac/Melbourne Institute (MI) Leading Index is a composite index based on nine economic indicators, which is designed to predict the direction of the economy.The data is compiled from economic indicators related to consumer confidence, housing, stock market prices, money supply, and interest rate spreads. The report tends to have a muted impact because most of the indicators used in the calculation are released previously. \r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the AUD, while a lower than expected reading should be taken as negative/bearish for the AUD.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-16",
+      "time_gmt": "18:50",
+      "country": "Japan",
+      "event": "Adjusted Trade Balance",
+      "actual": "",
+      "consensus": "",
+      "previous": "-0.77T",
+      "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-16",
       "time_gmt": "18:50",
       "country": "Japan",
       "event": "Core Machinery Orders",
@@ -658,7 +746,7 @@
       "event": "Trade Balance",
       "actual": "",
       "consensus": "",
-      "previous": "-476.5B",
+      "previous": "-480.7B",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.</BR>A higher than expected reading should be taken as positive/bullish for the JPY , while a lower than expected reading should be taken as negative/bearish for the JPY Anyways.",
       "high_impact": false
     },
