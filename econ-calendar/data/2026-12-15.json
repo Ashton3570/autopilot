@@ -1,7 +1,18 @@
 {
   "date": "2026-12-15",
-  "asOf": "Fri, Dec 11, 2026",
+  "asOf": "Sat, Dec 12, 2026",
   "events": [
+    {
+      "date": "2026-12-15",
+      "time_gmt": "00:35",
+      "country": "United Kingdom",
+      "event": "Rightmove House Price Index",
+      "actual": "",
+      "consensus": "",
+      "previous": "-0.2%",
+      "description": "The Rightmove House Price Index (HPI) measures the change in the asking price of homes for sale. This is the U.K.'s earliest report on house price inflation, but tends to have a mild impact because asking prices do not always reflect selling prices.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
+      "high_impact": false
+    },
     {
       "date": "2026-12-15",
       "time_gmt": "01:30",
@@ -121,6 +132,50 @@
       "consensus": "",
       "previous": "",
       "description": "The Focus Market Report provides weekly mean market expectations for inflation over following month, 12 months, and following year as well as expectations for Selic target rate, real GDP growth, net public sector debt/GDP, industrial production growth, current account, and trade balance, collected from over 130 banks, brokers, and funds managers.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-15",
+      "time_gmt": "07:00",
+      "country": "China",
+      "event": "M2 Money Stock",
+      "actual": "",
+      "consensus": "7.1%",
+      "previous": "7.1%",
+      "description": "Monetary aggregates, known also as \"money supply\", is the quantity of currency available within the economy to purchase goods and services. Depending on the degree of liquidity chosen to define an asset as money, various monetary aggregates are distinguished: M0, M1, M2, M3, M4, etc. Not all of them are used by every country. Note that methodology of calculating money supply varies between countries. M2 is a monetary aggregate that includes all physical currency circulating in the economy (banknotes and coins), operational deposits in central bank, money in current accounts, saving accounts, money market deposits and small certificates of deposit. Excess money supply growth potentially can cause inflation and generate fears that the government may tighten money growth by allowing the interest rates to rise which in turn, lowers future prices. M2 = Currency in circulation + demand deposits (private sector) + time and savings deposits (private sector).<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CNY, while a lower than expected reading should be taken as negative/bearish for the CNY.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-15",
+      "time_gmt": "07:00",
+      "country": "China",
+      "event": "New Loans",
+      "actual": "",
+      "consensus": "220.0B",
+      "previous": "-100.0B",
+      "description": "This release measures the change in the total value of outstanding bank loans issued to consumers and businesses. Borrowing and spending are closely correlated with consumer confidence. <BR/>\r\nA higher than expected reading should be taken as positive/bullish for the CNY , while a lower than expected reading should be taken as negative/bearish for the CNY.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-15",
+      "time_gmt": "07:00",
+      "country": "China",
+      "event": "Outstanding Loan Growth",
+      "actual": "",
+      "consensus": "4.6%",
+      "previous": "4.7%",
+      "description": "Outstanding Loan Growth measures the change in the total value of outstanding bank loans issued to consumers and businesses. Borrowing and spending are closely correlated with consumer confidence.\r\n<BR/>\r\nA higher than expected reading should be taken as positive/bullish for the CNY, while a lower than expected reading should be taken as negative/bearish for the CNY.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-15",
+      "time_gmt": "07:00",
+      "country": "China",
+      "event": "Chinese Total Social Financing",
+      "actual": "",
+      "consensus": "1,925.0B",
+      "previous": "1,150.0B",
+      "description": "",
       "high_impact": false
     },
     {
@@ -331,17 +386,6 @@
       "previous": "-3.20%",
       "description": "Balance of payments is a set of accounts recording all economic transactions between the residents of the country and the rest of the world in a given period of time, usually one year. Payments into the country are called credits, payments out of the country are called debits. \r\nThere are three main components of a balance of payments: \r\n- current account \r\n- capital account \r\n- financial account \r\nEither a surplus or a deficit can be shown in any of these components. \r\nCurrent account records the values of the folling:\r\n- trade balance \r\n- exports and imports of goods and services \r\n- income payments and expenditure interest, dividends, salaries \r\n- unilateral transfers aid, taxes, one-way gifts. \r\nIt shows how a country deals with the global economy on a non-investment basis. Balance of payments shows strengths and weaknesses in a country's economy and therefore helps to achieve balanced economic growth. The release of a balance of payments can have a significant effect on the exchange rate of a national currency against other currencies. It is also important to investors of domestic companies that depend on exports.",
       "high_impact": true
-    },
-    {
-      "date": "2026-12-15",
-      "time_gmt": "17:02",
-      "country": "United Kingdom",
-      "event": "Rightmove House Price Index",
-      "actual": "",
-      "consensus": "",
-      "previous": "-0.2%",
-      "description": "The Rightmove House Price Index (HPI) measures the change in the asking price of homes for sale. This is the U.K.'s earliest report on house price inflation, but tends to have a mild impact because asking prices do not always reflect selling prices.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
-      "high_impact": false
     },
     {
       "date": "2026-12-15",
