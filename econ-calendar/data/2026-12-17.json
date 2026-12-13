@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "asOf": "Sat, Dec 12, 2026",
+  "asOf": "Sun, Dec 13, 2026",
   "events": [
     {
       "date": "2026-12-17",
@@ -41,7 +41,7 @@
       "country": "United Kingdom",
       "event": "Core CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.9%",
       "previous": "2.8%",
       "description": "The Core Consumer Price Index (CPI) measures the changes in the price of goods\r\nand services, excluding food and energy. The CPI measures price change from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.\r\n<BR/>\r\nA higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
@@ -86,7 +86,7 @@
       "event": "Core RPI",
       "actual": "",
       "consensus": "",
-      "previous": "4.1%",
+      "previous": "0.5%",
       "description": "The Retail Price Index was first calculated for June 1947 and was the principal official measure of inflation in the UK before the start of the CPI figure.The core RPI excludes mortgage payments, therefore its difference from CPI is minor, but exists. The impact on the currency may go both ways, a rise in inflation may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": false
     },
@@ -97,7 +97,7 @@
       "event": "Core RPI",
       "actual": "",
       "consensus": "",
-      "previous": "0.5%",
+      "previous": "4.1%",
       "description": "The Retail Price Index was first calculated for June 1947 and was the principal official measure of inflation in the UK before the start of the CPI figure.The core RPI excludes mortgage payments, therefore its difference from CPI is minor, but exists. The impact on the currency may go both ways, a rise in inflation may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": false
     },
@@ -118,7 +118,7 @@
       "country": "United Kingdom",
       "event": "CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "3.7%",
       "previous": "3.6%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
@@ -140,8 +140,8 @@
       "country": "United Kingdom",
       "event": "PPI Input",
       "actual": "",
-      "consensus": "",
-      "previous": "10.8%",
+      "consensus": "-0.5%",
+      "previous": "2.2%",
       "description": "Producer Price Index (PPI) Input measures the change in the price of goods and raw materials purchased by manufacturers. The index is a leading indicator of consumer price inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
     },
@@ -152,7 +152,7 @@
       "event": "PPI Input",
       "actual": "",
       "consensus": "",
-      "previous": "2.2%",
+      "previous": "10.8%",
       "description": "Producer Price Index (PPI) Input measures the change in the price of goods and raw materials purchased by manufacturers. The index is a leading indicator of consumer price inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
     },
@@ -173,7 +173,7 @@
       "country": "United Kingdom",
       "event": "PPI Output",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.1%",
       "previous": "0.4%",
       "description": "Producer Price Index (PPI) Output measures the change in the price of goods sold by manufacturers.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP,\r\nwhile a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
@@ -184,9 +184,9 @@
       "country": "United Kingdom",
       "event": "RPI",
       "actual": "",
-      "consensus": "",
-      "previous": "0.6%",
-      "description": "The Retail Price Index was first calculated for June 1947 and was the principal official measure of inflation in the UK before the start of the CPI figure. The main difference is that RPI includes mortgage interest payments as opposed to CPI which doesn't. . The impact on the currency may go both ways, a rise in inflation may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
+      "consensus": "4.5%",
+      "previous": "4.2%",
+      "description": "The Retail Price Index (RPI) measures the change in the price of goods and services purchased by consumers for the purpose of consumption. RPI differs from Consumer Price Inflation (CPI) in that it only measures goods and services bought for the purpose of consumption by the vast majority of households and includes housing costs, which are excluded from CPI.<BR/><BR/> \r\nA higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": false
     },
     {
@@ -196,8 +196,8 @@
       "event": "RPI",
       "actual": "",
       "consensus": "",
-      "previous": "4.2%",
-      "description": "The Retail Price Index (RPI) measures the change in the price of goods and services purchased by consumers for the purpose of consumption. RPI differs from Consumer Price Inflation (CPI) in that it only measures goods and services bought for the purpose of consumption by the vast majority of households and includes housing costs, which are excluded from CPI.<BR/><BR/> \r\nA higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
+      "previous": "0.6%",
+      "description": "The Retail Price Index was first calculated for June 1947 and was the principal official measure of inflation in the UK before the start of the CPI figure. The main difference is that RPI includes mortgage interest payments as opposed to CPI which doesn't. . The impact on the currency may go both ways, a rise in inflation may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": false
     },
     {
@@ -217,7 +217,7 @@
       "country": "France",
       "event": "HCOB France Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "48.0",
       "previous": "47.6",
       "description": "The French Manufacturing Purchasing Manager's Index (PMI) measures the activity level of purchasing managers in the manufacturing sector. A reading above 50 indicates expansion in the sector; a reading below 50 indicates contraction. Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -239,7 +239,7 @@
       "country": "France",
       "event": "HCOB France Services PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "48.1",
       "previous": "47.7",
       "description": "The French Services Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the services sector.<br/><br/>The report is based on surveys of over 300 business executives in private sector services companies.<br/><br/>Data is usually released on the third working day of each month.Each response is weighted according to the size of the company and its contribution to total manufacturing or services output accounted for by the sub-sector to which that company belongs.<BR/><BR/>Replies from larger companies have a greater impact on the final index numbers than those from small companies. Results are presented by question asked, showing the percentage of respondents reporting an improvement, deterioration or no change since the previous month.From these percentages, an index is derived: a level of 50.0 signals no change since the previous month, above 50.0 signals an increase (or improvement), below 50.0 a decrease (or contraction). <BR/><BR/>Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR , while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -261,7 +261,7 @@
       "country": "Germany",
       "event": "HCOB Germany Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "54.8",
       "previous": "55.1",
       "description": "The German Manufacturing Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the manufacturing sector. A reading above 50 indicates expansion in the sector; below indicates contraction. Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -272,7 +272,7 @@
       "country": "Germany",
       "event": "HCOB Germany Services PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "54.7",
       "previous": "55.1",
       "description": "The German Services Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the services sector.<br/><br/>The report is based on surveys of over 300 business executives in private sector services companies.<br/><br/>Data is usually released on the third working day of each month.Each response is weighted according to the size of the company and its contribution to total manufacturing or services output accounted for by the sub-sector to which that company belongs.<BR/><BR/>Replies from larger companies have a greater impact on the final index numbers than those from small companies. Results are presented by question asked, showing the percentage of respondents reporting an improvement, deterioration or no change since the previous month.From these percentages, an index is derived: a level of 50.0 signals no change since the previous month, above 50.0 signals an increase (or improvement), below 50.0 a decrease (or contraction). <BR/><BR/>Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR , while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -338,7 +338,7 @@
       "country": "Euro Zone",
       "event": "HCOB Eurozone Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "52.9",
       "previous": "53.0",
       "description": "The Manufacturing Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the manufacturing sector. A reading above 50 indicates expansion in the sector; below 50 indicates contraction. Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -360,7 +360,7 @@
       "country": "Euro Zone",
       "event": "HCOB Eurozone Services PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "51.6",
       "previous": "51.4",
       "description": "The Euro-zone Services Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the services sector.<br/><br/>The report is based on surveys of about 600 business executives in private sector services companies.<br/><br/>Data is usually released on the third working day of each month.Each response is weighted according to the size of the company and its contribution to total manufacturing or services output accounted for by the sub-sector to which that company belongs.<BR/><BR/>Replies from larger companies have a greater impact on the final index numbers than those from small companies. Results are presented by question asked, showing the percentage of respondents reporting an improvement, deterioration or no change since the previous month.From these percentages, an index is derived: a level of 50.0 signals no change since the previous month, above 50.0 signals an increase (or improvement), below 50.0 a decrease (or contraction). <BR/><BR/>Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR , while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -382,7 +382,7 @@
       "country": "United Kingdom",
       "event": "House Price Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "1.0%",
       "previous": "1.2%",
       "description": "The Office for National Statistics House Price Index measures the change in the selling price of homes. This data tends to have a relatively mild impact because there are several earlier indicators related to house prices.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": false
@@ -393,7 +393,7 @@
       "country": "United Kingdom",
       "event": "S&P Global Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "52.7",
       "previous": "53.0",
       "description": "The Manufacturing Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the manufacturing sector. A reading above 50 indicates expansion in the sector; below 50 indicates contraction. Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
@@ -404,7 +404,7 @@
       "country": "United Kingdom",
       "event": "S&P Global Services PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "53.0",
       "previous": "53.3",
       "description": "The Services Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the services sector. A reading above 50 indicates expansion in the sector; a reading below 50 indicates contraction. Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
@@ -415,7 +415,7 @@
       "country": "Italy",
       "event": "Italian Trade Balance",
       "actual": "",
-      "consensus": "",
+      "consensus": "3.220B",
       "previous": "2.083B",
       "description": "The Italian Trade Balance measures the difference in value between imported and exported goods during the reported month.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": false
@@ -435,9 +435,20 @@
       "date": "2026-12-17",
       "time_gmt": "05:00",
       "country": "Euro Zone",
-      "event": "Trade Balance",
+      "event": "EU Leaders Summit",
       "actual": "",
       "consensus": "",
+      "previous": "",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-17",
+      "time_gmt": "05:00",
+      "country": "Euro Zone",
+      "event": "Trade Balance",
+      "actual": "",
+      "consensus": "-5.2B",
       "previous": "-10.3B",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": false
@@ -514,7 +525,7 @@
       "country": "United States",
       "event": "Core Retail Sales",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.1%",
       "previous": "0.6%",
       "description": "Core Retail Sales measures the change in the total value of sales at the retail level in the U.S., excluding automobiles. It is an important indicator of consumer spending and is also considered as a pace indicator for the U.S. economy.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD,\r\nwhile a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
@@ -537,8 +548,8 @@
       "event": "Retail Sales",
       "actual": "",
       "consensus": "",
-      "previous": "0.2%",
-      "description": "Retail Sales measure the change in the total value of sales at the retail level. It is the foremost indicator of consumer spending, which accounts for the majority of overall economic activity.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
+      "previous": "6.82%",
+      "description": "Retail Sales measure the change in the total value of sales at the retail level. It is the foremost indicator of consumer spending, which accounts for the majority of overall economic activity.\nA higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
     },
     {
@@ -547,9 +558,9 @@
       "country": "United States",
       "event": "Retail Sales",
       "actual": "",
-      "consensus": "",
-      "previous": "6.82%",
-      "description": "Retail Sales measure the change in the total value of sales at the retail level. It is the foremost indicator of consumer spending, which accounts for the majority of overall economic activity.\nA higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
+      "consensus": "0.0%",
+      "previous": "0.2%",
+      "description": "Retail Sales measure the change in the total value of sales at the retail level. It is the foremost indicator of consumer spending, which accounts for the majority of overall economic activity.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
     },
     {
@@ -591,7 +602,7 @@
       "country": "United States",
       "event": "Capacity Utilization Rate",
       "actual": "",
-      "consensus": "",
+      "consensus": "76.8%",
       "previous": "76.4%",
       "description": "The Capacity Utilization Rate is the percentage of production capacity being utilized in the U.S.(available resources includes factories, mines and utilities).\r\nCapacity Utilization reflects overall growth and demand in the economy. It can also act as a leading indicator of consumer price inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -602,7 +613,7 @@
       "country": "United States",
       "event": "Industrial Production",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.1%",
       "previous": "-0.4%",
       "description": "Industrial Production measures the change in the total inflation-adjusted value of output produced by manufacturers, mines, and utilities.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -635,7 +646,7 @@
       "country": "United States",
       "event": "S&P Global Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "54.0",
       "previous": "53.8",
       "description": "The Manufacturing Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the manufacturing sector. A reading above 50 indicates expansion in the sector; below 50 indicates contraction. Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.\r\n\r\nA higher than expected reading should be taken as positive/bullish for the USD while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
@@ -657,7 +668,7 @@
       "country": "United States",
       "event": "S&P Global Services PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "54.4",
       "previous": "53.8",
       "description": "The Service PMI release is published monthly by Markit Economics. The data are based on surveys of over 400 executives in private sector service companies. The surveys cover transport and communication, financial intermediaries, business and personal services, computing & IT, hotels and restaurants. <BR/>\r\nAn index level of 50 denotes no change since the previous month, while a level above 50 signals an improvement, and below 50 indicates a deterioration.\r\nA reading that is stronger than forecast is generally supportive (bullish) for the USD,  while a weaker than forecast reading is generally negative (bearish) for the USD.",
       "high_impact": true
@@ -679,7 +690,7 @@
       "country": "United States",
       "event": "NAHB Housing Market Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "25",
       "previous": "25",
       "description": "The National Association of Home Builders (NAHB) Housing Market Index (HMI) rates the relative level of current and future single-family home sales. The data is compiled from a survey of around 900 home builders. A reading above 50 indicates a favorable outlook on home sales; below indicates a negative outlook.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD,\r\nwhile a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -855,8 +866,8 @@
       "country": "United States",
       "event": "Atlanta Fed GDPNow",
       "actual": "",
-      "consensus": "",
-      "previous": "",
+      "consensus": "1.5%",
+      "previous": "1.5%",
       "description": "GDPNow is not an official forecast of the Atlanta Fed. Rather, it is best viewed as a running estimate of real GDP growth based on available economic data for the current measured quarter. There are no subjective adjustments made to GDPNow‚Äîthe estimate is based solely on the mathematical results of the model. In particular, it does not capture the impact of COVID-19 and social mobility beyond their impact on GDP source data and relevant economic reports that have already been released. It does not anticipate their impact on forthcoming economic reports beyond the standard internal dynamics of the model.",
       "high_impact": false
     },
@@ -877,7 +888,7 @@
       "country": "New Zealand",
       "event": "GDP",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.5%",
       "previous": "0.2%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the NZD, while a lower than expected reading should be taken as negative/bearish for the NZD.",
       "high_impact": true
@@ -888,7 +899,7 @@
       "country": "New Zealand",
       "event": "GDP",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.1%",
       "previous": "2.6%",
       "description": "Total business activity comprises primary industries + goods producing industries + service industries. Includes unallocated taxes on production and imports, bank service charge and balancing items. \r\nConceptually, both the production and expenditure-based GDP series are the same. However, as each series uses independent data and estimation techniques, some differences between the alternative measures arise. The expenditure-based series has historically shown more quarterly volatility and is more likely to be subject to timing and valuation problems. For these reasons, the production-based measure is the preferred measure for quarter-on-quarter and annual changes.",
       "high_impact": true
@@ -954,7 +965,7 @@
       "country": "Australia",
       "event": "Employment Change",
       "actual": "",
-      "consensus": "",
+      "consensus": "20.5K",
       "previous": "-43.5K",
       "description": "Employment Change measures the change in the number of people employed. Job creation is an important indicator of consumer spending.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the AUD, while a lower than expected reading should be taken as negative/bearish for the AUD.",
       "high_impact": false
@@ -998,7 +1009,7 @@
       "country": "Australia",
       "event": "Unemployment Rate",
       "actual": "",
-      "consensus": "",
+      "consensus": "4.9%",
       "previous": "4.9%",
       "description": "The Unemployment Rate measures the percentage of the total work force that is unemployed and actively seeking employment during the previous month.\r\n<BR/><BR/>A higher than expected reading should be taken as negative/bearish for the AUD, while a lower than expected reading should be taken as positive/bullish for the AUD.",
       "high_impact": true

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "asOf": "Sat, Dec 12, 2026",
+  "asOf": "Sun, Dec 13, 2026",
   "events": [
     {
       "date": "2026-12-14",
@@ -63,7 +63,7 @@
       "country": "Japan",
       "event": "Tankan Big Manufacturing Outlook Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "23",
       "previous": "21",
       "description": "Business Conditions, large enterprises, manufacturing, actual result. Responding enterprises are asked to choose one alternative among three as the best descriptor of prevailing conditions, excluding seasonal factors at the timeof the survey and three months hence. For Business Conditions, it's judgment of general business conditions of the responding enterprise, primarily in light of individual profits. The alternatives are, (1) Favorable (2) Not so favorable (3)Unfavorable. Diffusion Index is calculated by subtracting the percentage share of enterprisesresponding '(3) Unfavorable' from that of '(1) Favorable'.",
       "high_impact": false
@@ -74,7 +74,7 @@
       "country": "Japan",
       "event": "Tankan Large Manufacturers Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "26",
       "previous": "24",
       "description": "The Tankan Large Manufacturing Index rates the relative level of general business conditions in the manufacturing sector. On the index, a level above zero indicates improving conditions; below indicates worsening conditions. The data is compiled from a survey of about 1,200 large manufacturers.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
       "high_impact": false
@@ -85,7 +85,7 @@
       "country": "Japan",
       "event": "Tankan Large Non-Manufacturers Diffusion Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "29",
       "previous": "30",
       "description": "Tankan Business Conditions survey sent to enterprises whom are asked to choose one alternative among three as the best descriptor of prevailing conditions, The alternatives are, (1) Favorable (2) Not so favorable (3) Unfavorable. The survey is sent to thousands of companies and released sorted by the company's size and sector (Manufacturing and Services). A higher than expected number should be taken as positive to the JPY, while a lower than expected number as negative.",
       "high_impact": false
@@ -96,7 +96,7 @@
       "country": "Japan",
       "event": "Tankan Large Non-Manufacturers Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "35",
       "previous": "35",
       "description": "The Tankan Non-Manufacturing Index rates the relative level of general business conditions among large businesses, excluding the manufacturing industry.\r\nOn the index, a level above zero indicates improving conditions; below indicates worsening conditions. The data is compiled from a survey of about 1,200 large businesses.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
       "high_impact": false
@@ -107,7 +107,7 @@
       "country": "Japan",
       "event": "Tankan Small Manufacturers Diffusion Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "12",
       "previous": "12",
       "description": "Tankan Business Conditions survey sent to enterprises whom are asked to choose one alternative among three as the best descriptor of prevailing conditions, The alternatives are, (1) Favorable (2) Not so favorable (3) Unfavorable. The survey is sent to thousands of companies and released sorted by the company's size and sector (Manufacturing and Services). A higher than expected number should be taken as positive to the JPY, while a lower than expected number as negative.",
       "high_impact": false
@@ -118,7 +118,7 @@
       "country": "Japan",
       "event": "Tankan Small Manufacturing Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "15",
       "previous": "14",
       "description": "Tankan Business Conditions survey sent to enterprises whom are asked to choose one alternative among three as the best descriptor of prevailing conditions, The alternatives are, (1) Favorable (2) Not so favorable (3) Unfavorable. The survey is sent to thousands of companies and released sorted by the company's size and sector (Manufacturing and Services). A higher than expected number should be taken as positive to the JPY, while a lower than expected number as negative.",
       "high_impact": false
@@ -129,7 +129,7 @@
       "country": "Japan",
       "event": "Tankan Small Non-Manufacturers Diffusion Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "9",
       "previous": "10",
       "description": "Tankan Business Conditions survey sent to enterprises whom are asked to choose one alternative among three as the best descriptor of prevailing conditions, The alternatives are, (1) Favorable (2) Not so favorable (3) Unfavorable. The survey is sent to thousands of companies and released sorted by the company's size and sector (Manufacturing and Services). A higher than expected number should be taken as positive to the JPY, while a lower than expected number as negative.",
       "high_impact": false
@@ -140,7 +140,7 @@
       "country": "Japan",
       "event": "Tankan Small Non-Manufacturing Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "14",
       "previous": "15",
       "description": "Tankan Business Conditions survey sent to enterprises whom are asked to choose one alternative among three as the best descriptor of prevailing conditions, The alternatives are, (1) Favorable (2) Not so favorable (3) Unfavorable. The survey is sent to thousands of companies and released sorted by the company's size and sector (Manufacturing and Services). A higher than expected number should be taken as positive to the JPY, while a lower than expected number as negative.",
       "high_impact": false

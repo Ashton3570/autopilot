@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "asOf": "Sat, Dec 12, 2026",
+  "asOf": "Sun, Dec 13, 2026",
   "events": [
     {
       "date": "2026-12-18",
@@ -74,7 +74,7 @@
       "country": "Germany",
       "event": "German Ifo Business Climate Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "90.7",
       "previous": "90.6",
       "description": "The German Ifo Business Climate Index rates the current German business climate and measures expectations for the next six months. It is a composite index based on a survey of manufacturers, builders, wholesalers and retailers. The index is compiled by the Ifo Institute for Economic Research.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": false
@@ -283,7 +283,7 @@
       "country": "United Kingdom",
       "event": "BoE MPC vote cut",
       "actual": "",
-      "consensus": "",
+      "consensus": "0",
       "previous": "0",
       "description": "The number of MPC members who voted for a cut in the previous rate decision meeting. A higher than expected number of member who voted for a cut may signal a possible rate cut next meeting and therefore be bearish for the GBP",
       "high_impact": false
@@ -294,7 +294,7 @@
       "country": "United Kingdom",
       "event": "BoE MPC vote hike",
       "actual": "",
-      "consensus": "",
+      "consensus": "6",
       "previous": "9",
       "description": "The number of MPC members who voted for a rate hike at the previous rate decision meeting. A higher than expected number of member who voted for a hike may signal a possible rate hike next meeting and therefore be bullish for the GBP",
       "high_impact": false
@@ -305,7 +305,7 @@
       "country": "United Kingdom",
       "event": "BoE MPC vote unchanged",
       "actual": "",
-      "consensus": "",
+      "consensus": "0",
       "previous": "0",
       "description": "The number of MPC members who voted for unchange in the previous rate decision meeting.",
       "high_impact": false
@@ -316,7 +316,7 @@
       "country": "United Kingdom",
       "event": "BoE Interest Rate Decision",
       "actual": "",
-      "consensus": "4.00%",
+      "consensus": "4.25%",
       "previous": "4.00%",
       "description": "Bank of England (BOE) monetary policy committee members vote on where to set the rate. Traders watch interest rate changes closely as short term interest rates are the primary factor in currency valuation.<BR/><BR/>A higher than expected rate is positive/bullish for the GBP, while a lower than expected rate is negative/bearish for the GBP.",
       "high_impact": true
@@ -393,7 +393,7 @@
       "country": "Euro Zone",
       "event": "ECB Interest Rate Decision",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.90%",
       "previous": "2.65%",
       "description": "The six members of the European Central Bank (ECB) Executive Board and the 16 governors of the euro area central banks vote on where to set the rate. Traders watch interest rate changes closely as short term interest rates are the primary factor in currency valuation.<BR/><BR/>A higher than expected rate is positive/bullish for the EUR, while a lower than expected rate is negative/bearish for the EUR.",
       "high_impact": true
@@ -404,7 +404,7 @@
       "country": "United States",
       "event": "Building Permits",
       "actual": "",
-      "consensus": "",
+      "consensus": "1.310M",
       "previous": "1.297M",
       "description": "Building Permits measures the change in the number of new building permits issued by the government. Building permits are a key indicator of demand in the housing market.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -459,7 +459,7 @@
       "country": "United States",
       "event": "Housing Starts",
       "actual": "",
-      "consensus": "",
+      "consensus": "1.260M",
       "previous": "1.309M",
       "description": "Housing starts measures the change in the annualized number of new residential buildings that began construction during the reported month. It is a leading indicator of strength in the housing sector.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -470,7 +470,7 @@
       "country": "United States",
       "event": "Import Price Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.4%",
       "previous": "1.1%",
       "description": "The Import Price Index measures the change in the price of imported goods and services purchased domestically.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -481,7 +481,7 @@
       "country": "United States",
       "event": "Initial Jobless Claims",
       "actual": "",
-      "consensus": "",
+      "consensus": "195K",
       "previous": "193K",
       "description": "Initial Jobless Claims measures the number of individuals who filed for unemployment insurance for the first time during the past week. This is the earliest U.S. economic data, but the market impact varies from week to week.<BR/><BR/>A higher than expected reading should be taken as negative/bearish for the USD, while a lower than expected reading should be taken as positive/bullish for the USD.",
       "high_impact": true
@@ -503,7 +503,7 @@
       "country": "United States",
       "event": "Philadelphia Fed Manufacturing Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "11.8",
       "previous": "6.3",
       "description": "The Philadelphia Federal Reserve Manufacturing Index rates the relative level of general business conditions in Philadelphia. A level above zero on the index indicates improving conditions; below indicates worsening conditions. The data is compiled from a survey of about 250 manufacturers in the Philadelphia Federal Reserve district.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -602,7 +602,7 @@
       "country": "Canada",
       "event": "IPPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.2%",
       "previous": "0.3%",
       "description": "The Industrial Product Price Index (IPPI) measures the change in the price of domestically produced goods sold by manufacturers.<BR/><BR/>>A higher than expected reading should be taken as positive/bullish for the CAD, while a lower than expected reading should be taken as negative/bearish for the CAD.",
       "high_impact": false
@@ -635,7 +635,7 @@
       "country": "Canada",
       "event": "RMPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "-2.2%",
       "previous": "-1.0%",
       "description": "The Raw Materials Price Index (RMPI) measures the change in the price of raw materials purchased by manufacturers. It is a leading indicator of consumer inflation, which accounts for a majority of overall inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CAD, while a lower than expected reading should be taken as negative/bearish for the CAD.",
       "high_impact": false
@@ -668,7 +668,7 @@
       "country": "United States",
       "event": "Pending Home Sales",
       "actual": "",
-      "consensus": "",
+      "consensus": "1.0%",
       "previous": "-4.7%",
       "description": "The National Association of Realtors (NAR) Pending Home Sales Report measures the change in the number of homes under contract to be sold but still awaiting the closing transaction, excluding new construction.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -811,7 +811,7 @@
       "country": "New Zealand",
       "event": "Trade Balance",
       "actual": "",
-      "consensus": "",
+      "consensus": "-1,630M",
       "previous": "-2,772M",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the NZD, while a lower than expected reading should be taken as negative/bearish for the NZD.",
       "high_impact": false
@@ -899,7 +899,7 @@
       "country": "United Kingdom",
       "event": "GfK Consumer Confidence",
       "actual": "",
-      "consensus": "",
+      "consensus": "-21",
       "previous": "-22",
       "description": "Gfk Consumer Confidence measures the level of consumer confidence in economic activity. A reading above zero indicates optimism; below indicates pessimism.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
