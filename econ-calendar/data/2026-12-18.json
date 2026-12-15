@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "asOf": "Mon, Dec 14, 2026",
+  "asOf": "Tue, Dec 15, 2026",
   "events": [
     {
       "date": "2026-12-18",
@@ -404,9 +404,9 @@
       "country": "United States",
       "event": "Building Permits",
       "actual": "",
-      "consensus": "1.310M",
-      "previous": "1.297M",
-      "description": "Building Permits measures the change in the number of new building permits issued by the government. Building permits are a key indicator of demand in the housing market.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
+      "consensus": "",
+      "previous": "-7.2%",
+      "description": "Building Permits is a report closely watched by economists and investors alike. Since all related factors associated with the construction of a building are important economic activities (for example, financing and employment), the building permit report can give a major hint as to the state of the economy in the near future. A higher than expected number should be taken as positive to the USD, while a lower than expected number as negative.",
       "high_impact": false
     },
     {
@@ -415,9 +415,9 @@
       "country": "United States",
       "event": "Building Permits",
       "actual": "",
-      "consensus": "",
-      "previous": "-7.2%",
-      "description": "Building Permits is a report closely watched by economists and investors alike. Since all related factors associated with the construction of a building are important economic activities (for example, financing and employment), the building permit report can give a major hint as to the state of the economy in the near future. A higher than expected number should be taken as positive to the USD, while a lower than expected number as negative.",
+      "consensus": "1.310M",
+      "previous": "1.297M",
+      "description": "Building Permits measures the change in the number of new building permits issued by the government. Building permits are a key indicator of demand in the housing market.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
     },
     {
@@ -448,6 +448,17 @@
       "country": "United States",
       "event": "Housing Starts",
       "actual": "",
+      "consensus": "1.260M",
+      "previous": "1.309M",
+      "description": "Housing starts measures the change in the annualized number of new residential buildings that began construction during the reported month. It is a leading indicator of strength in the housing sector.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-18",
+      "time_gmt": "08:30",
+      "country": "United States",
+      "event": "Housing Starts",
+      "actual": "",
       "consensus": "",
       "previous": "9.9%",
       "description": "Housing Starts measures the change in the number of new constructions underway. The construction industry is one of the first to go into a recession when the economy declines but also to recover as conditions improve. A higher than expected number should be taken as positive to the USD, while a lower than expected number as negative",
@@ -457,11 +468,11 @@
       "date": "2026-12-18",
       "time_gmt": "08:30",
       "country": "United States",
-      "event": "Housing Starts",
+      "event": "Import Price Index",
       "actual": "",
-      "consensus": "1.260M",
-      "previous": "1.309M",
-      "description": "Housing starts measures the change in the annualized number of new residential buildings that began construction during the reported month. It is a leading indicator of strength in the housing sector.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
+      "consensus": "",
+      "previous": "8.1%",
+      "description": "The Import Price Index measures the change in the price of imported goods and services purchased domestically. A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
     },
     {
