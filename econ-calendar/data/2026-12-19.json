@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "asOf": "Tue, Dec 15, 2026",
+  "asOf": "Wed, Dec 16, 2026",
   "events": [
     {
       "date": "2026-12-19",
@@ -19,7 +19,7 @@
       "country": "United Kingdom",
       "event": "Core Retail Sales",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.6%",
       "previous": "2.5%",
       "description": "Retail Sales measure the change in the total value of inflation-adjusted sales at the retail level. It is the foremost indicator of consumer spending, which accounts for the majority of overall economic activity. The Core number excludes Auto sales and Fuel, which tend to be very volatile.<br/>A higher than expected reading should be taken as positive/bullish for the GBP while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
@@ -30,7 +30,7 @@
       "country": "United Kingdom",
       "event": "Core Retail Sales",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.5%",
       "previous": "0.9%",
       "description": "Retail Sales measure the change in the total value of inflation-adjusted sales at the retail level. It is the foremost indicator of consumer spending, which accounts for the majority of overall economic activity. The Core number excludes Auto sales and Fuel, which tend to be very volatile. <br/>A higher than expected reading should be taken as positive/bullish for the GBP while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
@@ -41,7 +41,7 @@
       "country": "United Kingdom",
       "event": "Retail Sales",
       "actual": "",
-      "consensus": "-0.2%",
+      "consensus": "-0.3%",
       "previous": "0.7%",
       "description": "Retail Sales measure the change in the total value of inflation-adjusted sales at the retail level. It is the foremost indicator of consumer spending, which accounts for the majority of overall economic activity.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
@@ -74,7 +74,7 @@
       "country": "Germany",
       "event": "German PPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "8.1%",
       "previous": "8.1%",
       "description": "The German Producer Price Index (PPI) measures the change in the price of goods sold by manufacturers.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -195,7 +195,7 @@
       "country": "Russia",
       "event": "Interest Rate Decision",
       "actual": "",
-      "consensus": "",
+      "consensus": "14.00%",
       "previous": "14.00%",
       "description": "The Bank Rossii decision on short term interest rate.\r\nThe decision on where to set interest rates depends mostly on growth outlook and inflation. \r\nThe primary objective of the central bank is to achieve price stability.\r\nHigh interest rates attract foreigners looking for the best \"risk-free\" return on their money, which can dramatically increases demand for the nation's currency. \r\n<BR/>A higher than expected rate is positive/bullish for the RUB,\r\nwhile a lower than expected rate is negative/bearish for the RUB.",
       "high_impact": true
@@ -250,7 +250,7 @@
       "country": "Brazil",
       "event": "Current Account (USD)",
       "actual": "",
-      "consensus": "",
+      "consensus": "-4.30B",
       "previous": "-3.97B",
       "description": "The Current Account index measures the difference in value between exported and imported goods, services and interest payments during the reported month. The goods portion is the same as the monthly Trade Balance figure</BR>Because foreigners must buy the domestic currency to pay for the nation's exports the data can have a sizable affect on the BRL. A higher than expected reading should be taken as positive/bullish for the BRL , while a lower than expected reading should be taken as negative/bearish for the BRL.",
       "high_impact": false
@@ -261,7 +261,7 @@
       "country": "Brazil",
       "event": "Foreign direct investment (USD)",
       "actual": "",
-      "consensus": "",
+      "consensus": "8.75B",
       "previous": "9.09B",
       "description": "Foreign direct investment are the net inflows of investment to acquire a lasting management interest (10 percent or more of voting stock) in an enterprise operating in an economy other than that of the investor. It is the sum of equity capital, reinvestment of earnings, other long-term capital, and short-term capital as shown in the balance of payments. This series shows net outflows of investment from the reporting economy to the rest of the world and is divided by GDP. A higher than expected number should be taken as positive to the BRL, while a lower than expected number as negative.",
       "high_impact": false
@@ -283,7 +283,7 @@
       "country": "United States",
       "event": "Current Account",
       "actual": "",
-      "consensus": "-324.0B",
+      "consensus": "-328.0B",
       "previous": "-246.0B",
       "description": "The Current Account index measures the difference in value between exported and imported goods, services and interest payments during the reported month. The goods portion is the same as the monthly Trade Balance figure. Because foreigners must buy the domestic currency to pay for the nation's exports the data can have a sizable affect on the USD.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD,\r\nwhile a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
@@ -316,7 +316,7 @@
       "country": "Canada",
       "event": "Retail Sales",
       "actual": "",
-      "consensus": "-1.2%",
+      "consensus": "-1.4%",
       "previous": "0.8%",
       "description": "Retail Sales measure the change in the total value of inflation-adjusted sales at the retail level. It is the foremost indicator of consumer spending, which accounts for the majority of overall economic activity.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CAD, while a lower than expected reading should be taken as negative/bearish for the CAD.",
       "high_impact": true
@@ -328,7 +328,7 @@
       "event": "Michigan 1-Year Inflation Expectations",
       "actual": "",
       "consensus": "3.5%",
-      "previous": "3.5%",
+      "previous": "3.7%",
       "description": "University of Michigan (UoM) Inflation Expectations measures the percentage that consumers expect the price of goods and services to change during the next 12 months. There are two versions of this data released two weeks apart,Preliminary and Revised. The preliminary release is the earliest so tends to have more impact.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
     },
@@ -339,7 +339,7 @@
       "event": "Michigan 5-Year Inflation Expectations",
       "actual": "",
       "consensus": "3.2%",
-      "previous": "3.2%",
+      "previous": "3.3%",
       "description": "The University of Michigan Inflation Expectations survey of consumers presents the median expected price changes for the next 5 years. <BR/>\r\nA reading that is stronger than forecast is generally supportive (bullish) for the USD,  while a weaker than forecast reading is generally negative (bearish) for the USD.",
       "high_impact": false
     },
@@ -350,7 +350,7 @@
       "event": "Michigan Consumer Expectations",
       "actual": "",
       "consensus": "58.8",
-      "previous": "58.8",
+      "previous": "52.9",
       "description": "The Michigan sentiment index includes two major components, a \"current conditions\" component and an \"expectations\" component. The current conditions component index is based on the answers to two standard questions and the expectations component index is based on three standard questions. This number is the expectations part of the overall index. A higher than expected number should be taken as positive to the USD, while a lower than expected number as negative. This is the final number.",
       "high_impact": false
     },
@@ -361,7 +361,7 @@
       "event": "Michigan Consumer Sentiment",
       "actual": "",
       "consensus": "55.7",
-      "previous": "55.7",
+      "previous": "51.5",
       "description": "The University of Michigan Consumer Sentiment Index rates the relative level of current and future economic conditions. There are two versions of this data released two weeks apart, preliminary and revised. The preliminary data tends to have a greater impact. The reading is compiled from a survey of around 500 consumers.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
     },
@@ -372,7 +372,7 @@
       "event": "Michigan Current Conditions",
       "actual": "",
       "consensus": "50.8",
-      "previous": "50.8",
+      "previous": "49.4",
       "description": "The Michigan sentiment index includes two major components, a \"current conditions\" component and an \"expectations\" component. The current conditions component index is based on the answers to two standard questions and the expectations component index is based on three standard questions. All five questions have equal weight in determining the overall index. A higher than expected number should be taken as positive to the USD, while a lower than expected number as negative.",
       "high_impact": false
     },
@@ -393,7 +393,7 @@
       "country": "United States",
       "event": "U.S. Baker Hughes Oil Rig Count",
       "actual": "",
-      "consensus": "",
+      "consensus": "471",
       "previous": "472",
       "description": "The Baker Hughes rig count is an important business barometer for the oil drilling industry. When drilling rigs are active they consume products and services produced by the oil service industry.\r\nThe active rig count acts as a leading indicator of demand for oil products.",
       "high_impact": false
