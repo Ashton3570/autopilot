@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "asOf": "Wed, Dec 16, 2026",
+  "asOf": "Thu, Dec 17, 2026",
   "events": [
     {
       "date": "2026-12-23",
@@ -242,6 +242,17 @@
       "consensus": "",
       "previous": "2.0%",
       "description": "Manufacturing Sales measures the change in the overall value of sales made at the manufacturing level.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CAD, while a lower than expected reading should be taken as negative/bearish for the CAD.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-23",
+      "time_gmt": "08:30",
+      "country": "Canada",
+      "event": "New Housing Price Index",
+      "actual": "",
+      "consensus": "-0.1%",
+      "previous": "-0.2%",
+      "description": "The New Housing Price Index (NHPI) measures the change in selling prices for new homes. It is a leading indicator of health in the housing sector.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CAD,\r\nwhile a lower than expected reading should be taken as negative/bearish for the CAD.",
       "high_impact": false
     },
     {

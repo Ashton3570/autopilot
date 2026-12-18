@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "asOf": "Wed, Dec 16, 2026",
+  "asOf": "Thu, Dec 17, 2026",
   "events": [
     {
       "date": "2026-12-22",
@@ -34,6 +34,17 @@
       "previous": "2.20%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.",
       "high_impact": true
+    },
+    {
+      "date": "2026-12-22",
+      "time_gmt": "04:30",
+      "country": "South Africa",
+      "event": "Business Confidence",
+      "actual": "",
+      "consensus": "",
+      "previous": "134.3",
+      "description": "Confidence indicator is a measure of the mood of consumers or businesses. It is usually based on a survey during which respondents rate their opinion on different isues concerning current and future conditons. Consumers opinion are typically expressed with answers like: better, same, worse or positive, negative and unchanged. Results of such surveys are calculated by subtracting the negative replies from the positive ones. \r\nBusiness confidence indicator is closely linked to corporate spending and correlated with employment, consumption and investment. Therefore it is carefully watched as an indication of possible changes in the overall economic growth.",
+      "high_impact": false
     },
     {
       "date": "2026-12-22",
