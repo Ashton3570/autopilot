@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "asOf": "Fri, Dec 18, 2026",
+  "asOf": "Sat, Dec 19, 2026",
   "events": [
     {
       "date": "2026-12-24",
@@ -64,7 +64,7 @@
       "event": "Spanish GDP",
       "actual": "",
       "consensus": "0.6%",
-      "previous": "0.7%",
+      "previous": "0.6%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
     },
@@ -75,7 +75,7 @@
       "event": "Spanish GDP",
       "actual": "",
       "consensus": "2.7%",
-      "previous": "2.6%",
+      "previous": "2.7%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy''s health. A stronger than expected number should be taken as positive for the EUR and a lower than expected number as negative to the EUR. This is the final reading",
       "high_impact": true
     },
@@ -207,8 +207,8 @@
       "event": "Building Permits",
       "actual": "",
       "consensus": "",
-      "previous": "1.191M",
-      "description": "Building Permits measures the change in the number of new building permits issued by the government. Building permits are a key indicator of demand in the housing market.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
+      "previous": "-8.2%",
+      "description": "Building Permits is a report closely watched by economists and investors alike. Since all related factors associated with the construction of a building are important economic activities (for example, financing and employment), the building permit report can give a major hint as to the state of the economy in the near future. A higher than expected number should be taken as positive to the USD, while a lower than expected number as negative.",
       "high_impact": false
     },
     {
@@ -218,8 +218,8 @@
       "event": "Building Permits",
       "actual": "",
       "consensus": "",
-      "previous": "-8.2%",
-      "description": "Building Permits is a report closely watched by economists and investors alike. Since all related factors associated with the construction of a building are important economic activities (for example, financing and employment), the building permit report can give a major hint as to the state of the economy in the near future. A higher than expected number should be taken as positive to the USD, while a lower than expected number as negative.",
+      "previous": "1.191M",
+      "description": "Building Permits measures the change in the number of new building permits issued by the government. Building permits are a key indicator of demand in the housing market.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
     },
     {
@@ -380,22 +380,22 @@
       "date": "2026-12-24",
       "time_gmt": "08:30",
       "country": "United States",
-      "event": "PCE price index",
+      "event": "PCE Price index",
       "actual": "",
       "consensus": "",
-      "previous": "0.3%",
-      "description": "The PCE price index, also referred to as the PCE deflator, is a United States-wide indicator of the average increase in prices for all domestic personal consumption. The impact on the currency may go both ways, a rise in inflation may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in inflation may lead to a deepened recession and therefore a fall in local currency.",
+      "previous": "3.8%",
+      "description": "The PCE price index, also referred to as the PCE deflator, is a United States-wide indicator of the average increase in prices for all domestic personal consumption. The impact on the currency may go both ways: a rise in CPI may lead to a rise in interest rates and a rise in local currency; on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": true
     },
     {
       "date": "2026-12-24",
       "time_gmt": "08:30",
       "country": "United States",
-      "event": "PCE Price index",
+      "event": "PCE price index",
       "actual": "",
       "consensus": "",
-      "previous": "3.8%",
-      "description": "The PCE price index, also referred to as the PCE deflator, is a United States-wide indicator of the average increase in prices for all domestic personal consumption. The impact on the currency may go both ways: a rise in CPI may lead to a rise in interest rates and a rise in local currency; on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
+      "previous": "0.3%",
+      "description": "The PCE price index, also referred to as the PCE deflator, is a United States-wide indicator of the average increase in prices for all domestic personal consumption. The impact on the currency may go both ways, a rise in inflation may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in inflation may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": true
     },
     {
@@ -470,19 +470,19 @@
       "country": "Canada",
       "event": "GDP",
       "actual": "",
-      "consensus": "0.2%",
+      "consensus": "",
       "previous": "-0.3%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health. Canada releases fresh GDP data on a monthly basis.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CAD, while a lower than expected reading should be taken as negative/bearish for the CAD.",
       "high_impact": true
     },
     {
       "date": "2026-12-24",
-      "time_gmt": "08:31",
+      "time_gmt": "08:30",
       "country": "Canada",
       "event": "GDP",
       "actual": "",
-      "consensus": "",
-      "previous": "",
+      "consensus": "0.2%",
+      "previous": "-0.3%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health. Canada releases fresh GDP data on a monthly basis.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CAD, while a lower than expected reading should be taken as negative/bearish for the CAD.",
       "high_impact": true
     },
@@ -504,8 +504,8 @@
       "event": "New Home Sales",
       "actual": "",
       "consensus": "",
-      "previous": "701K",
-      "description": "New Home Sales measures the annualized number of new single-family homes that were sold during the previous month. This report tends to have more impact when it's released ahead of Existing Home Sales because the reports are tightly correlated.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
+      "previous": "14.2%",
+      "description": "New Home Sales measures the change in percenatge of the new home sales, A new home sale is considered to be any deposit or contract signing either in the year the house was built or the year after it was built. A strong number would indicate a strong housing activity, and therefore a strong economy. A higher than expected number should be taken as positive to the USD, while a lower than expected number as negative",
       "high_impact": false
     },
     {
@@ -515,8 +515,8 @@
       "event": "New Home Sales",
       "actual": "",
       "consensus": "",
-      "previous": "14.2%",
-      "description": "New Home Sales measures the change in percenatge of the new home sales, A new home sale is considered to be any deposit or contract signing either in the year the house was built or the year after it was built. A strong number would indicate a strong housing activity, and therefore a strong economy. A higher than expected number should be taken as positive to the USD, while a lower than expected number as negative",
+      "previous": "701K",
+      "description": "New Home Sales measures the annualized number of new single-family homes that were sold during the previous month. This report tends to have more impact when it's released ahead of Existing Home Sales because the reports are tightly correlated.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": false
     },
     {

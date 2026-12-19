@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "asOf": "Fri, Dec 18, 2026",
+  "asOf": "Sat, Dec 19, 2026",
   "events": [
     {
       "date": "2026-12-22",
@@ -9,7 +9,7 @@
       "event": "M3 Money Supply",
       "actual": "",
       "consensus": "",
-      "previous": "1,248.9B",
+      "previous": "1,248,933.0B",
       "description": "M3 Money Supply measures the change in the total quantity of domestic currency in circulation and deposited in banks. An increasing supply of money leads to additional spending, which in turn leads to inflation.",
       "high_impact": false
     },
@@ -55,6 +55,28 @@
       "consensus": "",
       "previous": "9",
       "description": "The Confederation of British Industry (CBI) Distributive Trades Survey (DTS) measures \r\nthe health of the retail sector. The reading is compiled from a survey of about 150 retail and wholesale companies. It includes measures of sales activity across the distributive trades. It is a leading indicator of consumer spending. The figure is the difference between the percentage of retailers reporting an increase in sales and those reporting a decrease.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-22",
+      "time_gmt": "06:00",
+      "country": "United Kingdom",
+      "event": "CBI Distributive Trades Survey",
+      "actual": "",
+      "consensus": "",
+      "previous": "9",
+      "description": "The Confederation of British Industry (CBI) Distributive Trades Survey (DTS) measures \r\nthe health of the retail sector. The reading is compiled from a survey of about 150 retail and wholesale companies. It includes measures of sales activity across the distributive trades. It is a leading indicator of consumer spending. The figure is the difference between the percentage of retailers reporting an increase in sales and those reporting a decrease.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-22",
+      "time_gmt": "06:00",
+      "country": "United Kingdom",
+      "event": "CBI Industrial Trends Orders",
+      "actual": "",
+      "consensus": "",
+      "previous": "-12",
+      "description": "The Confederation of British Industry (CBI) Industrial Trends Orders measures the economic expectations of the manufacturing executives in the U.K. It is a leading indicator of business conditions.\r\nA level above zero indicates order volume is expected to increase; a level below zero indicates expectations are for lower volumes. The reading is compiled from a survey of about 550 manufacturers.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": false
     },
     {
