@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "asOf": "Sun, Dec 20, 2026",
+  "asOf": "Mon, Dec 21, 2026",
   "events": [
     {
       "date": "2026-12-23",
@@ -22,6 +22,17 @@
       "consensus": "",
       "previous": "5.4%",
       "description": "The car registrations published by the European Automobile Manufacturers’ Association (ACEA) describe the number of new passenger car registrations in the United Kingdom. If the number increases, this is a sign of increasing consumption. At the same time, British carmakers are earning more money, leading to rising profits. This generally boosts the economy - and vice versa. If car registrations are higher than expected, this usually leads to a rising pound (GBP) exchange rate on the currency markets. Conversely, the pound exchange rate (GBP) falls if new registrations are lower than expected or if expectations are missed.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-23",
+      "time_gmt": "24H",
+      "country": "United Kingdom",
+      "event": "CBI Industrial Trends Orders",
+      "actual": "",
+      "consensus": "",
+      "previous": "-12",
+      "description": "The Confederation of British Industry (CBI) Industrial Trends Orders measures the economic expectations of the manufacturing executives in the U.K. It is a leading indicator of business conditions.\r\nA level above zero indicates order volume is expected to increase; a level below zero indicates expectations are for lower volumes. The reading is compiled from a survey of about 550 manufacturers.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": false
     },
     {
@@ -49,12 +60,12 @@
     {
       "date": "2026-12-23",
       "time_gmt": "24H",
-      "country": "Germany",
-      "event": "German Car Registration",
+      "country": "Switzerland",
+      "event": "M3 Money Supply",
       "actual": "",
       "consensus": "",
-      "previous": "1.7%",
-      "description": "The car registrations published by the European Automobile Manufacturers’ Association (ACEA) describe the number of new passenger car registrations in Germany. If the number increases, this is a sign of increasing consumption. At the same time, German carmakers are earning more money, leading to rising profits. This generally boosts the economy - and vice versa. If car registrations are higher than expected, this usually leads to a rising euro (EUR) exchange rate on the currency markets. Conversely, the euro exchange rate (EUR) falls if new registrations are lower than expected or if expectations are missed.",
+      "previous": "1,248.9B",
+      "description": "M3 Money Supply measures the change in the total quantity of domestic currency in circulation and deposited in banks. An increasing supply of money leads to additional spending, which in turn leads to inflation.",
       "high_impact": false
     },
     {
@@ -66,6 +77,50 @@
       "consensus": "",
       "previous": "-0.9%",
       "description": "The car registrations published by the European Automobile Manufacturers’ Association (ACEA) describe the number of new passenger car registrations in Germany. If the number increases, this is a sign of increasing consumption. At the same time, German carmakers are earning more money, leading to rising profits. This generally boosts the economy - and vice versa. If car registrations are higher than expected, this usually leads to a rising euro (EUR) exchange rate on the currency markets. Conversely, the euro exchange rate (EUR) falls if new registrations are lower than expected or if expectations are missed.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-23",
+      "time_gmt": "24H",
+      "country": "Germany",
+      "event": "German Car Registration",
+      "actual": "",
+      "consensus": "",
+      "previous": "1.7%",
+      "description": "The car registrations published by the European Automobile Manufacturers’ Association (ACEA) describe the number of new passenger car registrations in Germany. If the number increases, this is a sign of increasing consumption. At the same time, German carmakers are earning more money, leading to rising profits. This generally boosts the economy - and vice versa. If car registrations are higher than expected, this usually leads to a rising euro (EUR) exchange rate on the currency markets. Conversely, the euro exchange rate (EUR) falls if new registrations are lower than expected or if expectations are missed.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-23",
+      "time_gmt": "24H",
+      "country": "France",
+      "event": "French 12-Month BTF Auction",
+      "actual": "",
+      "consensus": "",
+      "previous": "3.256%",
+      "description": "The figures displayed in the calendar represent the average yield on the Bons du Trésor à taux fixe or BTF auctioned. <BR/><BR/>French BTF bills have maturities of up to 1 year. Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital.<BR/><BR/>The yield on the BTF represents the return an investor will receive by holding the treasury for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-23",
+      "time_gmt": "24H",
+      "country": "France",
+      "event": "French 3-Month BTF Auction",
+      "actual": "",
+      "consensus": "",
+      "previous": "2.945%",
+      "description": "The figures displayed in the calendar represent the average yield on the Bons du Trésor à taux fixe or BTF auctioned. <BR/><BR/>French BTF bills have maturities of up to 1 year. Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital.<BR/><BR/>The yield on the BTF represents the return an investor will receive by holding the treasury for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-23",
+      "time_gmt": "24H",
+      "country": "France",
+      "event": "French 6-Month BTF Auction",
+      "actual": "",
+      "consensus": "",
+      "previous": "3.088%",
+      "description": "The figures displayed in the calendar represent the average yield on the Bons du Trésor à taux fixe or BTF auctioned. <BR/><BR/>French BTF bills have maturities of up to 1 year. Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital.<BR/><BR/>The yield on the BTF represents the return an investor will receive by holding the treasury for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
       "high_impact": false
     },
     {
@@ -96,9 +151,9 @@
       "country": "United Kingdom",
       "event": "Business Investment",
       "actual": "",
-      "consensus": "0.4%",
-      "previous": "0.4%",
-      "description": "Business Investment measures the change in the total inflation-adjusted value of capital expenditure made by companies in the private sector.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP,\r\nwhile a lower than expected reading should be taken as negative/bearish for the GBP.",
+      "consensus": "3.0%",
+      "previous": "3.0%",
+      "description": "",
       "high_impact": false
     },
     {
@@ -107,9 +162,9 @@
       "country": "United Kingdom",
       "event": "Business Investment",
       "actual": "",
-      "consensus": "3.0%",
-      "previous": "3.0%",
-      "description": "",
+      "consensus": "0.4%",
+      "previous": "0.4%",
+      "description": "Business Investment measures the change in the total inflation-adjusted value of capital expenditure made by companies in the private sector.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP,\r\nwhile a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": false
     },
     {
@@ -129,8 +184,8 @@
       "country": "United Kingdom",
       "event": "GDP",
       "actual": "",
-      "consensus": "1.9%",
-      "previous": "1.9%",
+      "consensus": "0.7%",
+      "previous": "0.7%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
     },
@@ -140,8 +195,8 @@
       "country": "United Kingdom",
       "event": "GDP",
       "actual": "",
-      "consensus": "0.7%",
-      "previous": "0.7%",
+      "consensus": "1.9%",
+      "previous": "1.9%",
       "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": true
     },
