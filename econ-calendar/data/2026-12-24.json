@@ -1,7 +1,18 @@
 {
   "date": "2026-12-24",
-  "asOf": "Mon, Dec 21, 2026",
+  "asOf": "Tue, Dec 22, 2026",
   "events": [
+    {
+      "date": "2026-12-24",
+      "time_gmt": "24H",
+      "country": "Switzerland",
+      "event": "M3 Money Supply",
+      "actual": "",
+      "consensus": "",
+      "previous": "1,248.9B",
+      "description": "M3 Money Supply measures the change in the total quantity of domestic currency in circulation and deposited in banks. An increasing supply of money leads to additional spending, which in turn leads to inflation.",
+      "high_impact": false
+    },
     {
       "date": "2026-12-24",
       "time_gmt": "24H",
