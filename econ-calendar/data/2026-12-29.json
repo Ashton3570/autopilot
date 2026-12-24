@@ -1,18 +1,7 @@
 {
   "date": "2026-12-29",
-  "asOf": "Tue, Dec 22, 2026",
+  "asOf": "Wed, Dec 23, 2026",
   "events": [
-    {
-      "date": "2026-12-29",
-      "time_gmt": "24H",
-      "country": "Singapore",
-      "event": "Industrial Production",
-      "actual": "",
-      "consensus": "",
-      "previous": "6.1%",
-      "description": "Industrial Production measures the change in the total inflation-adjusted value of output produced by manufacturers, mines, and utilities.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the SGD, while a lower than expected reading should be taken as negative/bearish for the SGD.",
-      "high_impact": false
-    },
     {
       "date": "2026-12-29",
       "time_gmt": "24H",
@@ -22,6 +11,17 @@
       "consensus": "",
       "previous": "7.1%",
       "description": "Industrial Production measures the change in the total inflation-adjusted value of output produced by manufacturers, mines, and utilities.\r\n<BR/>\r\nA higher than expected reading should be taken as positive/bullish for the SGD, while a lower than expected reading should be taken as negative/bearish for the SGD.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "24H",
+      "country": "Singapore",
+      "event": "Industrial Production",
+      "actual": "",
+      "consensus": "",
+      "previous": "6.1%",
+      "description": "Industrial Production measures the change in the total inflation-adjusted value of output produced by manufacturers, mines, and utilities.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the SGD, while a lower than expected reading should be taken as negative/bearish for the SGD.",
       "high_impact": false
     },
     {
@@ -165,6 +165,39 @@
       "consensus": "",
       "previous": "6.8",
       "description": "The Dallas Fed conducts the Texas Manufacturing Outlook Survey monthly to obtain a timely assessment of the state factory activity. Firms are asked whether output, employment, orders, prices and other indicators increased, decreased or remained unchanged over the previous month. Survey responses are used to calculate an index for each indicator. Each index is calculated by subtracting the percentage of respondents reporting a decrease from the percentage reporting an increase. When the share of firms reporting an increase exceeds the share of firms reporting a decrease, the index will be greater than zero, suggesting the indicator has increased over the prior month. If the share of firms reporting a decrease exceeds the share reporting an increase, the index will be below zero,suggesting the indicator has decreased over the prior month. An index will be zero when the number of firms reporting an increase is equal to the number of firms reporting a decrease.</BR>A higher than expected reading should be taken as positive/bullish for the USD , while a lower than expected reading should be taken as negative/bearish for the USD.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "16:30",
+      "country": "United States",
+      "event": "Fed's Balance Sheet",
+      "actual": "",
+      "consensus": "",
+      "previous": "6,750B",
+      "description": "The Fed balance sheet is a statement listing the assets and liabilities of the Federal Reserve System. Details of the Fed's balance sheet are disclosed by the Fed in a weekly report called \"Factors Affecting Reserve Balances.\"",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "16:30",
+      "country": "United States",
+      "event": "Fed's Balance Sheet",
+      "actual": "",
+      "consensus": "",
+      "previous": "6,750B",
+      "description": "The Fed balance sheet is a statement listing the assets and liabilities of the Federal Reserve System. Details of the Fed's balance sheet are disclosed by the Fed in a weekly report called \"Factors Affecting Reserve Balances.\"",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "16:30",
+      "country": "United States",
+      "event": "Reserve Balances with Federal Reserve Banks",
+      "actual": "",
+      "consensus": "",
+      "previous": "2.919T",
+      "description": "Reserve Balances with Federal Reserve Banks is the amount of money that depository institutions maintain in their accounts at their regional Federal Reserve Banks.",
       "high_impact": false
     },
     {
