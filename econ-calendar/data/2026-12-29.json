@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "asOf": "Thu, Dec 24, 2026",
+  "asOf": "Fri, Dec 25, 2026",
   "events": [
     {
       "date": "2026-12-29",
@@ -26,39 +26,6 @@
     },
     {
       "date": "2026-12-29",
-      "time_gmt": "03:00",
-      "country": "France",
-      "event": "French 12-Month BTF Auction",
-      "actual": "",
-      "consensus": "",
-      "previous": "3.256%",
-      "description": "The figures displayed in the calendar represent the average yield on the Bons du Trésor à taux fixe or BTF auctioned. <BR/><BR/>French BTF bills have maturities of up to 1 year. Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital.<BR/><BR/>The yield on the BTF represents the return an investor will receive by holding the treasury for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
-      "high_impact": false
-    },
-    {
-      "date": "2026-12-29",
-      "time_gmt": "03:00",
-      "country": "France",
-      "event": "French 3-Month BTF Auction",
-      "actual": "",
-      "consensus": "",
-      "previous": "2.945%",
-      "description": "The figures displayed in the calendar represent the average yield on the Bons du Trésor à taux fixe or BTF auctioned. <BR/><BR/>French BTF bills have maturities of up to 1 year. Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital.<BR/><BR/>The yield on the BTF represents the return an investor will receive by holding the treasury for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
-      "high_impact": false
-    },
-    {
-      "date": "2026-12-29",
-      "time_gmt": "03:00",
-      "country": "France",
-      "event": "French 6-Month BTF Auction",
-      "actual": "",
-      "consensus": "",
-      "previous": "3.088%",
-      "description": "The figures displayed in the calendar represent the average yield on the Bons du Trésor à taux fixe or BTF auctioned. <BR/><BR/>French BTF bills have maturities of up to 1 year. Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital.<BR/><BR/>The yield on the BTF represents the return an investor will receive by holding the treasury for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
-      "high_impact": false
-    },
-    {
-      "date": "2026-12-29",
       "time_gmt": "03:30",
       "country": "Hong Kong",
       "event": "Exports",
@@ -77,6 +44,17 @@
       "consensus": "",
       "previous": "56.2%",
       "description": "Exports free on board (f.o.b.) and Imports cost insurance freight (c.i.f.) are, in general, customs statistics reported under the general trade statistics according to the recommendations of the UN International Trade Statistics. For some countries Imports are reported as f.o.b. instead of c.i.f. which is generally accepted. When reporting Imports as f.o.b. you will have the effect of reducing the value of Imports by the amount of the cost of insurance and freight.\r\n<BR/>\r\nA higher than expected number should be taken as positive to the HKD, while a lower than expected number as negative.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "03:30",
+      "country": "Hong Kong",
+      "event": "Trade Balance",
+      "actual": "",
+      "consensus": "",
+      "previous": "-19.3B",
+      "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the HKD, while a lower than expected reading should be taken as negative/bearish for the HKD.",
       "high_impact": false
     },
     {
@@ -114,6 +92,17 @@
     },
     {
       "date": "2026-12-29",
+      "time_gmt": "06:25",
+      "country": "Brazil",
+      "event": "BCB Focus Market Readout",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "The Focus Market Report provides weekly mean market expectations for inflation over following month, 12 months, and following year as well as expectations for Selic target rate, real GDP growth, net public sector debt/GDP, industrial production growth, current account, and trade balance, collected from over 130 banks, brokers, and funds managers.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
       "time_gmt": "06:30",
       "country": "Brazil",
       "event": "Bank lending",
@@ -125,12 +114,45 @@
     },
     {
       "date": "2026-12-29",
+      "time_gmt": "08:00",
+      "country": "France",
+      "event": "French 12-Month BTF Auction",
+      "actual": "",
+      "consensus": "",
+      "previous": "3.256%",
+      "description": "The figures displayed in the calendar represent the average yield on the Bons du Trésor à taux fixe or BTF auctioned. <BR/><BR/>French BTF bills have maturities of up to 1 year. Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital.<BR/><BR/>The yield on the BTF represents the return an investor will receive by holding the treasury for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "08:00",
+      "country": "France",
+      "event": "French 3-Month BTF Auction",
+      "actual": "",
+      "consensus": "",
+      "previous": "2.945%",
+      "description": "The figures displayed in the calendar represent the average yield on the Bons du Trésor à taux fixe or BTF auctioned. <BR/><BR/>French BTF bills have maturities of up to 1 year. Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital.<BR/><BR/>The yield on the BTF represents the return an investor will receive by holding the treasury for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "08:00",
+      "country": "France",
+      "event": "French 6-Month BTF Auction",
+      "actual": "",
+      "consensus": "",
+      "previous": "3.088%",
+      "description": "The figures displayed in the calendar represent the average yield on the Bons du Trésor à taux fixe or BTF auctioned. <BR/><BR/>French BTF bills have maturities of up to 1 year. Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital.<BR/><BR/>The yield on the BTF represents the return an investor will receive by holding the treasury for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
       "time_gmt": "08:30",
       "country": "United States",
       "event": "Goods Trade Balance",
       "actual": "",
-      "consensus": "",
-      "previous": "-149.68B",
+      "consensus": "-145.70B",
+      "previous": "-149.50B",
       "description": "The goods trade balance is the difference in value between imported and exported goods during the reported month.",
       "high_impact": false
     },
@@ -151,7 +173,7 @@
       "country": "United States",
       "event": "Wholesale Inventories",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.5%",
       "previous": "1.0%",
       "description": "Wholesale Inventories measures the change in the total value of goods held in inventory by wholesalers.<BR/><BR/>A higher than expected reading should be taken as negative/bearish for the USD, while a lower than expected reading should be taken as positive/bullish for the USD.",
       "high_impact": false
@@ -169,13 +191,233 @@
     },
     {
       "date": "2026-12-29",
-      "time_gmt": "16:30",
+      "time_gmt": "11:30",
       "country": "United States",
-      "event": "Fed's Balance Sheet",
+      "event": "3-Month Bill Auction",
+      "actual": "",
+      "consensus": "4.311%",
+      "previous": "4.345%",
+      "description": "The figures displayed in the calendar represent the rate on the Treasury Bill auctioned.<BR/><BR/>U.S. Treasury Bills have maturities of a few days to one year.  Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital. The rate on a Treasury Bill represents the return an investor will receive by holding the bill for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "11:30",
+      "country": "United States",
+      "event": "6-Month Bill Auction",
       "actual": "",
       "consensus": "",
-      "previous": "6,750B",
-      "description": "The Fed balance sheet is a statement listing the assets and liabilities of the Federal Reserve System. Details of the Fed's balance sheet are disclosed by the Fed in a weekly report called \"Factors Affecting Reserve Balances.\"",
+      "previous": "4.500%",
+      "description": "The figures displayed in the calendar represent the rate on the Treasury Bill auctioned.<BR/><BR/>U.S. Treasury Bills have maturities of a few days to one year. Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital. The rate on a Treasury Bill represents the return an investor will receive by holding the bill for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "United Kingdom",
+      "event": "CFTC GBP speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "-10.1K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"non-commercial\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "United States",
+      "event": "CFTC Aluminium speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "-2.7K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"\"non-commercial\"\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "United States",
+      "event": "CFTC Copper speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "13.7K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"non-commercial\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "United States",
+      "event": "CFTC Corn speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "-79.6K",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "United States",
+      "event": "CFTC Crude Oil speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "28.8K",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "United States",
+      "event": "CFTC Gold speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "168.6K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"non-commercial\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "United States",
+      "event": "CFTC Nasdaq 100 speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "22.3K",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "United States",
+      "event": "CFTC Natural Gas speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "-245.7K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"\"non-commercial\"\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "United States",
+      "event": "CFTC S&P 500 speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "-46.2K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"non-commercial\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "United States",
+      "event": "CFTC Silver speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "13.5K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"non-commercial\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "United States",
+      "event": "CFTC Soybeans speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "140.3K",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "United States",
+      "event": "CFTC Wheat speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "-61.2K",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "Canada",
+      "event": "CFTC CAD speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "-126.1K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"non-commercial\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "Switzerland",
+      "event": "CFTC CHF speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "-20.8K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"non-commercial\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "Australia",
+      "event": "CFTC AUD speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "-88.5K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"non-commercial\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "Brazil",
+      "event": "CFTC BRL speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "18.2K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"\"non-commercial\"\" (speculative) traders in U.S. futures markets.</br> \r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br> \r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br> \r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "Japan",
+      "event": "CFTC JPY speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "4.8K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"non-commercial\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "New Zealand",
+      "event": "CFTC NZD speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "-45.9K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"non-commercial\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-29",
+      "time_gmt": "15:30",
+      "country": "Euro Zone",
+      "event": "CFTC EUR speculative net positions",
+      "actual": "",
+      "consensus": "",
+      "previous": "-80.3K",
+      "description": "The Commodity Futures Trading Commission's (CFTC) weekly Commitments of Traders (COT) report provides a breakdown of the net positions for \"non-commercial\" (speculative) traders in U.S. futures markets.</br>\r\nAll data corresponds to positions held by participants primarily based in Chicago and New York futures markets.</br>\r\nThe Commitments of Traders report is considered an indicator for analyzing market sentiment and many speculative traders use the data to help them decide whether or not to take a long or short position.</br>\r\nCommitments of Traders (COT) data is released each Friday at 3:30pm Eastern Time, pending a holiday in the U.S., to reflect the commitments of traders on the prior Tuesday.",
       "high_impact": false
     },
     {

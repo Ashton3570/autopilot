@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "asOf": "Thu, Dec 24, 2026",
+  "asOf": "Fri, Dec 25, 2026",
   "events": [
     {
       "date": "2026-12-31",
@@ -15,36 +15,36 @@
     },
     {
       "date": "2026-12-31",
-      "time_gmt": "02:00",
-      "country": "Germany",
-      "event": "German Import Price Index",
+      "time_gmt": "03:00",
+      "country": "Switzerland",
+      "event": "KOF Leading Indicators",
       "actual": "",
-      "consensus": "",
-      "previous": "1.8%",
-      "description": "The German Import Price Index measures the change in the price of imported goods purchased domestically.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
-      "high_impact": false
-    },
-    {
-      "date": "2026-12-31",
-      "time_gmt": "02:00",
-      "country": "Germany",
-      "event": "German Import Price Index",
-      "actual": "",
-      "consensus": "",
-      "previous": "12.2%",
-      "description": "Exports free on board (f.o.b.) and Imports cost insurance freight (c.i.f.) are, in general, customs statistics reported under the general trade statistics according to the recommendations of the UN International Trade Statistics. For some countries Imports are reported as f.o.b. instead of c.i.f. which is generally accepted. When reporting Imports as f.o.b. you will have the effect ofreducing the value of Imports by the amount of the cost of insurance and freight.",
+      "consensus": "105.6",
+      "previous": "106.1",
+      "description": "The KOF Leading Indicators Index is designed to predict the direction of the economy over the following six months. The index is a composite reading of 12 economic indicators related to banking confidence, production, new orders, consumer confidence and housing.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CHF, while a lower than expected reading should be taken as negative/bearish for the CHF.",
       "high_impact": false
     },
     {
       "date": "2026-12-31",
       "time_gmt": "03:00",
-      "country": "Switzerland",
-      "event": "KOF Leading Indicators",
+      "country": "Spain",
+      "event": "Core CPI",
       "actual": "",
       "consensus": "",
-      "previous": "106.1",
-      "description": "The KOF Leading Indicators Index is designed to predict the direction of the economy over the following six months. The index is a composite reading of 12 economic indicators related to banking confidence, production, new orders, consumer confidence and housing.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CHF, while a lower than expected reading should be taken as negative/bearish for the CHF.",
-      "high_impact": false
+      "previous": "2.6%",
+      "description": "The Core Consumer Price Index (CPI) measures the changes in the price of goods\r\nand services, excluding food and energy. The CPI measures price change from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.\r\n<BR/>\r\nA higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
+      "high_impact": true
+    },
+    {
+      "date": "2026-12-31",
+      "time_gmt": "03:00",
+      "country": "Spain",
+      "event": "Spanish CPI",
+      "actual": "",
+      "consensus": "3.7%",
+      "previous": "4.0%",
+      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
+      "high_impact": true
     },
     {
       "date": "2026-12-31",
@@ -55,17 +55,6 @@
       "consensus": "",
       "previous": "-0.6%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. <BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
-      "high_impact": true
-    },
-    {
-      "date": "2026-12-31",
-      "time_gmt": "03:00",
-      "country": "Spain",
-      "event": "Spanish CPI",
-      "actual": "",
-      "consensus": "",
-      "previous": "4.0%",
-      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": true
     },
     {
@@ -85,7 +74,7 @@
       "country": "Spain",
       "event": "Spanish HICP",
       "actual": "",
-      "consensus": "",
+      "consensus": "3.9%",
       "previous": "4.1%",
       "description": "Harmonised Index of Consumer Prices, is the same as CPI, but with a joint basket of products for all Eurozone member countries. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": false
@@ -151,7 +140,7 @@
       "country": "Euro Zone",
       "event": "M3 Money Supply",
       "actual": "",
-      "consensus": "",
+      "consensus": "3.5%",
       "previous": "3.6%",
       "description": "M3 Money Supply measures the change in the total quantity of domestic currency in circulation and deposited in banks. An increasing supply of money leads to additional spending, which in turn leads to inflation.",
       "high_impact": false
@@ -184,9 +173,20 @@
       "country": "Euro Zone",
       "event": "Private Sector Loans",
       "actual": "",
-      "consensus": "",
+      "consensus": "3.1%",
       "previous": "3.1%",
       "description": "Private Loans measures the change in the total value of new loans issued to consumers and businesses in the private sector.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR,while a lower than expected reading should be taken as negative/bearish for the EUR.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-31",
+      "time_gmt": "06:00",
+      "country": "France",
+      "event": "France Jobseekers Total",
+      "actual": "",
+      "consensus": "",
+      "previous": "3,160.4K",
+      "description": "France Jobseekers Total s.a. is the total number of jobseekers looking for a full-time job and enrolled with the national labour agency at the end of the month.",
       "high_impact": false
     },
     {
@@ -305,7 +305,7 @@
       "country": "United States",
       "event": "Chicago PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "56.1",
       "previous": "57.4",
       "description": "The Chicago Purchasing Managers' Index (PMI) determines the economic health of the manufacturing sector in Chicago region.\r\nA reading above 50 indicates expansion of the manufacturing sector; a reading below indicates contraction. The Chicago PMI can be of some help in forecasting the ISM manufacturing PMI.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
@@ -435,23 +435,12 @@
       "date": "2026-12-31",
       "time_gmt": "11:00",
       "country": "Russia",
-      "event": "CPI",
+      "event": "Business Confidence",
       "actual": "",
       "consensus": "",
-      "previous": "1.0%",
-      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the RUB, while a lower than expected reading should be taken as negative/bearish for the RUB.",
-      "high_impact": true
-    },
-    {
-      "date": "2026-12-31",
-      "time_gmt": "11:00",
-      "country": "Russia",
-      "event": "CPI",
-      "actual": "",
-      "consensus": "",
-      "previous": "6.9%",
-      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the RUB, while a lower than expected reading should be taken as negative/bearish for the RUB.",
-      "high_impact": true
+      "previous": "-0.2",
+      "description": "Business Confidence rates the current level of business conditions. It helps to analyze the economic situation in the short term. A rising trend indicates an increase in business investment which may lead to higher levels of output.<br/><br/>A higher than expected reading should be taken as positive/bullish for the RUB, while a lower than expected reading should be taken as negative/bearish for the RUB.",
+      "high_impact": false
     },
     {
       "date": "2026-12-31",
@@ -459,7 +448,7 @@
       "country": "Russia",
       "event": "Industrial Production",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.3%",
       "previous": "1.8%",
       "description": "The Russian Industrial Production measures the change in the total outputs of the Russian factories, mines, and utilities.\r\nIt gives us a good indicator of strength in the manufacturing sector. It can be a leading indicator of manufacturing employment, average earnings, and personal income.\r\n<BR/>A higher than expected reading should be taken as positive/bullish for the RUB,\r\nwhile a lower than expected reading should be taken as negative/bearish for the RUB.",
       "high_impact": false
@@ -503,7 +492,7 @@
       "country": "Russia",
       "event": "Russian Real Wage Growth",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.9%",
       "previous": "3.3%",
       "description": "",
       "high_impact": false
@@ -514,7 +503,7 @@
       "country": "Russia",
       "event": "Retail Sales",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.6%",
       "previous": "3.9%",
       "description": "The Retail Sales is a monthly measurement of all goods sold by retailers based on a sampling of retail stores of different types and sizes in Russia excluding auto. \r\nIt is an important indicator of consumer spending and also correlated to consumer confidence. <BR/>A higher than expected reading should be taken as positive/bullish for the RUB,\r\nwhile a lower than expected reading should be taken as negative/bearish for the RUB.",
       "high_impact": true
@@ -525,7 +514,7 @@
       "country": "Russia",
       "event": "Unemployment Rate",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.2%",
       "previous": "2.2%",
       "description": "The Unemployment Rate is a measure of the percentage of the total labor force that is unemployed but actively seeking employment and willing to work in Russia. \r\n<BR/>A high percentage indicates weakness in the labor market.\r\nA low percentage is a positive indicator for  the labor market in Russia and should be taken as positive for the RUB.",
       "high_impact": true
@@ -562,6 +551,39 @@
       "previous": "-2.843B",
       "description": "The indicator shows the amount of capital flows that is directed to the country by foreign investors. Capital flows are essential for developing and emerging markets. They contribute to enhancing investments and financing current account deficits.</BR>A higher than expected reading should be taken as positive/bullish for the BRL , while a lower than expected reading should be taken as negative/bearish for the BRL.",
       "high_impact": false
+    },
+    {
+      "date": "2026-12-31",
+      "time_gmt": "13:00",
+      "country": "United States",
+      "event": "U.S. Baker Hughes Oil Rig Count",
+      "actual": "",
+      "consensus": "",
+      "previous": "477",
+      "description": "The Baker Hughes rig count is an important business barometer for the oil drilling industry. When drilling rigs are active they consume products and services produced by the oil service industry.\r\nThe active rig count acts as a leading indicator of demand for oil products.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-31",
+      "time_gmt": "13:00",
+      "country": "United States",
+      "event": "U.S. Baker Hughes Total Rig Count",
+      "actual": "",
+      "consensus": "",
+      "previous": "614",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-31",
+      "time_gmt": "14:00",
+      "country": "United States",
+      "event": "FOMC Meeting Minutes",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "The Federal Open Market Committee (FOMC) Meeting Minutes are a detailed record of the committee's policy-setting meeting held about three weeks earlier. The minutes offer detailed insights regarding the FOMC's stance on monetary policy, so currency traders carefully examine them for clues regarding the outcome of future interest rate decisions.",
+      "high_impact": true
     },
     {
       "date": "2026-12-31",
@@ -602,7 +624,7 @@
       "country": "China",
       "event": "Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "49.3",
       "previous": "49.4",
       "description": "China Manufacturing Purchasing Managers Index (PMI) provides an early indication each month of economic activities in the Chinese manufacturing sector.It is compiled by China Federation of Logistics & Purchasing (CFLP) and China Logistics Information Centre (CLIC), based on data collected by the National Bureau of Statistics (NBS).Li & Fung Research Centre is responsible for drafting and disseminating the English PMI report. Every month questionnaires are sent to over 700 manufacturing enterprises all over China. The data presented here is compiled from the enterprises  responses about their purchasing activities and supply situations.  The PMI should be compared to other economic data sources when used in decision-making. </BR>A higher than expected reading should be taken as positive/bullish for the CNY , while a lower than expected reading should be taken as negative/bearish for the CNY.",
       "high_impact": true
@@ -613,7 +635,7 @@
       "country": "China",
       "event": "Non-Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "49.7",
       "previous": "49.7",
       "description": "China Non-Manufacturing Purchasing Managers Index (PMI) provides an early indication each month of economic activities in the Chinese Non-manufacturing sector.It is compiled by China Federation of Logistics & Purchasing (CFLP) and China Logistics Information Centre (CLIC), based on data collected by the National Bureau of Statistics (NBS).Li & Fung Research Centre is responsible for drafting and disseminating the English PMI report. Every month questionnaires are sent to over 700 Non-manufacturing enterprises all over China. The data presented here is compiled from the enterprises responses about their purchasing activities and supply situations. The PMI should be compared to other economic data sources when used in decision-making. \r\nA higher than expected reading should be taken as positive/bullish for the CNY , while a lower than expected reading should be taken as negative/bearish for the CNY.",
       "high_impact": true
