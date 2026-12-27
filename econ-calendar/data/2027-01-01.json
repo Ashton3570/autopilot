@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "asOf": "Fri, Dec 25, 2026",
+  "asOf": "Sat, Dec 26, 2026",
   "events": [
     {
       "date": "2027-01-01",
@@ -177,6 +177,17 @@
       "previous": "4.295%",
       "description": "The figures displayed in the calendar represent the rate on the Treasury Bill auctioned.U.S. Treasury Bills have maturities of a few days to one year. Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital. The rate on a Treasury Bill represents the return an investor will receive by holding the bill for its entire duration. All bidders receive the same rate at the highest accepted bid. Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
       "high_impact": false
+    },
+    {
+      "date": "2027-01-01",
+      "time_gmt": "11:37",
+      "country": "Russia",
+      "event": "GDP Monthly",
+      "actual": "",
+      "consensus": "",
+      "previous": "0.5%",
+      "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the RUB, while a lower than expected reading should be taken as negative/bearish for the RUB.",
+      "high_impact": true
     },
     {
       "date": "2027-01-01",
