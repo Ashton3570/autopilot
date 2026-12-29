@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "asOf": "Sun, Dec 27, 2026",
+  "asOf": "Mon, Dec 28, 2026",
   "events": [
     {
       "date": "2026-12-31",
@@ -12,6 +12,28 @@
       "previous": "49.2",
       "description": "The Russian HSBC Services PMI is compiled by questionnaires sent to purchasing executives in private service sector companies. The panel has been carefully selected to accurately replicate the true structure of the services economy. The HSBC Services PMI Index is developed for providing the most up-to-date possible indication of what is really happening in the private sector economy by tracking variables such as sales, employment, inventories and prices.</BR>A higher than expected reading should be taken as positive/bullish for the RUB , while a lower than expected reading should be taken as negative/bearish for the RUB.",
       "high_impact": true
+    },
+    {
+      "date": "2026-12-31",
+      "time_gmt": "02:00",
+      "country": "United Kingdom",
+      "event": "Nationwide HPI",
+      "actual": "",
+      "consensus": "",
+      "previous": "-0.2%",
+      "description": "The Nationwide Housing Price Index (HPI) measures the change in the selling price of homes with mortgages backed by Nationwide. It is the U.K.'s second earliest report on housing inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
+      "high_impact": false
+    },
+    {
+      "date": "2026-12-31",
+      "time_gmt": "02:00",
+      "country": "United Kingdom",
+      "event": "Nationwide HPI",
+      "actual": "",
+      "consensus": "",
+      "previous": "0.0%",
+      "description": "The Nationwide House price index is a statistic designed to reflect the average change of house prices across the country . This survey is preformed by Nationwide Housing society, UK's second largest mortgage provider, Nationwide bases its index on its own mortgage approvals. Unlike Halifax, however, it covers only 10% of the mortgage market. Nationwide only takes into account owner occupied properties and houses sold at \"true market prices\", i.e. no council estate sales etc. Nationwide has been publishing quarterly property price reports since 1952, and monthly indices since 1993. Like the Halifax, this is a volume-weighted index of typically transacted house prices. A higher than expected number should be taken as positive to the GBP while a lower than expected number as negative.",
+      "high_impact": false
     },
     {
       "date": "2026-12-31",
@@ -41,9 +63,9 @@
       "country": "Spain",
       "event": "Spanish CPI",
       "actual": "",
-      "consensus": "3.7%",
-      "previous": "4.0%",
-      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
+      "consensus": "",
+      "previous": "-0.6%",
+      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. <BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
     },
     {
@@ -52,9 +74,9 @@
       "country": "Spain",
       "event": "Spanish CPI",
       "actual": "",
-      "consensus": "",
-      "previous": "-0.6%",
-      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. <BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
+      "consensus": "3.7%",
+      "previous": "4.0%",
+      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": true
     },
     {
@@ -140,8 +162,8 @@
       "country": "Euro Zone",
       "event": "M3 Money Supply",
       "actual": "",
-      "consensus": "",
-      "previous": "17,764.1B",
+      "consensus": "3.5%",
+      "previous": "3.6%",
       "description": "M3 Money Supply measures the change in the total quantity of domestic currency in circulation and deposited in banks. An increasing supply of money leads to additional spending, which in turn leads to inflation.",
       "high_impact": false
     },
@@ -151,8 +173,8 @@
       "country": "Euro Zone",
       "event": "M3 Money Supply",
       "actual": "",
-      "consensus": "3.5%",
-      "previous": "3.6%",
+      "consensus": "",
+      "previous": "17,764.1B",
       "description": "M3 Money Supply measures the change in the total quantity of domestic currency in circulation and deposited in banks. An increasing supply of money leads to additional spending, which in turn leads to inflation.",
       "high_impact": false
     },
