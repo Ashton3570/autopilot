@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "asOf": "Mon, Dec 28, 2026",
+  "asOf": "Tue, Dec 29, 2026",
   "events": [
     {
       "date": "2026-12-31",
@@ -19,7 +19,7 @@
       "country": "United Kingdom",
       "event": "Nationwide HPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.1%",
       "previous": "-0.2%",
       "description": "The Nationwide Housing Price Index (HPI) measures the change in the selling price of homes with mortgages backed by Nationwide. It is the U.K.'s second earliest report on housing inflation.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": false
@@ -30,7 +30,7 @@
       "country": "United Kingdom",
       "event": "Nationwide HPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.2%",
       "previous": "0.0%",
       "description": "The Nationwide House price index is a statistic designed to reflect the average change of house prices across the country . This survey is preformed by Nationwide Housing society, UK's second largest mortgage provider, Nationwide bases its index on its own mortgage approvals. Unlike Halifax, however, it covers only 10% of the mortgage market. Nationwide only takes into account owner occupied properties and houses sold at \"true market prices\", i.e. no council estate sales etc. Nationwide has been publishing quarterly property price reports since 1952, and monthly indices since 1993. Like the Halifax, this is a volume-weighted index of typically transacted house prices. A higher than expected number should be taken as positive to the GBP while a lower than expected number as negative.",
       "high_impact": false
@@ -327,7 +327,7 @@
       "country": "United States",
       "event": "Chicago PMI",
       "actual": "",
-      "consensus": "56.1",
+      "consensus": "56.2",
       "previous": "57.4",
       "description": "The Chicago Purchasing Managers' Index (PMI) determines the economic health of the manufacturing sector in Chicago region.\r\nA reading above 50 indicates expansion of the manufacturing sector; a reading below indicates contraction. The Chicago PMI can be of some help in forecasting the ISM manufacturing PMI.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
