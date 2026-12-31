@@ -1,6 +1,6 @@
 {
   "date": "2027-01-04",
-  "asOf": "Tue, Dec 29, 2026",
+  "asOf": "Wed, Dec 30, 2026",
   "events": [
     {
       "date": "2027-01-04",
@@ -11,28 +11,6 @@
       "consensus": "45.7",
       "previous": "45.7",
       "description": "The Australian Manufacturing Purchasing Managers Index (PMI) measures the activity level of purchasing managers in the manufacturing sector. A reading above 50 indicates expansion in the sector; below indicates contraction. Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance. A higher than expected reading should be taken as positive/bullish for the AUD, while a lower than expected reading should be taken as negative/bearish for the AUD.",
-      "high_impact": true
-    },
-    {
-      "date": "2027-01-04",
-      "time_gmt": "19:00",
-      "country": "Singapore",
-      "event": "GDP",
-      "actual": "",
-      "consensus": "",
-      "previous": "6.1%",
-      "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the SGD, while a lower than expected reading should be taken as negative/bearish for the SGD.",
-      "high_impact": true
-    },
-    {
-      "date": "2027-01-04",
-      "time_gmt": "19:00",
-      "country": "Singapore",
-      "event": "GDP",
-      "actual": "",
-      "consensus": "",
-      "previous": "6.3%",
-      "description": "Gross Domestic Product (GDP) measures the annualized change in the inflation-adjusted value of all goods and services produced by the economy. It is the broadest measure of economic activity and the primary indicator of the economy's health.\r\nA higher than expected reading should be taken as positive/bullish for the SGD, while a lower than expected reading should be taken as negative/bearish for the SGD.",
       "high_impact": true
     },
     {
@@ -52,8 +30,8 @@
       "country": "Japan",
       "event": "S&P Global Manufacturing PMI",
       "actual": "",
-      "consensus": "",
-      "previous": "54.8",
+      "consensus": "54.8",
+      "previous": "53.6",
       "description": "The Manufacturing Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the manufacturing sector. A reading above 50 indicates expansion in the sector;  below 50 indicates contraction. Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
       "high_impact": true
     },
