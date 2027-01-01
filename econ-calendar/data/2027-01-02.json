@@ -1,16 +1,27 @@
 {
   "date": "2027-01-02",
-  "asOf": "Wed, Dec 30, 2026",
+  "asOf": "Thu, Dec 31, 2026",
   "events": [
     {
       "date": "2027-01-02",
-      "time_gmt": "06:30",
-      "country": "India",
-      "event": "FX Reserves, USD",
+      "time_gmt": "13:30",
+      "country": "Switzerland",
+      "event": "M3 Money Supply",
       "actual": "",
       "consensus": "",
-      "previous": "700.87B",
-      "description": "International reserves are used to settle balance of payments deficits between countries. International reserves are made up of foreign currency assets, gold, holdings of SDRs and reserve position in the IMF.Usually includes foreign currencies themselves, other assets denominated in foreign currencies, and particular amount of special drawing rights (SDRs). A foreign exchange reserve is a useful precaution for countries exposed to financial crises. It can be used for the purpose of intervening in the exchange market to influence or peg the exchange rate.</BR>A higher than expected reading should be taken as positive/bullish for the INR , while a lower than expected reading should be taken as negative/bearish for the INR.",
+      "previous": "1,248.9B",
+      "description": "M3 Money Supply measures the change in the total quantity of domestic currency in circulation and deposited in banks. An increasing supply of money leads to additional spending, which in turn leads to inflation.",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-02",
+      "time_gmt": "13:30",
+      "country": "Russia",
+      "event": "Central Bank reserves (USD)",
+      "actual": "",
+      "consensus": "",
+      "previous": "682.5B",
+      "description": "Foreign Exchange Reserves are the foreign assets held or controlled by the country central bank. The reserves are made of gold or a specific currency. They can also be special drawing rights and marketable securities denominated in foreign currencies like treasury bills, government bonds, corporate bonds and equities and foreign currency loans. A higher than expected number should be taken as positive to the RUB, while a lower than expected number as negative",
       "high_impact": false
     },
     {
@@ -95,6 +106,17 @@
       "time_gmt": "All Day",
       "country": "Australia",
       "event": "Australia - New Year's Day",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-02",
+      "time_gmt": "All Day",
+      "country": "Singapore",
+      "event": "Singapore - New Year's Day",
       "actual": "",
       "consensus": "",
       "previous": "",
@@ -238,6 +260,50 @@
       "time_gmt": "All Day",
       "country": "South Korea",
       "event": "South Korea - New Year's Day",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-02",
+      "time_gmt": "All Day",
+      "country": "Brazil",
+      "event": "Brazil - New Year's Day",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-02",
+      "time_gmt": "All Day",
+      "country": "Euro Zone",
+      "event": "Euro Zone - New Year's Day",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-02",
+      "time_gmt": "All Day",
+      "country": "Canada",
+      "event": "Canada - New Year's Day",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-02",
+      "time_gmt": "All Day",
+      "country": "Spain",
+      "event": "Spain - New Year's Day",
       "actual": "",
       "consensus": "",
       "previous": "",

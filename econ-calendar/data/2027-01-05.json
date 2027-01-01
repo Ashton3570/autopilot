@@ -1,6 +1,6 @@
 {
   "date": "2027-01-05",
-  "asOf": "Wed, Dec 30, 2026",
+  "asOf": "Thu, Dec 31, 2026",
   "events": [
     {
       "date": "2027-01-05",
@@ -506,6 +506,17 @@
       "consensus": "",
       "previous": "2.779%",
       "description": "The figures displayed in the calendar represent the yield on the JGB auctioned.<BR/><BR/> JGB's have maturities of up to 50 years. Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital. The rate on a JGB represents the return an investor will receive by holding the note for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-05",
+      "time_gmt": "All Day",
+      "country": "New Zealand",
+      "event": "New Zealand -  Day After New Year's",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "",
       "high_impact": false
     }
   ]
