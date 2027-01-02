@@ -1,6 +1,6 @@
 {
   "date": "2027-01-07",
-  "asOf": "Thu, Dec 31, 2026",
+  "asOf": "Fri, Jan 1, 2027",
   "events": [
     {
       "date": "2027-01-07",
@@ -30,7 +30,7 @@
       "country": "Japan",
       "event": "Household Confidence",
       "actual": "",
-      "consensus": "",
+      "consensus": "35.5",
       "previous": "34.5",
       "description": "The Japanese Household Confidence indicator is a measure of the mood of consumers. <br/>The index is based on data collected from a survey of around 5000 households.<br/>\r\nThe consumer confidence indicator is closely linked to consumer spending and correlated with personal income, purchasing power, employment and business conditions.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY, while a lower than expected reading should be taken as negative/bearish for the JPY.",
       "high_impact": false
@@ -52,7 +52,7 @@
       "country": "Spain",
       "event": "HCOB Spain Services PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "52.8",
       "previous": "51.5",
       "description": "The Spanish Services Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the services sector.<br/><br/>The report is based on surveys of over 300 business executives in private sector services companies.<br/><br/>Data is usually released on the third working day of each month.Each response is weighted according to the size of the company and its contribution to total manufacturing or services output accounted for by the sub-sector to which that company belongs.<BR/><BR/>Replies from larger companies have a greater impact on the final index numbers than those from small companies. Results are presented by question asked, showing the percentage of respondents reporting an improvement, deterioration or no change since the previous month.From these percentages, an index is derived: a level of 50.0 signals no change since the previous month, above 50.0 signals an increase (or improvement), below 50.0 a decrease (or contraction). <BR/><BR/>Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR , while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -74,7 +74,7 @@
       "country": "Italy",
       "event": "HCOB Italy Services PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "50.1",
       "previous": "49.1",
       "description": "The Italian Services Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the services sector.<br/><br/>The report is based on surveys of about 450 business executives in private sector services companies.<br/><br/>Data is usually released on the third working day of each month.Each response is weighted according to the size of the company and its contribution to total manufacturing or services output accounted for by the sub-sector to which that company belongs.<BR/><BR/>Replies from larger companies have a greater impact on the final index numbers than those from small companies. Results are presented by question asked, showing the percentage of respondents reporting an improvement, deterioration or no change since the previous month.From these percentages, an index is derived: a level of 50.0 signals no change since the previous month, above 50.0 signals an increase (or improvement), below 50.0 a decrease (or contraction). <BR/><BR/>Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR , while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -184,7 +184,7 @@
       "country": "Euro Zone",
       "event": "Core CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.5%",
       "previous": "2.4%",
       "description": "The Core Consumer Price Index (CPI) measures the change in the price of goods and services purchased by consumers, excluding food, energy, alcohol, and tobacco. The data has a relatively mild impact because overall CPI is the European Central Bank's mandated <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a> target.\n<BR/>\nA higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -206,7 +206,7 @@
       "country": "Euro Zone",
       "event": "CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "3.6%",
       "previous": "3.7%",
       "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. <BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -371,9 +371,20 @@
       "country": "United States",
       "event": "ADP Nonfarm Employment Change",
       "actual": "",
-      "consensus": "",
+      "consensus": "40K",
       "previous": "76K",
       "description": "The ADP National Employment Report is a measure of the monthly change in non-farm, private employment, based on the payroll data of approximately 400,000 U.S. business clients. The release, two days ahead of government data, is a good predictor of the government's non-farm payroll report. The change in this indicator can be very volatile.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
+      "high_impact": true
+    },
+    {
+      "date": "2027-01-07",
+      "time_gmt": "08:30",
+      "country": "United States",
+      "event": "FOMC Member Barkin Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Richmond Fed President Thomas Barkin. His public engagements are often used to drop subtle clues regarding future monetary policy.",
       "high_impact": true
     },
     {
@@ -407,6 +418,17 @@
       "consensus": "",
       "previous": "4.55B",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CAD, while a lower than expected reading should be taken as negative/bearish for the CAD.",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-07",
+      "time_gmt": "09:25",
+      "country": "United States",
+      "event": "Fed Governor Jefferson Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "",
       "high_impact": false
     },
     {
@@ -554,6 +576,17 @@
     },
     {
       "date": "2027-01-07",
+      "time_gmt": "13:00",
+      "country": "United States",
+      "event": "FOMC Member Daly Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Federal Reserve Bank of San Francisco President and Chief Executive Officer Mary Daly. Her public engagements are often used to drop subtle clues regarding future monetary policy.",
+      "high_impact": true
+    },
+    {
+      "date": "2027-01-07",
       "time_gmt": "13:20",
       "country": "Brazil",
       "event": "Trade Balance",
@@ -561,6 +594,61 @@
       "consensus": "",
       "previous": "7.66B",
       "description": "The Trade Balance measures the difference in value between imported and exported goods and services over the reported period. A positive number indicates that more goods and services were exported than imported.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the BRL, while a lower than expected reading should be taken as negative/bearish for the BRL.",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-07",
+      "time_gmt": "17:00",
+      "country": "United States",
+      "event": "FOMC Member Bowman Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "Michelle W. Bowman took office as a member of the Board of Governors of the Federal Reserve System on November 26, 2018, to fill an unexpired term ending January 31, 2020. Her public engagements are often used to drop subtle clues regarding future monetary policy.",
+      "high_impact": true
+    },
+    {
+      "date": "2027-01-07",
+      "time_gmt": "18:30",
+      "country": "Japan",
+      "event": "Average Cash Earnings",
+      "actual": "",
+      "consensus": "3.7%",
+      "previous": "4.6%",
+      "description": "Average Cash Earnings measures the change in employment income, including bonuses and overtime pay. Higher income is positive for consumption.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the JPY,\r\nwhile a lower than expected reading should be taken as negative/bearish for the JPY.",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-07",
+      "time_gmt": "18:50",
+      "country": "Japan",
+      "event": "Foreign Bonds Buying",
+      "actual": "",
+      "consensus": "",
+      "previous": "-1,361.7B",
+      "description": "Foreign Bonds Buying measures net purchases of foreign medium- and long-term bonds by Japanese residents. The Ministry of Finance publishes it weekly, based on reports from designated major investors (banks, securities firms, insurance companies, investment trust and asset management companies). The figure equals purchases minus sales. A positive number means Japanese investors bought more foreign bonds than they sold (capital outflow), and a negative number means they sold more than they bought (capital inflow). A higher than expected reading should be taken as negative/bearish for the JPY, while a lower than expected reading should be taken as positive/bullish for the JPY.",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-07",
+      "time_gmt": "18:50",
+      "country": "Japan",
+      "event": "Foreign Investments in Japanese Stocks",
+      "actual": "",
+      "consensus": "",
+      "previous": "248.8B",
+      "description": "Balance of payments is a set of accounts recording all economic transactions between the residents of the country and the rest of the world in a given period of time, usually one year. Payments into the country are called credits, payments out of the country are called debits. There are three main components of a balance of payments: - current account - capital account - financial \r\naccount Either a surplus or a deficit can be shown in any of these components. Balance of payments shows strenghts and weaknesses in a country's economy and therefore helps to achieve balanced economic growth. The release of a balance of payments can have a significant effect on the exchange rate of a national currency against other currencies. It is also important to investors of domestic companies that depend on exports.Securities investment, contract basis. Securities investment refers to flows from the public sector excluding Bank of Japan. Bonds include beneficiary certificates but exclude all bills. The Net data shows the difference of capital inflow and outflow.",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-07",
+      "time_gmt": "18:50",
+      "country": "Japan",
+      "event": "Foreign Reserves (USD)",
+      "actual": "",
+      "consensus": "",
+      "previous": "1,168.5B",
+      "description": "Official reserve assets comprises foreign currency reserves, IMF reserve position, SDRs and gold. A higher than expected number should be taken as positive to the JPY, while a lower than expected number as negative.",
       "high_impact": false
     },
     {

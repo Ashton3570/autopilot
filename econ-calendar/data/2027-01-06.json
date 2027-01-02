@@ -1,6 +1,6 @@
 {
   "date": "2027-01-06",
-  "asOf": "Thu, Dec 31, 2026",
+  "asOf": "Fri, Jan 1, 2027",
   "events": [
     {
       "date": "2027-01-06",
@@ -30,9 +30,9 @@
       "country": "Switzerland",
       "event": "CPI",
       "actual": "",
-      "consensus": "",
-      "previous": "-0.3%",
-      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CHF, while a lower than expected reading should be taken as negative/bearish for the CHF.",
+      "consensus": "1.3%",
+      "previous": "1.4%",
+      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": true
     },
     {
@@ -41,9 +41,9 @@
       "country": "Switzerland",
       "event": "CPI",
       "actual": "",
-      "consensus": "",
-      "previous": "1.4%",
-      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
+      "consensus": "-0.1%",
+      "previous": "-0.3%",
+      "description": "The Consumer Price Index (CPI) measures the change in the price of goods and services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CHF, while a lower than expected reading should be taken as negative/bearish for the CHF.",
       "high_impact": true
     },
     {
@@ -63,7 +63,7 @@
       "country": "France",
       "event": "French CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.2%",
       "previous": "-0.7%",
       "description": "The French Consumer Price Index (CPI) measures the changes in the price of goods and services purchased by consumers.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -118,7 +118,7 @@
       "country": "Switzerland",
       "event": "Retail Sales",
       "actual": "",
-      "consensus": "",
+      "consensus": "3.2%",
       "previous": "3.8%",
       "description": "Retail Sales measure the change in the total value of inflation-adjusted sales at the retail level. It is the foremost indicator of consumer spending, which accounts for the majority of overall economic activity.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the CHF, while a lower than expected reading should be taken as negative/bearish for the CHF.",
       "high_impact": true
@@ -140,7 +140,7 @@
       "country": "Germany",
       "event": "German Unemployment Change",
       "actual": "",
-      "consensus": "",
+      "consensus": "6K",
       "previous": "9K",
       "description": "German Unemployment Change measures the change in the number of unemployed people during the previous month.<BR/><BR/>A higher than expected reading should be taken as negative/bearish for the EUR, while lower than expected reading should be taken as positive/bullish for the EUR.",
       "high_impact": false
@@ -185,7 +185,7 @@
       "event": "Baden Wuerttemberg CPI",
       "actual": "",
       "consensus": "",
-      "previous": "-0.5%",
+      "previous": "2.5%",
       "description": "",
       "high_impact": true
     },
@@ -196,7 +196,7 @@
       "event": "Baden Wuerttemberg CPI",
       "actual": "",
       "consensus": "",
-      "previous": "2.5%",
+      "previous": "-0.5%",
       "description": "",
       "high_impact": true
     },
@@ -229,7 +229,7 @@
       "event": "Brandenburg CPI",
       "actual": "",
       "consensus": "",
-      "previous": "2.7%",
+      "previous": "-0.5%",
       "description": "",
       "high_impact": true
     },
@@ -240,7 +240,7 @@
       "event": "Brandenburg CPI",
       "actual": "",
       "consensus": "",
-      "previous": "-0.5%",
+      "previous": "2.7%",
       "description": "",
       "high_impact": true
     },
@@ -273,7 +273,7 @@
       "event": "North Rhine Westphalia CPI",
       "actual": "",
       "consensus": "",
-      "previous": "-0.5%",
+      "previous": "2.5%",
       "description": "",
       "high_impact": true
     },
@@ -284,7 +284,7 @@
       "event": "North Rhine Westphalia CPI",
       "actual": "",
       "consensus": "",
-      "previous": "2.5%",
+      "previous": "-0.5%",
       "description": "",
       "high_impact": true
     },
@@ -349,7 +349,7 @@
       "country": "United Kingdom",
       "event": "M4 Money Supply",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.3%",
       "previous": "0.2%",
       "description": "M4 Money Supply measures the change in the total quantity of domestic currency in circulation and deposited in banks. An increasing supply of money leads to additional spending, which in turn leads to inflation.",
       "high_impact": false
@@ -360,7 +360,7 @@
       "country": "United Kingdom",
       "event": "Mortgage Approvals",
       "actual": "",
-      "consensus": "",
+      "consensus": "55.20K",
       "previous": "54.42K",
       "description": "Mortgage Approvals measures the number of new mortgages approved for home purchases during the previous month by the Bank of England. The data tends to have a limited impact because about 60% of all mortgages are covered by the BBA Mortgage Approvals data released a few days earlier.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": false
@@ -382,7 +382,7 @@
       "country": "United Kingdom",
       "event": "Net Lending to Individuals",
       "actual": "",
-      "consensus": "",
+      "consensus": "5.500B",
       "previous": "5.900B",
       "description": "Net lending to individuals measures the change in the total value of new credit extended to consumers. It is closely correlated with consumer spending and confidence.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": false
@@ -393,7 +393,7 @@
       "country": "Italy",
       "event": "Italian CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.2%",
       "previous": "-0.4%",
       "description": "The Italian Consumer Price Index (CPI) measures the change in the price of goods\nand services from the perspective of the consumer. It is a key way to measure changes in purchasing trends and <a href=\"https://www.investing.com/academy/trading/inflation-definition/\">inflation</a>.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -426,7 +426,7 @@
       "country": "Italy",
       "event": "Italian HICP",
       "actual": "",
-      "consensus": "",
+      "consensus": "5.5%",
       "previous": "5.6%",
       "description": "Harmonised Index of Consumer Prices, is the same as CPI, but with a joint basket of products for all Eurozone member countries. The impact on the currency may go both ways, a rise in CPI may lead to a rise in interest rates and a rise in local currency, on the other hand, during recession, a rise in CPI may lead to a deepened recession and therefore a fall in local currency.",
       "high_impact": false
@@ -470,7 +470,7 @@
       "country": "Germany",
       "event": "German CPI",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.3%",
       "previous": "-0.5%",
       "description": "The German Consumer Price Index (CPI) measures the changes in the price of goods\r\nand services purchased by consumers.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -536,7 +536,7 @@
       "country": "United States",
       "event": "ISM Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "55.1",
       "previous": "55.4",
       "description": "The Institute of Supply Management (ISM) Manufacturing Purchasing Managers Index (PMI) Report on Business is based on data compiled from monthly replies to questions asked of purchasing and supply executives in over 400 industrial companies. For each of the indicators measured (New Orders, Backlog of Orders, New Export Orders, Imports, Production, Supplier Deliveries, Inventories, Customers Inventories, Employment, and Prices), this report shows the percentage reporting each response, the net difference between the number of responses in the positive economic direction and the negative economic direction and the diffusion index. Responses are raw data and are never changed. <br/><br/>The diffusion index includes the percent of positive responses plus one-half of those responding the same (considered positive). The resulting single index number is then seasonally adjusted to allow for the effects of repetitive intra-year variations resulting primarily from normal differences in weather conditions, various institutional arrangements, and differences attributable to non-moveable holidays. All seasonal adjustment factors are supplied by the U.S. Department of Commerce and are subject annually to relatively minor changes when conditions warrant them. <BR/><BR/>The PMI is a composite index based on the seasonally adjusted diffusion indices for five of the indicators with varying weights: New Orders --30% Production --25% Employment --20% Supplier Deliveries --15% and Inventories -- 10%. <br/><br/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
@@ -547,7 +547,7 @@
       "country": "United States",
       "event": "ISM Manufacturing Prices",
       "actual": "",
-      "consensus": "",
+      "consensus": "70.5",
       "previous": "70.2",
       "description": "The Institute of Supply Management (ISM) Manufacturing Purchasing Managers Index (PMI) Report on Business is based on data compiled from monthly replies to questions asked of purchasing and supply executives in over 400 industrial companies. For each of the indicators measured (New Orders, Backlog of Orders, New Export Orders, Imports, Production, Supplier Deliveries, Inventories, Customers Inventories, Employment, and Prices), this report shows the percentage reporting each response, the net difference between the number of responses in the positive economic direction and the negative economic direction and the diffusion index. Responses are raw data and are never changed. <br/><br/>The diffusion index includes the percent of positive responses plus one-half of those responding the same (considered positive). The resulting single index number is then seasonally adjusted to allow for the effects of repetitive intra-year variations resulting primarily from normal differences in weather conditions, various institutional arrangements, and differences attributable to non-moveable holidays. All seasonal adjustment factors are supplied by the U.S. Department of Commerce and are subject annually to relatively minor changes when conditions warrant them. <BR/><BR/>The PMI is a composite index based on the seasonally adjusted diffusion indices for five of the indicators with varying weights: New Orders --30% Production --25% Employment --20% Supplier Deliveries --15% and Inventories -- 10%. <br/><br/>The Prices Paid subcategory is a diffusion index calculated by adding the percent of responses indicating they paid more for inputs plus one-half of those responding that they paid the same for inputs. The resulting single index number is then seasonally adjusted.<BR/><BR/>The Prices Paid diffusion index is one of a number of indicators pointing to the degree of inflationary pressures in the economy. <br/><br/>\r\nA higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
       "high_impact": true
@@ -558,9 +558,20 @@
       "country": "United States",
       "event": "JOLTS Job Openings",
       "actual": "",
-      "consensus": "",
+      "consensus": "7.640M",
       "previous": "7.739M",
       "description": "A survey done by the US Bureau of Labor Statistics to help measure job vacancies. It collects data from employers about their businesses' employment, job openings, recruitment, hires and separations. <BR/>\nJOLTS defines Job Openings as all positions that are open (not filled) on the last business day of the month. A job is \"open\" only if it meets all three of the following conditions: <BR/>\n1. A specific position exists and there is work available for that position. <BR/>\n2. The job could start within 30 days, whether or not the establishment finds a suitable candidate during that time. <BR/>\n3. There is active recruiting for workers from outside the establishment location that has the opening. <BR/>\nA reading that is stronger than forecast is generally supportive (bullish) for the USD,  while a weaker than forecast reading is generally negative (bearish) for the USD.",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-06",
+      "time_gmt": "10:30",
+      "country": "United States",
+      "event": "Atlanta Fed GDPNow",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "GDPNow is not an official forecast of the Atlanta Fed. Rather, it is best viewed as a running estimate of real GDP growth based on available economic data for the current measured quarter. There are no subjective adjustments made to GDPNow‚Äîthe estimate is based solely on the mathematical results of the model. In particular, it does not capture the impact of COVID-19 and social mobility beyond their impact on GDP source data and relevant economic reports that have already been released. It does not anticipate their impact on forthcoming economic reports beyond the standard internal dynamics of the model.",
       "high_impact": false
     },
     {
@@ -756,7 +767,7 @@
       "country": "China",
       "event": "RatingDog Services PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "51.1",
       "previous": "51.4",
       "description": "The Chinese RatingDog Services PMI is compiled by questionnaires sent to purchasing executives in over 400 private service sector companies. The panel has been carefully selected to accurately replicate the true structure of the services economy. The RatingDog Services PMI Index is developed for providing the most up-to-date possible indication of what is really happening in the private sector economy by tracking variables such as sales, employment, inventories and prices.</BR>A higher than expected reading should be taken as positive/bullish for the CNY , while a lower than expected reading should be taken as negative/bearish for the CNY.",
       "high_impact": true

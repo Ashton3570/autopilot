@@ -1,6 +1,6 @@
 {
   "date": "2027-01-05",
-  "asOf": "Thu, Dec 31, 2026",
+  "asOf": "Fri, Jan 1, 2027",
   "events": [
     {
       "date": "2027-01-05",
@@ -19,7 +19,7 @@
       "country": "Spain",
       "event": "HCOB Spain Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "52.5",
       "previous": "52.3",
       "description": "The Spanish Manufacturing PMI is a composite indicator designed to provide an overall view of activity in the manufacturing sector and acts as an leading indicator for the whole economy.When PMI is below 50.0 this indicates that the manufacturing economy is declining and a value above 50.0 indicates an expansion of the manufacturing economy. The individual survey indexes have been seasonally adjusted using the US Bureau of Census X-11 program. The seasonally adjusted series are then used to calculate the seasonally adjusted PMI.</BR>A higher than expected reading should be taken as positive/bullish for the EUR , while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -30,7 +30,7 @@
       "country": "Switzerland",
       "event": "procure.ch Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "55.7",
       "previous": "56.7",
       "description": "procure.ch Purchasing Manager's Index (PMI) measures the activity level of purchasing managers in the manufacturing sector. A reading above 50 indicates expansion in the sector; a reading below 50 indicates contraction. Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.\r\n\r\nA higher than expected reading should be taken as positive/bullish for the CHF, while a lower than expected reading should be taken as negative/bearish for the CHF.",
       "high_impact": true
@@ -41,7 +41,7 @@
       "country": "Italy",
       "event": "HCOB Italy Manufacturing PMI",
       "actual": "",
-      "consensus": "",
+      "consensus": "50.8",
       "previous": "50.6",
       "description": "The Italian Manufacturing Purchasing Managers' Index (PMI) measures the activity level of purchasing managers in the manufacturing sector. A reading above 50 indicates expansion in the sector; below indicates contraction. Traders watch these surveys closely as purchasing managers usually have early access to data about their company’s performance, which can be a leading indicator of overall economic performance.\r\n\r\nA higher than expected reading should be taken as positive/bullish for the EUR, while a lower than expected reading should be taken as negative/bearish for the EUR.",
       "high_impact": true
@@ -148,6 +148,17 @@
     {
       "date": "2027-01-05",
       "time_gmt": "08:00",
+      "country": "United States",
+      "event": "Fed Vice Chair for Supervision Barr Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-05",
+      "time_gmt": "08:00",
       "country": "Brazil",
       "event": "S&P Global Manufacturing PMI",
       "actual": "",
@@ -228,9 +239,20 @@
       "country": "United States",
       "event": "Construction Spending",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.5%",
       "previous": "1.7%",
       "description": "The Construction Spending index measures the change in the total amount spent on construction. The data is subject to large revisions and as such, this report rarely has any market impact.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-05",
+      "time_gmt": "10:30",
+      "country": "United States",
+      "event": "Atlanta Fed GDPNow",
+      "actual": "",
+      "consensus": "0.8%",
+      "previous": "0.8%",
+      "description": "GDPNow is not an official forecast of the Atlanta Fed. Rather, it is best viewed as a running estimate of real GDP growth based on available economic data for the current measured quarter. There are no subjective adjustments made to GDPNow‚Äîthe estimate is based solely on the mathematical results of the model. In particular, it does not capture the impact of COVID-19 and social mobility beyond their impact on GDP source data and relevant economic reports that have already been released. It does not anticipate their impact on forthcoming economic reports beyond the standard internal dynamics of the model.",
       "high_impact": false
     },
     {
@@ -239,7 +261,7 @@
       "country": "United States",
       "event": "3-Month Bill Auction",
       "actual": "",
-      "consensus": "",
+      "consensus": "4.311%",
       "previous": "4.365%",
       "description": "The figures displayed in the calendar represent the rate on the Treasury Bill auctioned.<BR/><BR/>U.S. Treasury Bills have maturities of a few days to one year.  Governments issue treasuries to borrow money to cover the gap between the amount they receive in taxes and the amount they spend to refinance existing debt and/or to raise capital. The rate on a Treasury Bill represents the return an investor will receive by holding the bill for its entire duration. All bidders receive the same rate at the highest accepted bid.<BR/><BR/>Yield fluctuations should be monitored closely as an indicator of the government debt situation. Investors compare the average rate at auction to the rate at previous auctions of the same security.",
       "high_impact": false
@@ -264,6 +286,17 @@
       "consensus": "",
       "previous": "15.70M",
       "description": "Total Vehicle Sales measures the annualized number of new vehicles sold domestically in the reported month. It is an important indicator of consumer spending and is also correlated to consumer confidence.<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the USD, while a lower than expected reading should be taken as negative/bearish for the USD.",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-05",
+      "time_gmt": "14:30",
+      "country": "United States",
+      "event": "Fed Governor Cook Speaks",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "description": "",
       "high_impact": false
     },
     {
@@ -477,11 +510,22 @@
     },
     {
       "date": "2027-01-05",
+      "time_gmt": "17:00",
+      "country": "Russia",
+      "event": "Central Bank reserves (USD)",
+      "actual": "",
+      "consensus": "",
+      "previous": "682.5B",
+      "description": "Foreign Exchange Reserves are the foreign assets held or controlled by the country central bank. The reserves are made of gold or a specific currency. They can also be special drawing rights and marketable securities denominated in foreign currencies like treasury bills, government bonds, corporate bonds and equities and foreign currency loans. A higher than expected number should be taken as positive to the RUB, while a lower than expected number as negative",
+      "high_impact": false
+    },
+    {
+      "date": "2027-01-05",
       "time_gmt": "18:50",
       "country": "Japan",
       "event": "Monetary Base",
       "actual": "",
-      "consensus": "",
+      "consensus": "-12.5%",
       "previous": "-13.5%",
       "description": "Monetary Base measures the change in the total amount of domestic currency in circulation and current account deposits held at the Bank of Japan. An increasing supply of money leads to additional spending, which in turn leads to inflation.",
       "high_impact": false
@@ -492,7 +536,7 @@
       "country": "United Kingdom",
       "event": "BRC Shop Price Index",
       "actual": "",
-      "consensus": "",
+      "consensus": "2.1%",
       "previous": "2.2%",
       "description": "The British Retail Consortium (BRC) Shop Price Index measures price changes in BRC-member retail outlets in the U.K.\r\n<BR/><BR/>A higher than expected reading should be taken as positive/bullish for the GBP, while a lower than expected reading should be taken as negative/bearish for the GBP.",
       "high_impact": false
